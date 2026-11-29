@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:11:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:12:26 GMT</lastBuildDate>
 
     
     
@@ -54,7 +54,15 @@
     
     
     
+    
     <item>
+      <title>EngineAI unveils two humanoid foundation models and a $150M ecosystem fund</title>
+      <link>https://www.morningstar.com/news/pr-newswire/20261129cn07713/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-29-engineai-foundation-models</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[<p>EngineAI unveiled two robot foundation models at its first Worldwide Developer Conference in Shenzhen on Nov. 29: Awaken-HI, a vision-language-action model for humanoid movement and manipulation, and EngineAI-BFM, a general behavior model.</p><p>EngineAI says Awaken-HI hit a 90% success rate on unseen instruction combinations after training on 50,000 hours of human motion data, and that BFM handles payloads over 35 kg. It plans to open-source BFM's weights.</p><p>The company also announced a $150M ecosystem fund with industrial-chain backers. All performance figures are EngineAI's own claims.</p>]]></description>
+    </item>
+<item>
       <title>Samsung reportedly plans CES 2027 debut for first humanoid robot</title>
       <link>https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-29-samsung-humanoid-ces-2027</guid>
@@ -670,18 +678,5 @@
 </ul>
 <p>Sources: <a href="https://www.humanoidsdaily.com/news/embodied-ai-air-wheeled-humanoid-factory-humanoid-europe">Humanoids Daily</a>; <a href="https://www.businesswire.com/news/home/20261106661068/en/Embodied-AI-Unveils-AIR-a-Physically-Safe-Humanoid-Robot-That-Learns-on-the-Job">BusinessWire</a>.</p>]]></description>
   </item>
-<item>
-      <title>Agility Robotics begins trading on Nasdaq as AGLT, first U.S. pure-play public humanoid company</title>
-      <link>https://www.agilityrobotics.com/content/agility-becomes-first-u-s-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt</link>
-      <guid isPermaLink="false">updatebot-humanoid-2026-11-05-agility-nasdaq-aglt-debut</guid>
-      <pubDate>Thu, 05 Nov 2026 17:20:00 -0800</pubDate>
-      <enclosure url="https://cdn.prod.website-files.com/6980c63561bbbeb67b4b7ab5/6aec6faf77fbae9b23a165ea_Press-Release_051126.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://cdn.prod.website-files.com/6980c63561bbbeb67b4b7ab5/6aec6faf77fbae9b23a165ea_Press-Release_051126.jpg" alt=""/></p>
-<p>Agility Robotics said its common stock and warrants began trading today on Nasdaq under <strong>AGLT</strong> and <strong>AGLTW</strong>, after completing its SPAC merger with Churchill Capital Corp XI on Nov 4. The company calls itself the first U.S. publicly listed pure-play humanoid robotics firm with active commercial deployments.</p>
-<ul><li>Business combination and related financings provided about <strong>$465 million</strong> in gross capital before expenses.</li>
-<li>Agility cites more than <strong>65,000 hours</strong> of Digit operation in real facilities and more than <strong>$300 million</strong> in committed multi-year orders for Digit 5 (subject to milestones and specs).</li>
-<li>Independent coverage from <a href="https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq/">The Robot Report</a> said shares opened above the $10 SPAC reference price.</li></ul>
-<p>Source: <a href="https://www.agilityrobotics.com/content/agility-becomes-first-u-s-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt">Agility Robotics press release</a>. Also: <a href="https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq/">The Robot Report</a>.</p>]]></description>
-    </item>
 </channel>
 </rss>
