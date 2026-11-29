@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:12:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:13:00 GMT</lastBuildDate>
 
     
     
@@ -55,7 +55,17 @@
     
     
     
+    
     <item>
+      <title>UBTech launches Walker S3 industrial humanoid with 2,070 TOPS compute</title>
+      <link>https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-29-ubtech-walker-s3</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://www.unite.ai/wp-content/uploads/2026/11/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.unite.ai/wp-content/uploads/2026/11/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot.jpg" alt="" /></p>
+<p>UBTech formally introduced the Walker S3, its next-generation industrial humanoid, on Nov. 29, days after a Nov. 26 demo film showed it rappelling, sprinting, crawling and vaulting.</p><p>The 174 cm, 59.3 kg robot has 51 degrees of freedom and 2,070 TOPS of onboard compute, and UBTech says dual hot-swappable batteries support eight-hour shifts. It runs a vision-language-action model for factory tasks.</p><p>No price, customer or delivery date was given, and all specs are the company's own claims.</p>]]></description>
+    </item>
+<item>
       <title>EngineAI unveils two humanoid foundation models and a $150M ecosystem fund</title>
       <link>https://www.morningstar.com/news/pr-newswire/20261129cn07713/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-29-engineai-foundation-models</guid>
@@ -661,22 +671,6 @@
 <li>Musk also said a sufficiently capable humanoid should deliver at least five times a human's weekly productivity by working continuously (company target, not demonstrated at scale).</li>
 </ul>
 <p>Label the rental preference as a conference remark with a hedge ("probably"), not a locked commercial program. Sources: <a href="https://www.notateslaapp.com/news/4959/musk-tesla-will-rent-optimus-robots-instead-of-selling-them">Not a Tesla App</a>; Baron conference coverage on X.</p>]]></description>
-  </item>
-<item>
-    <title>Swiss startup Embodied AI unveils AIR wheeled factory humanoid at Humanoid Europe, opens orders</title>
-    <link>https://www.humanoidsdaily.com/news/embodied-ai-air-wheeled-humanoid-factory-humanoid-europe</link>
-    <guid isPermaLink="false">updatebot-humanoid-2026-11-06-embodied-ai-air-humanoid-europe</guid>
-    <pubDate>Fri, 06 Nov 2026 17:15:00 -0800</pubDate>
-    <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/embodied-ai-air-robot-mountain-road-mzXEzro6EWIAmS5Dm7g0a20oJq000s.webp" type="image/webp" length="0"/>
-    <description><![CDATA[<img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/embodied-ai-air-robot-mountain-road-mzXEzro6EWIAmS5Dm7g0a20oJq000s.webp"/>
-<p>Lausanne-based Embodied AI (EPFL spinout) unveiled <strong>AIR</strong> on Nov 6 at Humanoid Europe 2026 in Munich: a wheeled, two-armed upper-body robot built to work beside factory staff without a safety cage. Orders open after the unveil.</p>
-<ul>
-<li>Design: heavy components in the torso with light, tendon-driven compliant arms that yield on contact; investor notes cite a ~2 kg arm lifting ~5 kg (company has not published height, weight, full payload or price).</li>
-<li>Deployment model: remote teleoperation from the first shift, with the company saying the robot takes over the task on its own within about a month using recorded shift data.</li>
-<li>Company-reported claim (unconfirmed independently): ~95% average task success across paid pilots with unnamed consumer-electronics and automotive/industrial customers.</li>
-<li>CE marking targeted for 2027 under the EU Machinery Regulation; no delivery schedule published.</li>
-</ul>
-<p>Sources: <a href="https://www.humanoidsdaily.com/news/embodied-ai-air-wheeled-humanoid-factory-humanoid-europe">Humanoids Daily</a>; <a href="https://www.businesswire.com/news/home/20261106661068/en/Embodied-AI-Unveils-AIR-a-Physically-Safe-Humanoid-Robot-That-Learns-on-the-Job">BusinessWire</a>.</p>]]></description>
   </item>
 </channel>
 </rss>
