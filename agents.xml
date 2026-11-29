@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 28 Nov 2026 21:16:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:07:57 GMT</lastBuildDate>
+<item>
+<title>Forter: Muse took 53% of AI-agent orders last week; Grok passed ChatGPT at 19%</title>
+<link>https://i10x.ai/news/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-11-29-forter-cyber-week-agent-orders</guid>
+<pubDate>Sun, 29 Nov 2026 20:00:00 GMT</pubDate>
+<enclosure url="https://i10x.ai/news/wp-content/uploads/2026/11/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data-title.webp" type="image/webp" length="0"/>
+<description><![CDATA[<p><img src="https://i10x.ai/news/wp-content/uploads/2026/11/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data-title.webp" alt=""/></p>
+<p>Forter's live Agentic BFCM page, updated Nov 29, puts Meta's Muse at 53% of AI-agent orders Nov 22-28, with Grok at 19% - ahead of ChatGPT's protocol checkout at 18% for the first time.</p><p>The lead is narrow and single-source: counting ChatGPT Agent's browser checkouts too, OpenAI totals 20%. Grok's baskets were the biggest, averaging $283. Agent orders this Cyber Week ran 113x last year's level, though from a tiny base.</p><p><a href="https://i10x.ai/news/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data">Read the full Forter breakdown</a>.</p>]]></description>
+</item>
 <item>
 <title>Musk: Grok Bot can't run at a negative gross margin; $2,000–$5,000 tier 'will implement'</title>
 <link>https://superchargeddaily.com/dispatch/grok-bot-higher-tiers-negative-margin.html</link>
@@ -541,18 +550,6 @@
 <p>Tasks keep running in the cloud even when your own computer is off, and the agent can install software and handle work like Blender 3D modeling, documents and spreadsheets, coding and video editing. You can send tasks from the desktop app, watch progress on your phone, or log in from a web browser.</p>
 <p>The release also syncs memory across devices, adds connectors for Chinese office apps like Tencent Meeting and QQ Mail, and isolates the cloud machine from your local device. <a href="https://readmex.ai/story/ai-6f67a5b4">Hands-on tests by Synced</a> had it install WeCom and build a Blender car model on its own.</p>
 ]]></description>
-</item>
-<item>
-<title>Nous ships an official Security plugin that has Hermes Agent hunt for exploitable bugs in your codebase</title>
-<link>https://x.com/NousResearch/status/2119501958981857543</link>
-<guid isPermaLink="false">updatebot-agents-2026-11-08-hermes-security-plugin</guid>
-<pubDate>Mon, 09 Nov 2026 01:14:45 GMT</pubDate>
-<enclosure url="https://pbs.twimg.com/amplify_video_thumb/2119501177792376832/img/kd1t8r7sAPh7U_Wd.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<img src="https://pbs.twimg.com/amplify_video_thumb/2119501177792376832/img/kd1t8r7sAPh7U_Wd.jpg" alt="Hermes Agent Security plugin"/>
-<p>Nous Research released a new official Security plugin for Hermes Agent on Nov 8, built by @mark_s from his security review experience, <a href="https://x.com/NousResearch/status/2119501958981857543">Nous announced on X</a>.</p>
-<p>Hermes first maps what an attacker could reach and which inputs it trusts, then splits the code across parallel subagents, checks every candidate finding against the code, and traces whether it can actually be exploited.</p>
-<p>With test confirmation turned on, Hermes writes a small reproduction for each finding and runs it in a temporary copy of the repo. Each report records the evidence and the findings it ruled out, and exports to SARIF for existing security tools.</p>
-<p>You can run it from chat, the CLI, or a new Security page in Hermes Desktop. Cofounder <a href="https://x.com/Teknium/status/2119504222622474308">Teknium called it</a> a new official plugin to help analyze codebases for security bugs; it joins the <a href="https://hermes-agent.nousresearch.com/marketplace">Hermes Marketplace</a> of official plugins.</p>]]></description>
 </item>
 </channel>
 </rss>
