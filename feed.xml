@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 21:03:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:04:23 GMT</lastBuildDate>
             
     
     
@@ -89,7 +89,17 @@
     
     
     
+    
     <item>
+      <title>Japan outlines AI law amendment with penalties for advanced AI providers</title>
+      <link>https://dailyaibrief.com/news/japan-drafts-ai-law-penalties-for-providers-WMHVzrkz</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-29-japan-ai-law-penalties</guid>
+      <pubDate>Sat, 28 Nov 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://dailyaibrief.com/og/ai-brief.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://dailyaibrief.com/og/ai-brief.png" alt=""/></p>
+<p>Japan's government AI strategy panel outlined a draft amendment to the country's AI law on Nov 27 that would add penalties — something the current promotion-focused law lacks. Providers of advanced AI services would have to guard against cyberattacks, and operators would have to report serious AI incidents.</p><p>Enforcement would run from recommendation to corrective order, with fines only for firms that disobey an order. The rules would cover foreign providers including OpenAI, Anthropic, Google and DeepSeek. The government aims to submit the bill to the Diet in 2027.</p>]]></description>
+    </item>
+<item>
       <title>Leaked Aschenbrenner investor letter predicts AI automates 95% of lab research by late 2027</title>
       <link>https://www.calcalistech.com/ctechnews/article/zcym6qyg7</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-29-aschenbrenner-letter-leak</guid>
@@ -599,15 +609,6 @@
       <enclosure url="https://yqintl.alicdn.com/5ce929bcb11bf8dd978023d5d3b05b709b1cf85e.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://yqintl.alicdn.com/5ce929bcb11bf8dd978023d5d3b05b709b1cf85e.png" alt=""/></p>
 <p>Alibaba has launched <a href="https://www.alibabacloud.com/blog/alibaba-unveils-qwen4-max-new-ai-teammate-for-work-creativity-and-discovery_603783">Qwen4-Max</a>, the first model of the new Qwen 4 generation and the most capable Qwen model to date. It is a sparse mixture-of-experts model with 2.4 trillion total parameters, 71 billion active per token, native vision, and a 1-million-token context window.</p><p>The model is available now through QwenCloud's API and Token Plan, plus QwenWork and QwenStudio, at $1.50 per million input tokens and $4.50 output. Alibaba says it beats its predecessor on its own Work360 benchmark while cutting average task cost by about 62%. Smaller open-weight Qwen 4 models are promised soon; Qwen4-Max itself is API-only.</p>]]></description>
-    </item>
-<item>
-      <title>Petition to reinstate Jensen Huang as Nvidia CEO passes 135,000 signatures; Musk signs</title>
-      <link>https://www.tradingview.com/news/benzinga:ae86e8d11094b:0-elon-musk-backs-jensen-huang-comeback-as-petition-to-reinstate-ex-nvidia-ceo-surpasses-135-000-signatures/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-15-huang-reinstatement-petition-135k</guid>
-      <pubDate>Sun, 15 Nov 2026 06:46:49 GMT</pubDate>
-      <enclosure url="https://s.tradingview.com/static/images/illustrations/news-story.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://s.tradingview.com/static/images/illustrations/news-story.jpg" alt=""/></p>
-<p>A petition asking Nvidia's board to reinstate Jensen Huang as CEO passed 135,000 signatures on Sunday, days after his Nov 12 resignation. Elon Musk said on X he signed it, and Y Combinator CEO Garry Tan said he signed too. The site's signer counts are self-reported and unverified.</p><p>Separately, investors Brad Gerstner and Gavin Baker asked the board for a slow CEO search that keeps Huang's return on the table. The board has not publicly responded; Nvidia reports earnings Tuesday, Nov 17.</p>]]></description>
     </item>
 </channel>
 </rss>
