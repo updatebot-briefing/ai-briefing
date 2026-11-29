@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 28 Nov 2026 21:04:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:02:43 GMT</lastBuildDate>
             
     
     
@@ -86,7 +86,17 @@
     
     
     
+    
     <item>
+      <title>College Board says AI-powered tools helped hackers breach student accounts and aid forms</title>
+      <link>https://newsroom.collegeboard.org/securityupdate</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-29-college-board-ai-breach</guid>
+      <pubDate>Sat, 28 Nov 2026 01:30:00 GMT</pubDate>
+      <enclosure url="https://secure-media.collegeboard.org/social-media/CB_og-image_v1.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://secure-media.collegeboard.org/social-media/CB_og-image_v1.png" alt=""/></p>
+<p>College Board says attackers used sophisticated AI tools to find and exploit a flaw in the signup page for professional accounts, reaching the systems students use to create accounts and submit CSS Profile financial-aid applications. Some users' names and emails were exposed and password resets were triggered.</p><p>New account creation and the CSS Profile form are offline days before Dec 1 aid deadlines. A spokesperson said the attack has the markings of ARTEX, an open-source AI pentesting framework the FBI warned about — that attribution is preliminary and unconfirmed. No test scores were accessed, College Board says.</p>]]></description>
+    </item>
+<item>
       <title>UK Parliament demands Anthropic's unredacted METR safety report</title>
       <link>https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-28-uk-parliament-metr-report</guid>
@@ -596,13 +606,6 @@
       <enclosure url="https://dailymech.com/images/openai-disbands-standalone-robotics-team.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://dailymech.com/images/openai-disbands-standalone-robotics-team.jpg" alt=""/></p>
 <p>Fortune confirmed on Nov 13 that OpenAI has disbanded its standalone robotics team. Researchers now report to Chief Research Officer Mark Chen, and applied robotics and hardware staff moved into the Applied organization under Greg Brockman.</p><p>OpenAI's reason: general-purpose models like GPT-6 Astra can now be applied directly to robots. In an Nvidia study, Astra scored 74.8% on a simulated manipulation benchmark versus 51.0% for the best specialist model. The company says robotics remains core to its vision, with a humanoid demo still targeted for 2027.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI launches ChatGPT Wallet, letting agents pay without seeing card details</title>
-      <link>https://openai.com/index/introducing-chatgpt-wallet/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-14-openai-chatgpt-wallet</guid>
-      <pubDate>Fri, 13 Nov 2026 15:00:00 GMT</pubDate>
-      <description><![CDATA[<p>OpenAI introduced ChatGPT Wallet on Nov 13, calling it the first wallet that lets agents pay without access to users' actual card details. Every purchase needs a security check such as Face ID, and payments use network tokens, so merchants never see the real card number.</p><p>Built with American Express, Mastercard and Visa, it rolls out first in dots for US ChatGPT Pro subscribers aged 18 and over with eligible US-issued cards. Card rewards and dispute protections carry over, and OpenAI published a Commerce Partner Playbook to help businesses accept agent purchases.</p>]]></description>
     </item>
 </channel>
 </rss>
