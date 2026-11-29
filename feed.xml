@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 21:02:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:03:16 GMT</lastBuildDate>
             
     
     
@@ -87,7 +87,17 @@
     
     
     
+    
     <item>
+      <title>Sber releases GigaChat 4, a 708B open-weight model under the MIT license</title>
+      <link>https://www.deai.org/news/sber-gigachat-4-open-weights</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-29-sber-gigachat-4-open-weights</guid>
+      <pubDate>Sat, 28 Nov 2026 22:36:00 GMT</pubDate>
+      <enclosure url="https://www.deai.org/images/sber-gigachat-4-open-weights.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://www.deai.org/images/sber-gigachat-4-open-weights.webp" alt=""/></p>
+<p>Sber has published the weights for GigaChat 4, a 708-billion-parameter mixture-of-experts model with 41B active per token and a one-million-token context window, under the MIT license. The flagship ships in FP8, BF16 and GGUF, with day-zero support in SGLang and vLLM.</p><p>Sber's own benchmarks put it at 80.89 on SWE-bench Verified, competitive with DeepSeek 4.1 and GLM-5.3 on coding — but those are company self-reports with seven-hour timeouts, not independently reproduced. One caution: Sber is a Russian state-controlled bank under US and EU sanctions, so US and EU users should check compliance before downloading.</p>]]></description>
+    </item>
+<item>
       <title>College Board says AI-powered tools helped hackers breach student accounts and aid forms</title>
       <link>https://newsroom.collegeboard.org/securityupdate</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-29-college-board-ai-breach</guid>
@@ -597,15 +607,6 @@
       <enclosure url="https://the-decoder.com/wp-content/uploads/2026/11/meituan-logo-wall-chatgpt-5.6.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://the-decoder.com/wp-content/uploads/2026/11/meituan-logo-wall-chatgpt-5.6.jpg" alt=""/></p>
 <p>Meituan has open-sourced the weights of LongCat-2.5, a 1.6-trillion-parameter mixture-of-experts model built for long-horizon agent work, under the MIT licence. About 48 billion parameters activate per token.</p><p>The headline is the hardware: Meituan says it was trained entirely on Chinese accelerators, and its self-hosting guide describes a 194-chip Huawei Ascend Atlas A2 cluster with no Nvidia guidance. Meituan reports 88.4 on Terminal-Bench v2.1, just below Claude Opus 5 — its own number, not yet independently verified.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI disbands its standalone robotics team, betting general models can run robots</title>
-      <link>https://dailymech.com/articles/openai-disbands-standalone-robotics-team.html</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-14-openai-disbands-robotics-team</guid>
-      <pubDate>Sat, 14 Nov 2026 02:34:55 GMT</pubDate>
-      <enclosure url="https://dailymech.com/images/openai-disbands-standalone-robotics-team.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://dailymech.com/images/openai-disbands-standalone-robotics-team.jpg" alt=""/></p>
-<p>Fortune confirmed on Nov 13 that OpenAI has disbanded its standalone robotics team. Researchers now report to Chief Research Officer Mark Chen, and applied robotics and hardware staff moved into the Applied organization under Greg Brockman.</p><p>OpenAI's reason: general-purpose models like GPT-6 Astra can now be applied directly to robots. In an Nvidia study, Astra scored 74.8% on a simulated manipulation benchmark versus 51.0% for the best specialist model. The company says robotics remains core to its vision, with a humanoid demo still targeted for 2027.</p>]]></description>
     </item>
 </channel>
 </rss>
