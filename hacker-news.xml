@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 28 Nov 2026 21:10:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:11:52 GMT</lastBuildDate>
+    
     
     
     
@@ -27,6 +28,14 @@
     
     
     <item>
+      <title>Hacker News top 10 — Sun, Nov 29</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 21:11:00 GMT</pubDate>
+      <enclosure url="https://www.jannis.io/content/images/2026/11/mp-og-fd0dc740-3fbd-4b86-8659-3d0b258bb27c.png" type="image/png" length="0"/>
+      <description><![CDATA[<img src="https://www.jannis.io/content/images/2026/11/mp-og-fd0dc740-3fbd-4b86-8659-3d0b258bb27c.png" alt="Top story preview"/><p>The top 10 stories on the Hacker News front page on Sunday, Nov 29, 2026, in front-page order.</p><ol><li><p><strong><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/">Why I can't sell you a €1 email inbox</a></strong> · jannis.io</p><p>Why a 1 euro email inbox can't be sold - the economics of cheap email</p><p><a href="https://news.ycombinator.com/item?id=50690685">373 points · 171 comments</a></p></li><li><p><strong><a href="https://bencane.com/posts/2026-11-25-failover-often/">If you want failover to work well, use it often</a></strong> · bencane.com</p><p>Failover only works well if you use it often</p><p><a href="https://news.ycombinator.com/item?id=50689816">181 points · 42 comments</a></p></li><li><p><strong><a href="https://arxiv.org/abs/2611.27425">TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</a></strong> · arxiv.org</p><p>TrojanMaxxing: one-shot VLM backdoors via weight-space programming</p><p><a href="https://news.ycombinator.com/item?id=50689903">161 points · 58 comments</a></p></li><li><p><strong><a href="https://www.expressvpn.com/research/2billion-credentials-exposed">Nearly 2B credentials exposed in a publicly accessible database</a></strong> · expressvpn.com</p><p>Nearly 2B credentials exposed in a publicly accessible database</p><p><a href="https://news.ycombinator.com/item?id=50690043">122 points · 57 comments</a></p></li><li><p><strong><a href="https://economy.fogpier.com/">How the US Economy Works – an interactive map</a></strong> · economy.fogpier.com</p><p>An interactive map of how the US economy works</p><p><a href="https://news.ycombinator.com/item?id=50691676">23 points · 9 comments</a></p></li><li><p><strong><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">Google Antigravity ACP using "custom-agent" consumes 4x quota per token</a></strong> · github.com</p><p>Google Antigravity ACP custom-agent consumes 4x quota per token</p><p><a href="https://news.ycombinator.com/item?id=50686688">540 points · 275 comments</a></p></li><li><p><strong><a href="https://idw-online.de/en/news881452">Microplastics in household dust</a></strong> · idw-online.de</p><p>Microplastics in household dust</p><p><a href="https://news.ycombinator.com/item?id=50690267">63 points · 88 comments</a></p></li><li><p><strong><a href="https://dynomight.net/thanks-6/">Underrated reasons to be thankful VI</a></strong> · dynomight.net</p><p>Underrated reasons to be thankful VI</p><p><a href="https://news.ycombinator.com/item?id=50690404">59 points · 17 comments</a></p></li><li><p><strong><a href="https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/">Russia's War Transforms Ukraine into a World-Leading Military Producer</a></strong> · jamestown.org</p><p>Russia's war transforms Ukraine into a world-leading military producer</p><p><a href="https://news.ycombinator.com/item?id=50691630">42 points · 2 comments</a></p></li><li><p><strong><a href="https://github.com/abedegno/borland-reborn">Borland's DOS compilers, rebuilt from their own binaries</a></strong> · github.com</p><p>Borland's DOS compilers, rebuilt from their own binaries</p><p><a href="https://news.ycombinator.com/item?id=50687448">169 points · 69 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Sat, Nov 28</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-11-28</guid>
