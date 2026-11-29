@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 21:03:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:03:50 GMT</lastBuildDate>
             
     
     
@@ -88,7 +88,17 @@
     
     
     
+    
     <item>
+      <title>Leaked Aschenbrenner investor letter predicts AI automates 95% of lab research by late 2027</title>
+      <link>https://www.calcalistech.com/ctechnews/article/zcym6qyg7</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-29-aschenbrenner-letter-leak</guid>
+      <pubDate>Sun, 29 Nov 2026 18:45:00 GMT</pubDate>
+      <enclosure url="https://pic1.calcalist.co.il/picserver3/crop_images/2026/04/16/SJvaT7C2Zl/SJvaT7C2Zl_0_0_768_512_0_x-large.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://pic1.calcalist.co.il/picserver3/crop_images/2026/04/16/SJvaT7C2Zl/SJvaT7C2Zl_0_0_768_512_0_x-large.jpg" alt=""/></p>
+<p>A leaked 167-page investor letter from Leopold Aschenbrenner's Situational Awareness fund, dated Nov 24, predicts AI will automate half of frontier labs' research work by June 2027 and 95% by November, with superintelligence following in 2028 — compressing about three years of progress into one year.</p><p>The forecasts are Aschenbrenner's own, not established fact, and they land after his fund lost 65% in Q3. He also predicts Anthropic and OpenAI could top $1 trillion in combined annual revenue by end of 2027, and that superintelligence could erode the moats of incumbents including Nvidia.</p>]]></description>
+    </item>
+<item>
       <title>Sber releases GigaChat 4, a 708B open-weight model under the MIT license</title>
       <link>https://www.deai.org/news/sber-gigachat-4-open-weights</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-29-sber-gigachat-4-open-weights</guid>
@@ -598,15 +608,6 @@
       <enclosure url="https://s.tradingview.com/static/images/illustrations/news-story.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://s.tradingview.com/static/images/illustrations/news-story.jpg" alt=""/></p>
 <p>A petition asking Nvidia's board to reinstate Jensen Huang as CEO passed 135,000 signatures on Sunday, days after his Nov 12 resignation. Elon Musk said on X he signed it, and Y Combinator CEO Garry Tan said he signed too. The site's signer counts are self-reported and unverified.</p><p>Separately, investors Brad Gerstner and Gavin Baker asked the board for a slow CEO search that keeps Huang's return on the table. The board has not publicly responded; Nvidia reports earnings Tuesday, Nov 17.</p>]]></description>
-    </item>
-<item>
-      <title>Meituan open-sources LongCat-2.5, a 1.6T-parameter agent model trained without Nvidia GPUs</title>
-      <link>https://the-decoder.com/meituan-releases-a-1-6-trillion-parameter-agent-model-that-never-touched-an-nvidia-gpu/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-15-meituan-longcat-2-5-open-weights</guid>
-      <pubDate>Sun, 15 Nov 2026 11:03:00 GMT</pubDate>
-      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/11/meituan-logo-wall-chatgpt-5.6.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://the-decoder.com/wp-content/uploads/2026/11/meituan-logo-wall-chatgpt-5.6.jpg" alt=""/></p>
-<p>Meituan has open-sourced the weights of LongCat-2.5, a 1.6-trillion-parameter mixture-of-experts model built for long-horizon agent work, under the MIT licence. About 48 billion parameters activate per token.</p><p>The headline is the hardware: Meituan says it was trained entirely on Chinese accelerators, and its self-hosting guide describes a 194-chip Huawei Ascend Atlas A2 cluster with no Nvidia guidance. Meituan reports 88.4 on Terminal-Bench v2.1, just below Claude Opus 5 — its own number, not yet independently verified.</p>]]></description>
     </item>
 </channel>
 </rss>
