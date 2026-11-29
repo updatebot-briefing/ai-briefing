@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:11:17 GMT</lastBuildDate>
 
     
     
@@ -53,7 +53,17 @@
     
     
     
+    
     <item>
+      <title>Samsung reportedly plans CES 2027 debut for first humanoid robot</title>
+      <link>https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-29-samsung-humanoid-ces-2027</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://www.engadget.com/img/gallery/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/intro-1795973327.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.engadget.com/img/gallery/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/intro-1795973327.jpg" alt="" /></p>
+<p>Samsung showed a prototype of its first in-house humanoid robot to its board on Nov. 26 at its Seoul robotics hub, and plans a public debut at CES 2027 in Las Vegas, <a href="https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/">Reuters reported Nov. 29</a>, citing a person familiar with the matter.</p><p>The demo focused on full-body control and hand manipulation for factory work, drawing on the precision machining behind Samsung's Galaxy foldable hinges. Its Robotics eXperience unit, created in July, oversees the project.</p><p>Samsung declined to comment, so the CES debut is reported, not confirmed; no name, specs or price have been published.</p>]]></description>
+    </item>
+<item>
       <title>Unitree unveils Embodied Avatar V3.0 Guardian teleoperation at 80 ms latency</title>
       <link>https://zerogantry.com/articles/unitree-g1-teleoperation-hits-80ms-latency-with-v3-0-guardian</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-28-unitree-guardian-v3-teleoperation</guid>
@@ -672,19 +682,6 @@
 <li>Agility cites more than <strong>65,000 hours</strong> of Digit operation in real facilities and more than <strong>$300 million</strong> in committed multi-year orders for Digit 5 (subject to milestones and specs).</li>
 <li>Independent coverage from <a href="https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq/">The Robot Report</a> said shares opened above the $10 SPAC reference price.</li></ul>
 <p>Source: <a href="https://www.agilityrobotics.com/content/agility-becomes-first-u-s-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt">Agility Robotics press release</a>. Also: <a href="https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq/">The Robot Report</a>.</p>]]></description>
-    </item>
-<item>
-      <title>Apple researchers’ HALO system: Unitree G1 trained only in sim hits 91% on real-home skills (preprint claim)</title>
-      <link>https://www.humanoidsdaily.com/news/apple-halo-humanoid-synthetic-data-unitree-g1</link>
-      <guid isPermaLink="false">updatebot-humanoid-2026-11-05-apple-halo-unitree-g1</guid>
-      <pubDate>Thu, 05 Nov 2026 17:20:00 -0800</pubDate>
-      <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/apple-halo-unitree-g1-skills-grid-Hhg5DTgQoz93PPJkx3978VktLKs6p7.webp" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/apple-halo-unitree-g1-skills-grid-Hhg5DTgQoz93PPJkx3978VktLKs6p7.webp" alt=""/></p>
-<p>Apple-affiliated researchers posted <em>Perceptive Humanoid Motion from Simulation</em> (arXiv:2611.06908) introducing <strong>HALO</strong> — Humanoid Autonomy, Learned in simulation, running Onboard — for a modified Unitree G1. Motion data came from about 300 hours of synthetic trajectories in 1,000 procedurally generated homes; the authors say there was no teleoperation training data.</p>
-<ul><li><strong>Author-reported result (unconfirmed independently):</strong> 91% success across 360 single-skill real-world trials in six unmapped environments (sit, go-to-object, door sidestep, crouch/crawl, push box).</li>
-<li>Chained multi-step tasks scored lower (about 70% average on three sequences in one real room).</li>
-<li>Hardware runs untethered with a head camera and rear Mac mini; code for data generation, training and deployment is public.</li></ul>
-<p>Source: <a href="https://www.humanoidsdaily.com/news/apple-halo-humanoid-synthetic-data-unitree-g1">Humanoids Daily</a>. Paper: <a href="https://arxiv.org/abs/2611.06908">arXiv:2611.06908</a>. Project: <a href="https://apple-aiml-research.github.io/ml-halo/">Apple ML HALO page</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
