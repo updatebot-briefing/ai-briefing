@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 21:01:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:02:04 GMT</lastBuildDate>
             
     
     
@@ -94,7 +94,17 @@
     
     
     
+    
     <item>
+      <title>DeepMind chief credits recursive self-improvement for Gemini 4's rapid run</title>
+      <link>https://temperature2.com/p/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-30-deepmind-rsi-gemini-4</guid>
+      <pubDate>Sun, 29 Nov 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://temperature2.com/figures/16x9/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://temperature2.com/figures/16x9/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap.webp" alt=""/></p>
+<p>Google DeepMind chief Koray Kavukcuoglu told the <a href="https://temperature2.com/p/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap/">Financial Times</a> on Nov 29 that recursive self-improvement, AI systems helping upgrade themselves, drove the lab's recent capability jump and its run of four Gemini 4 models in five weeks: Argon, Carbon, Hydrogen and Neon.</p><p>He said Google will never fully give up human oversight, and Neon has set daily usage records in Antigravity and the Gemini app since its Nov 18 launch. Caveat: DeepMind has published no measurement of how much of the loop the models run, and its Argon safety report found no significant end-to-end acceleration of AI R&amp;D.</p>]]></description>
+    </item>
+<item>
       <title>AWS launches AI-native Docs, Sheets and Slides to take on Microsoft and Google</title>
       <link>https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-30-aws-quick-docs-sheets-slides</guid>
@@ -608,15 +618,6 @@
       <enclosure url="https://blogs.microsoft.com/wp-content/uploads/2026/11/Nadella_11172026_Ignite_OMB_Cobalt_v01-scaled.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogs.microsoft.com/wp-content/uploads/2026/11/Nadella_11172026_Ignite_OMB_Cobalt_v01-scaled.jpg" alt=""/></p>
 <p>Microsoft has launched Code 2, its new flagship family of agentic coding models, at Ignite 2026 in San Francisco. <a href="https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/">Satya Nadella announced it</a> in the opening keynote, calling Code 2 "at the frontier of cost-performance for everyday enterprise coding tasks."</p><p>Code 2 handles taking code to production, deep debugging, multifile implementation and repo-wide reasoning, while the smaller Code 2 Flash targets fast, high-volume work. Both are generally available today in GitHub Copilot and in Foundry. Microsoft also unveiled Cyber 2 Flash, its most capable security model yet.</p><p>Microsoft says Code 2 delivers about 98% of GPT-6.1 Sol's performance at 40% of the price — its own benchmark claim, not independently verified.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI launches GPT-6.2 Astra and Sol, its new frontier models</title>
-      <link>https://openai.com/index/introducing-gpt-6-2-astra-sol/</link>
-      <guid isPermaLink="false">updatebot-muse-breaking-2026-11-17-gpt-6-2-astra-sol</guid>
-      <pubDate>Tue, 17 Nov 2026 17:51:47 GMT</pubDate>
-      <enclosure url="https://cdn.openai.com/mdx-assets/e193aefe-5e58-431c-8cd2-adadac0c1496/a8298611-fe6e-4853-90e1-7ec5b3bbdf5f.6a518def.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://cdn.openai.com/mdx-assets/e193aefe-5e58-431c-8cd2-adadac0c1496/a8298611-fe6e-4853-90e1-7ec5b3bbdf5f.6a518def.png" alt=""/></p>
-<p>OpenAI has launched <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">GPT-6.2 Astra and GPT-6.2 Sol</a>, its new frontier and everyday models. Astra sets a new high on Agents' Last Exam, scoring 5.2 points above GPT-6 Astra at less than a third of the cost, and leads on science and legal benchmarks too.</p><p>Sol comes within half a point of Astra on FrontierCode 2.0 at about a fifth of the cost. Both are live today in ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu users, and via the API at $8/$40 (Astra) and $2/$10 (Sol) per million tokens.</p>]]></description>
     </item>
 </channel>
 </rss>
