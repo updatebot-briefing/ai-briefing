@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 21:00:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:01:32 GMT</lastBuildDate>
             
     
     
@@ -93,7 +93,17 @@
     
     
     
+    
     <item>
+      <title>AWS launches AI-native Docs, Sheets and Slides to take on Microsoft and Google</title>
+      <link>https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-30-aws-quick-docs-sheets-slides</guid>
+      <pubDate>Mon, 30 Nov 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png" alt=""/></p>
+<p>AWS announced <a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work">Quick Docs, Quick Sheets and Quick Slides</a> on Nov 30, AI-native office apps built into its AWS Quick workspace, where AI agents work inside files alongside people, making tracked edits, replying to comments and showing their own cursor.</p><p>It is a direct challenge to Microsoft 365 and Google Workspace ahead of re:Invent. Quick Docs enters preview in December, Sheets and Slides in January 2027, and paid Quick plans start at $20 per user per month.</p>]]></description>
+    </item>
+<item>
       <title>Amodei: Anthropic delays next model, proposes 'speed limits' on self-improving AI</title>
       <link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-30-amodei-pace-frontier-part-2</guid>
@@ -607,13 +617,6 @@
       <enclosure url="https://cdn.openai.com/mdx-assets/e193aefe-5e58-431c-8cd2-adadac0c1496/a8298611-fe6e-4853-90e1-7ec5b3bbdf5f.6a518def.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://cdn.openai.com/mdx-assets/e193aefe-5e58-431c-8cd2-adadac0c1496/a8298611-fe6e-4853-90e1-7ec5b3bbdf5f.6a518def.png" alt=""/></p>
 <p>OpenAI has launched <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">GPT-6.2 Astra and GPT-6.2 Sol</a>, its new frontier and everyday models. Astra sets a new high on Agents' Last Exam, scoring 5.2 points above GPT-6 Astra at less than a third of the cost, and leads on science and legal benchmarks too.</p><p>Sol comes within half a point of Astra on FrontierCode 2.0 at about a fifth of the cost. Both are live today in ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu users, and via the API at $8/$40 (Astra) and $2/$10 (Sol) per million tokens.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI doubles free ChatGPT access for researchers to 200,000</title>
-      <link>https://openai.com/index/chatgpt-for-academic-researchers/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-16-openai-researchers-200k</guid>
-      <pubDate>Mon, 16 Nov 2026 18:38:00 GMT</pubDate>
-      <description><![CDATA[<p>OpenAI announced on Nov 16 it is doubling its <a href="https://openai.com/index/chatgpt-for-academic-researchers/">ChatGPT for Academic Researchers</a> program to 200,000 scientists, mathematicians, and engineers. Applications for 50,000 new grants open Nov 23, awarded first-come, first-served.</p><p>Each grant covers the recipient plus up to two collaborators. One change: new grants get ChatGPT Plus instead of Pro, after OpenAI found most pilot usage stayed within Plus limits. A companion study of 1,819 pilot researchers found they estimated the same work would take nearly twice as long without AI — a self-reported figure OpenAI cautions proves nothing about faster discovery.</p>]]></description>
     </item>
 </channel>
 </rss>
