@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 20:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:00:11 GMT</lastBuildDate>
             
     
     
@@ -91,7 +91,17 @@
     
     
     
+    
     <item>
+      <title>Alibaba's Qwen overtakes Meta's Llama as the default open model</title>
+      <link>https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-30-qwen-overtakes-llama</guid>
+      <pubDate>Sun, 29 Nov 2026 16:05:46 GMT</pubDate>
+      <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/11/29110540/library-alibaba-s-qwen-overtakes-meta-s-llama-as-developers-go-t-800x450.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/11/29110540/library-alibaba-s-qwen-overtakes-meta-s-llama-as-developers-go-t-800x450.jpg" alt=""/></p>
+<p>Alibaba's Qwen has overtaken Meta's Llama as the most-downloaded open model family, <a href="https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/">Hugging Face data shows</a>: Qwen logged more than 3 billion downloads in the six months ending around August 2026, against about 227 million for Llama and 418 million for Google's models.</p><p>Alibaba has open-sourced 460+ Qwen models, spawning 151,000 derivatives on Hugging Face, and by late November Qwen made up over 54% of sampled downloads. Downloads measure developer activity, not revenue or closed-model usage, and most Qwen downloads came from its smaller models.</p>]]></description>
+    </item>
+<item>
       <title>Cursor is now Grok Build</title>
       <link>https://grok.com/news/cursor-is-now-grok-build</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-11-30-grok-build-cursor</guid>
@@ -601,15 +611,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-16-perplexity-frontier-research</guid>
       <pubDate>Mon, 16 Nov 2026 19:46:19 GMT</pubDate>
       <description><![CDATA[<p>Perplexity launched <a href="https://research.perplexity.ai">Frontier Research</a> on Nov 16, a new research arm aiming to build an automated research scientist — an AI system that can conduct research on its own. It is backed by more than 10,000 GPUs and led by Andrew Gordon Wilson.</p><p>The work spans six areas: multi-agent orchestration, pre-training, continual learning, reinforcement learning, systems, and evaluations. Perplexity says it will publish papers, models, data, and benchmarks openly, and is hiring in San Francisco, Palo Alto, New York, and London.</p>]]></description>
-    </item>
-<item>
-      <title>Google gives Japan early access to frontier AI for cyber defense</title>
-      <link>https://cryptobriefing.com/google-japan-frontier-ai-cybersecurity-access/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-16-google-japan-frontier-ai</guid>
-      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/11/16161015/library-google-gives-japan-early-access-to-frontier-ai-for-cyber-800x450.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/11/16161015/library-google-gives-japan-early-access-to-frontier-ai-for-cyber-800x450.png" alt=""/></p>
-<p>Google Cloud CEO Thomas Kurian said on Nov 16 that Google will extend early access to its frontier AI models to Japan's government and critical infrastructure operators, to help them defend against a surge in cyberattacks.</p><p>Japan logged more cyber incidents in the first three quarters of 2026 than in all of 2025, and announced a ¥10 billion emergency cybersecurity package on Nov 6. The access builds on a program Google opened in September 2026, and Japan has also sought expanded AI access from Anthropic and OpenAI.</p>]]></description>
     </item>
 </channel>
 </rss>
