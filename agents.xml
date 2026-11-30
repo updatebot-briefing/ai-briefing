@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 21:07:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:06:33 GMT</lastBuildDate>
+<item>
+<title>Reuters put Meta's Muse through a holiday shopping test — mixed results</title>
+<link>https://dailyfoxnews.com/news/73947/can-an-ai-shopping-assistant-make-santa-s-job-easier</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-11-30-reuters-muse-holiday-test</guid>
+<pubDate>Mon, 30 Nov 2026 13:27:07 GMT</pubDate>
+<enclosure url="https://dailyfoxnews.com/media/2026/11/76d6b3e03d22e7c56503.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://dailyfoxnews.com/media/2026/11/76d6b3e03d22e7c56503.jpg" alt=""/></p>
+<p>Reuters gave Meta's Muse a $200 budget and five fictional family members to shop for between Nov 9 and 20. The agent stayed in budget and bought several gifts, but hit a dead end 11 times while finalizing purchases.</p><p>Retailer blocks were the main obstacle: Amazon blocks agents outright, Target's site could not be scanned, and Ulta's security protections stopped a skincare purchase three times. Kohl's does not support third-party agent checkout at all.</p><p>Still, Muse bought a pillow from Lowe's, Nike sneakers from Dick's and headphones from Best Buy. Salesforce expects AI tools to influence $75.8B of Cyber Week sales.</p>]]></description>
+</item>
 <item>
 <title>Forter: Muse took 53% of AI-agent orders last week; Grok passed ChatGPT at 19%</title>
 <link>https://i10x.ai/news/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data</link>
@@ -539,16 +548,6 @@
 <p><a href="https://x.com/NousResearch/status/2119851439904510217">Nous Research said on Nov 9</a> that Hermes Cloud agents now open in a browser tab with the same interface as Hermes Desktop.</p>
 <p>You launch a personal agent in <a href="https://portal.nousresearch.com/cloud">Nous Portal</a> by picking a name and a model. Nous hosts it 24/7 in its own container, so it can run scheduled jobs and answer you on any channel while your laptop is closed.</p>
 <p>Chats, Group Chats, plugins and settings work the same as on your own computer, and you can connect Hermes Desktop to the cloud agent to continue the same chats. Plus, Super and Ultra plans each include one Cloud agent.</p>
-]]></description>
-</item>
-<item>
-<title>China Telecom's TeleAgent 3.0 gives its agent its own Windows cloud PC</title>
-<link>https://www.stdaily.com/web/gdxw/2026-11/09/content_610688.html</link>
-<guid isPermaLink="false">updatebot-agents-2026-11-09-teleagent-v3-cloud-pc</guid>
-<pubDate>Tue, 10 Nov 2026 01:09:57 GMT</pubDate>
-<description><![CDATA[<p>China Telecom's AI unit upgraded its TeleAgent super-agent to version 3.0, with the headline change being a dedicated cloud computer for the agent, <a href="https://www.stdaily.com/web/gdxw/2026-11/09/content_610688.html">Science and Technology Daily reported on Nov 9</a>.</p>
-<p>Tasks keep running in the cloud even when your own computer is off, and the agent can install software and handle work like Blender 3D modeling, documents and spreadsheets, coding and video editing. You can send tasks from the desktop app, watch progress on your phone, or log in from a web browser.</p>
-<p>The release also syncs memory across devices, adds connectors for Chinese office apps like Tencent Meeting and QQ Mail, and isolates the cloud machine from your local device. <a href="https://readmex.ai/story/ai-6f67a5b4">Hands-on tests by Synced</a> had it install WeCom and build a Blender car model on its own.</p>
 ]]></description>
 </item>
 </channel>
