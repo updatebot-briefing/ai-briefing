@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 21:04:23 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:37:00 GMT</lastBuildDate>
             
     
     
@@ -90,7 +90,17 @@
     
     
     
+    
     <item>
+      <title>Cursor is now Grok Build</title>
+      <link>https://grok.com/news/cursor-is-now-grok-build</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-11-30-grok-build-cursor</guid>
+      <pubDate>Mon, 30 Nov 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png" alt=""/></p>
+<p>SpaceXAI is bringing its and Cursor's coding products together under one name: <a href="https://grok.com/news/cursor-is-now-grok-build">Grok Build</a>. Cursor becomes the Grok Build desktop app, and the Grok Build TUI becomes its companion terminal product, now running Cursor's agent harness with third-party model support.</p><p>The release includes a completely rewritten Agents Window — 3x more responsive, built for managing dozens or hundreds of agents in parallel — now in open beta, plus multiplayer Projects, hosted Apps, an Agents SDK, and computer use locally and in the cloud.</p>]]></description>
+    </item>
+<item>
       <title>Japan outlines AI law amendment with penalties for advanced AI providers</title>
       <link>https://dailyaibrief.com/news/japan-drafts-ai-law-penalties-for-providers-WMHVzrkz</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-29-japan-ai-law-penalties</guid>
@@ -600,15 +610,6 @@
       <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/11/16161015/library-google-gives-japan-early-access-to-frontier-ai-for-cyber-800x450.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/11/16161015/library-google-gives-japan-early-access-to-frontier-ai-for-cyber-800x450.png" alt=""/></p>
 <p>Google Cloud CEO Thomas Kurian said on Nov 16 that Google will extend early access to its frontier AI models to Japan's government and critical infrastructure operators, to help them defend against a surge in cyberattacks.</p><p>Japan logged more cyber incidents in the first three quarters of 2026 than in all of 2025, and announced a ¥10 billion emergency cybersecurity package on Nov 6. The access builds on a program Google opened in September 2026, and Japan has also sought expanded AI access from Anthropic and OpenAI.</p>]]></description>
-    </item>
-<item>
-      <title>Alibaba launches Qwen4-Max, its new flagship model with 2.4T parameters and a 1M-token context</title>
-      <link>https://www.alibabacloud.com/blog/alibaba-unveils-qwen4-max-new-ai-teammate-for-work-creativity-and-discovery_603783</link>
-      <guid isPermaLink="false">updatebot-muse-breaking-2026-11-16-qwen4-max</guid>
-      <pubDate>Mon, 16 Nov 2026 06:20:15 GMT</pubDate>
-      <enclosure url="https://yqintl.alicdn.com/5ce929bcb11bf8dd978023d5d3b05b709b1cf85e.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://yqintl.alicdn.com/5ce929bcb11bf8dd978023d5d3b05b709b1cf85e.png" alt=""/></p>
-<p>Alibaba has launched <a href="https://www.alibabacloud.com/blog/alibaba-unveils-qwen4-max-new-ai-teammate-for-work-creativity-and-discovery_603783">Qwen4-Max</a>, the first model of the new Qwen 4 generation and the most capable Qwen model to date. It is a sparse mixture-of-experts model with 2.4 trillion total parameters, 71 billion active per token, native vision, and a 1-million-token context window.</p><p>The model is available now through QwenCloud's API and Token Plan, plus QwenWork and QwenStudio, at $1.50 per million input tokens and $4.50 output. Alibaba says it beats its predecessor on its own Work360 benchmark while cutting average task cost by about 62%. Smaller open-weight Qwen 4 models are promised soon; Qwen4-Max itself is API-only.</p>]]></description>
     </item>
 </channel>
 </rss>
