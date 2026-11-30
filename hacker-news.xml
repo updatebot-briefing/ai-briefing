@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 21:11:52 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:11:20 GMT</lastBuildDate>
+    
     
     
     
@@ -28,6 +29,14 @@
     
     
     <item>
+      <title>Hacker News top 10 — Mon, Nov 30</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 21:10:53 GMT</pubDate>
+      <enclosure url="https://www.thehawk.in/hk-api/og?u=https%3A%2F%2Fmedia.thehawk.in%2F352b7313-f12e-4e10-8c20-f796bc4b3bfa%2Fmp-german-it-engineer-found-dead-in-bhopal-f55ec5d5-c681-45d1-82d8-22455bf5e3c2.webp&amp;r=16x9" type="image/jpeg" length="0"/>
+      <description><![CDATA[<img src="https://www.thehawk.in/hk-api/og?u=https%3A%2F%2Fmedia.thehawk.in%2F352b7313-f12e-4e10-8c20-f796bc4b3bfa%2Fmp-german-it-engineer-found-dead-in-bhopal-f55ec5d5-c681-45d1-82d8-22455bf5e3c2.webp&amp;r=16x9" alt="Top story preview"/><p>The top 10 stories on the Hacker News front page on Monday, Nov 30, 2026, in front-page order.</p><ol><li><p><strong><a href="https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal">Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal</a></strong> · thehawk.in</p><p>Heretic developer Philip Emanuel Weidmann found dead in Bhopal</p><p><a href="https://news.ycombinator.com/item?id=50704996">121 points · 24 comments</a></p></li><li><p><strong><a href="https://twitter.com/justalexoki/status/2127397764250456277">Cryptanalytic result from Anthropic: paper title leaked</a></strong> · twitter.com</p><p>Anthropic cryptanalysis paper title leaks ahead of publication</p><p><a href="https://news.ycombinator.com/item?id=50701252">335 points · 460 comments</a></p></li><li><p><strong><a href="https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html">Behringer shuts down its German development center after 37 Years</a></strong> · synthanatomy.com</p><p>Behringer closes German development center after 37 years</p><p><a href="https://news.ycombinator.com/item?id=50705876">32 points · 8 comments</a></p></li><li><p><strong><a href="https://github.com/QuixiAI/nvdriver">Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</a></strong> · github.com</p><p>Clean-room open-source Rust Linux kernel driver for Nvidia GPUs</p><p><a href="https://news.ycombinator.com/item?id=50698903">687 points · 367 comments</a></p></li><li><p><strong><a href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da">Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet</a></strong> · netflixtechblog.com</p><p>Netflix's GlowNet upgrades low-fidelity media to production HDR</p><p><a href="https://news.ycombinator.com/item?id=50704184">72 points · 28 comments</a></p></li><li><p><strong><a href="https://scottaaronson.blog/?p=10405">Quantum Quasi-polynomial algorithms for lattice problems</a></strong> · scottaaronson.blog</p><p>Quantum quasi-polynomial algorithms for lattice problems</p><p><a href="https://news.ycombinator.com/item?id=50704958">50 points · 7 comments</a></p></li><li><p><strong><a href="https://www.crowdgpt.net/">CrowdGPT – A Collaboratively Trained AI</a></strong> · crowdgpt.net</p><p>CrowdGPT: a collaboratively trained AI</p><p><a href="https://news.ycombinator.com/item?id=50705136">37 points · 18 comments</a></p></li><li><p><strong><a href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/">DoorDash reduced LLM search costs by 98% without losing accuracy</a></strong> · careersatdoordash.com</p><p>DoorDash cut LLM search costs 98% with no accuracy loss</p><p><a href="https://news.ycombinator.com/item?id=50703563">126 points · 97 comments</a></p></li><li><p><strong><a href="https://weights-as-code.pages.dev/">I built an LLM where Gemini 4 wrote the initial weights as code</a></strong> · weights-as-code.pages.dev</p><p>An LLM whose initial weights Gemini 4 wrote as code</p><p><a href="https://news.ycombinator.com/item?id=50699217">429 points · 143 comments</a></p></li><li><p><strong><a href="https://piyh.github.io/transistor-history-vs-flagship-devices/">A 5090 has more transistors than existed on the planet in 1972</a></strong> · piyh.github.io</p><p>A 5090 has more transistors than existed on Earth in 1972</p><p><a href="https://news.ycombinator.com/item?id=50703799">215 points · 87 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Sun, Nov 29</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-11-29</guid>
