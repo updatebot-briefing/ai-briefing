@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 21:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:00:58 GMT</lastBuildDate>
             
     
     
@@ -92,7 +92,17 @@
     
     
     
+    
     <item>
+      <title>Amodei: Anthropic delays next model, proposes 'speed limits' on self-improving AI</title>
+      <link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-30-amodei-pace-frontier-part-2</guid>
+      <pubDate>Mon, 30 Nov 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab" alt=""/></p>
+<p>Anthropic CEO Dario Amodei published <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">"We Must Pace the Frontier, Part 2"</a> on Nov 30, laying out five principles for frontier AI law, including a 60-90 day waiting period before a new model can help build its successor. Anthropic itself will wait 14 days.</p><p>Anthropic also delayed pretraining of its next frontier model by at least six weeks, from November to January, to strengthen weight security and alignment, paused general releases of new frontier models, and is moving 100+ staff into safety work. No safety incident prompted the delay, Amodei said.</p>]]></description>
+    </item>
+<item>
       <title>Alibaba's Qwen overtakes Meta's Llama as the default open model</title>
       <link>https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-30-qwen-overtakes-llama</guid>
@@ -604,13 +614,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-16-openai-researchers-200k</guid>
       <pubDate>Mon, 16 Nov 2026 18:38:00 GMT</pubDate>
       <description><![CDATA[<p>OpenAI announced on Nov 16 it is doubling its <a href="https://openai.com/index/chatgpt-for-academic-researchers/">ChatGPT for Academic Researchers</a> program to 200,000 scientists, mathematicians, and engineers. Applications for 50,000 new grants open Nov 23, awarded first-come, first-served.</p><p>Each grant covers the recipient plus up to two collaborators. One change: new grants get ChatGPT Plus instead of Pro, after OpenAI found most pilot usage stayed within Plus limits. A companion study of 1,819 pilot researchers found they estimated the same work would take nearly twice as long without AI — a self-reported figure OpenAI cautions proves nothing about faster discovery.</p>]]></description>
-    </item>
-<item>
-      <title>Perplexity launches Frontier Research, a 10,000-GPU bet on automating science</title>
-      <link>https://research.perplexity.ai</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-16-perplexity-frontier-research</guid>
-      <pubDate>Mon, 16 Nov 2026 19:46:19 GMT</pubDate>
-      <description><![CDATA[<p>Perplexity launched <a href="https://research.perplexity.ai">Frontier Research</a> on Nov 16, a new research arm aiming to build an automated research scientist — an AI system that can conduct research on its own. It is backed by more than 10,000 GPUs and led by Andrew Gordon Wilson.</p><p>The work spans six areas: multi-agent orchestration, pre-training, continual learning, reinforcement learning, systems, and evaluations. Perplexity says it will publish papers, models, data, and benchmarks openly, and is hiring in San Francisco, Palo Alto, New York, and London.</p>]]></description>
     </item>
 </channel>
 </rss>
