@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 21:06:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:07:21 GMT</lastBuildDate>
+<item>
+<title>Cursor is now Grok Build as SpaceX unifies its AI coding tools</title>
+<link>https://grok.com/news/cursor-is-now-grok-build</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-11-30-cursor-now-grok-build</guid>
+<pubDate>Mon, 30 Nov 2026 19:44:22 GMT</pubDate>
+<enclosure url="https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png" alt=""/></p>
+<p>SpaceX announced today that Cursor is now Grok Build, folding Cursor and its own Grok coding tools into one brand three months after closing the Cursor acquisition.</p><p>The Cursor desktop app becomes Grok Build, with a rewritten Agents Window — now in open beta — that SpaceX says loads faster, uses less memory and is 3x more responsive. The terminal Grok Build tool keeps its interface but gains Cursor's agent harness and third-party models.</p><p>From Dec 7, tag @Build instead of @Cursor in Slack, GitHub and Linear. Grok Bot stays a separate product for general work.</p>]]></description>
+</item>
 <item>
 <title>Reuters put Meta's Muse through a holiday shopping test — mixed results</title>
 <link>https://dailyfoxnews.com/news/73947/can-an-ai-shopping-assistant-make-santa-s-job-easier</link>
@@ -536,18 +545,6 @@
 <p>Meta launched Muse on Apple Watch and Android Wear OS on Nov 9, which <a href="https://x.com/alexandr_wang/status/2119918987543032038">Alexandr Wang announced on X</a> as a "Muse launch alert."</p>
 <p>On the watch you can text Muse, dictate to it, or call it, and a watch-face complication opens it in one tap, <a href="https://www.macrumors.com/2026/11/09/meta-muse-apple-watch/">MacRumors reports</a>. The Apple Watch app ships in version 15.0 of the Muse iOS app.</p>
 <p><a href="https://www.theverge.com/tech/1030492/muse-is-now-available-on-smartwatches">The Verge</a> also confirmed Wear OS support, while <a href="https://appleinsider.com/articles/26/11/09/metas-muse-ai-now-has-an-apple-watch-app-which-you-shouldnt-install">AppleInsider</a> urged readers to skip it over privacy concerns.</p>
-]]></description>
-</item>
-<item>
-<title>Hermes Cloud agents now open in a browser tab with the full Hermes Desktop interface</title>
-<link>https://x.com/NousResearch/status/2119851439904510217</link>
-<guid isPermaLink="false">updatebot-agents-2026-11-09-hermes-cloud-browser-tab</guid>
-<pubDate>Tue, 10 Nov 2026 01:09:57 GMT</pubDate>
-<enclosure url="https://web-assets.nousresearch.com/marketing/06307482b9b93bbbf8172fdbdae5073cab3326bb/assets/hermes-landing/cloud/cloud-card.png" type="image/jpeg" length="0"/>
-<description><![CDATA[<img src="https://web-assets.nousresearch.com/marketing/06307482b9b93bbbf8172fdbdae5073cab3326bb/assets/hermes-landing/cloud/cloud-card.png" alt="Hermes Cloud"/>
-<p><a href="https://x.com/NousResearch/status/2119851439904510217">Nous Research said on Nov 9</a> that Hermes Cloud agents now open in a browser tab with the same interface as Hermes Desktop.</p>
-<p>You launch a personal agent in <a href="https://portal.nousresearch.com/cloud">Nous Portal</a> by picking a name and a model. Nous hosts it 24/7 in its own container, so it can run scheduled jobs and answer you on any channel while your laptop is closed.</p>
-<p>Chats, Group Chats, plugins and settings work the same as on your own computer, and you can connect Hermes Desktop to the cloud agent to continue the same chats. Plus, Super and Ultra plans each include one Cloud agent.</p>
 ]]></description>
 </item>
 </channel>
