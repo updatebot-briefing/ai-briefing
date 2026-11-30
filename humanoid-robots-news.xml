@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:13:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:08:53 GMT</lastBuildDate>
 
     
     
@@ -56,7 +56,17 @@
     
     
     
+    
     <item>
+      <title>Unitree robots move into Yijing Auto showrooms in three-phase deal</title>
+      <link>https://finance.biggo.com/news/6fd9ec3b-a618-4883-b2bc-c022fd9b5776</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-30-unitree-yijing-showrooms</guid>
+      <pubDate>Mon, 30 Nov 2026 07:05:52 GMT</pubDate>
+      <enclosure url="https://img.biggo.com/jCYTYS_dwp9mENzDvcIdqOHPp63-PPTQjSsS1yigjHc/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzZmZDllYzNiLWE2MTgtNDg4My1iMmJjLWMwMjJmZDliNTc3Nl8xNzk2MDIyNTI0X2RlZmF1bHQud2VicA.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://img.biggo.com/jCYTYS_dwp9mENzDvcIdqOHPp63-PPTQjSsS1yigjHc/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzZmZDllYzNiLWE2MTgtNDg4My1iMmJjLWMwMjJmZDliNTc3Nl8xNzk2MDIyNTI0X2RlZmF1bHQud2VicA.jpg" alt="" /></p>
+<p>Unitree Robotics and Yijing Auto signed a strategic cooperation agreement on Nov. 30 at the 2026 Sichuan Province Robot Industry Development Conference, covering R&amp;D, production, supply, sales and service in three phases.</p><p>First, Unitree robots will staff Yijing showroom floors for greeting, sales guidance and interactive companionship, with jointly developed sales-guidance modules. Later phases cover co-developed vehicle-robot products and joint smart-factory construction. Unitree robots also performed at Yijing's booth at the Guangzhou auto show the same day.</p>]]></description>
+    </item>
+<item>
       <title>UBTech launches Walker S3 industrial humanoid with 2,070 TOPS compute</title>
       <link>https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-29-ubtech-walker-s3</guid>
@@ -655,22 +665,6 @@
 <li>Three quarters of Unitree's humanoid revenue in the first nine months of 2025 came from research and education, and less than 5% from factories or other industrial customers. Chen notes that half or more of the "industry" category was robots giving guided tours.</li>
 </ul>
 <p>Chen discloses investments in several US hardware firms, including Minerva, a US humanoid maker. Sources: <a href="https://www.humanoidsdaily.com/news/unitree-hangzhou-factory-manual-assembly-josef-chen">Humanoids Daily</a>; <a href="https://josef.cn/blog/unitree">Chen's factory notes</a>.</p>]]></description>
-  </item>
-<item>
-    <title>Musk says Tesla will probably rent Optimus robots, with build cost ~$30K falling toward $20K</title>
-    <link>https://www.notateslaapp.com/news/4959/musk-tesla-will-rent-optimus-robots-instead-of-selling-them</link>
-    <guid isPermaLink="false">updatebot-humanoid-2026-11-06-musk-optimus-rent-baron</guid>
-    <pubDate>Fri, 06 Nov 2026 17:15:00 -0800</pubDate>
-    <enclosure url="https://www.notateslaapp.com/img/containers/article_images/optimus/optimus-gen-3-eth-zurich.webp/104cfdf0eecac83331e34fe1cec7ea74/optimus-gen-3-eth-zurich.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<img src="https://www.notateslaapp.com/img/containers/article_images/optimus/optimus-gen-3-eth-zurich.webp/104cfdf0eecac83331e34fe1cec7ea74/optimus-gen-3-eth-zurich.jpg"/>
-<p>At the 33rd Annual Baron Investment Conference on Nov 6, Elon Musk said Tesla will <strong>probably rent</strong> Optimus humanoid robots rather than sell them outright, when asked whether the company would rent or sell the bots.</p>
-<ul>
-<li>Build-cost estimate: about as much as a car at first (~$30,000), falling toward ~$20,000 over time — these are manufacturing costs, not rental prices.</li>
-<li>No rental price, term length or customer eligibility has been announced.</li>
-<li>External company deliveries remain targeted around late 2027; early Fremont production is already running on a line sized for up to 1 million units a year.</li>
-<li>Musk also said a sufficiently capable humanoid should deliver at least five times a human's weekly productivity by working continuously (company target, not demonstrated at scale).</li>
-</ul>
-<p>Label the rental preference as a conference remark with a hedge ("probably"), not a locked commercial program. Sources: <a href="https://www.notateslaapp.com/news/4959/musk-tesla-will-rent-optimus-robots-instead-of-selling-them">Not a Tesla App</a>; Baron conference coverage on X.</p>]]></description>
   </item>
 </channel>
 </rss>
