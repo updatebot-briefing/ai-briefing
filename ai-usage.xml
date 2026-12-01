@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 28 Nov 2026 21:13:47 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 21:08:50 GMT</lastBuildDate>
+    
     
     
     
@@ -17,6 +18,14 @@
     
     
     <item>
+<title>Five-way comparison: Duet vs Grok Bot vs Muse vs Dots vs Gemini Intelligence on price and limits</title>
+<link>https://agentpedia.codes/blog/claude-duet-vs-grok-bot-vs-meta-muse-vs-chatgpt-dots</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-01-five-agents-compared</guid>
+<pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://agentpedia.codes/images/blog/claude-duet-vs-grok-bot-vs-meta-muse-vs-chatgpt-dots/hero-v2.webp" type="image/webp" length="0"/>
+<description><![CDATA[<img src="https://agentpedia.codes/images/blog/claude-duet-vs-grok-bot-vs-meta-muse-vs-chatgpt-dots/hero-v2.webp" alt=""/><p>A new comparison dated Nov 30 lines up the five always-on agents on price, availability and limits, from vendor pages: Duet is free inside Claude Pro/Max/Ultra but waitlisted; Grok Bot is included from $30/mo Premium; Muse is free with a usage limit; dots' first dot is included on Pro and Business Premium; Gemini Intelligence is a phone tier with no agent fee.</p><p>It flags the gaps: three of the five are gated, background work eats the same plan limits as chat and coding, and prices and regions moved several times in six weeks. No hands-on testing — a paper comparison only.</p>]]></description>
+    </item>
+<item>
 <title>BenchLeader: Claude Ultra worth ~62x its price in API usage vs 21x for Google AI Ultra 20x</title>
 <link>https://www.benchleader.com/coding-plans/claude-ultra-vs-google-ai-ultra-20x</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-11-28-claude-ultra-vs-google-ai-ultra</guid>
