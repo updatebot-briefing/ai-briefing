@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 21:06:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:07:44 GMT</lastBuildDate>
+<item>
+<title>DataDome: Muse took 53% of AI-agent traffic on Black Friday, agent visits up 47%</title>
+<link>https://ppc.land/ai-agents-outgrew-human-visitors-47-to-28-on-black-friday-datadome-finds/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-01-datadome-muse-black-friday</guid>
+<pubDate>Mon, 30 Nov 2026 16:30:00 GMT</pubDate>
+<enclosure url="https://ppc.land/content/images/2026/12/datadome-black-friday-ai-agent-traffic-meta-muse-robot-shoppers-race-to-checkout.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://ppc.land/content/images/2026/12/datadome-black-friday-ai-agent-traffic-meta-muse-robot-shoppers-race-to-checkout.jpg" alt=""/></p>
+<p>AI-agent traffic on retail sites rose 47% on Black Friday vs the pre-sale days, outpacing human traffic at 28%, according to early DataDome figures released Nov 30. Meta's Muse accounted for 53% of all AI-agent traffic on those sites.</p><p>Muse also took 49% of AI-agent requests to cart and checkout pages on Black Friday, and 58% over the weekend. The figures are unaudited, from DataDome's retail customers only, and count traffic — not orders.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot 1.4.0: event-triggered routines that can buy, plus data-broker opt-outs</title>
 <link>https://x.ai/changelog/bot</link>
@@ -528,18 +537,6 @@
 <description><![CDATA[<p>The official Grok Bot account <a href="https://x.com/bot/status/2119871982946971659">posted on Nov 9 around 11:17am PT</a> that it has reset weekly limits for all Grok Bot users.</p>
 <p>The reset follows a week of complaints on X about tighter Grok Bot usage caps, after Elon Musk said running the agent costs far more than subscriptions bring in.</p>
 <p>The post gave no sign that the caps themselves changed, so this looks like a one-time reset rather than a new allowance. The <a href="https://x.ai/changelog/bot">Grok Bot changelog</a> is still on v0.79.3 from Nov 6.</p>
-]]></description>
-</item>
-<item>
-<title>OpenAI dots can now connect to several of your computers and pick which one runs each task</title>
-<link>https://x.com/OpenAIDevs/status/2119883176726409645</link>
-<guid isPermaLink="false">updatebot-agents-2026-11-09-dots-multiple-local-computers</guid>
-<pubDate>Tue, 10 Nov 2026 01:09:57 GMT</pubDate>
-<enclosure url="https://pbs.twimg.com/amplify_video_thumb/2119883144707047424/img/CxuDM2R-jRXJG53z.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<img src="https://pbs.twimg.com/amplify_video_thumb/2119883144707047424/img/CxuDM2R-jRXJG53z.jpg" alt="dots multiple computers"/>
-<p><a href="https://x.com/OpenAIDevs/status/2119883176726409645">OpenAI Developers announced on Nov 9</a> that you can now connect multiple local computers to the same dot and choose which one it uses for a task.</p>
-<p>OpenAI's example is having the dot build and test your app on a dedicated machine while you keep coding on your laptop. Before this, a dot could link to only one desktop besides its own cloud computer.</p>
-<p>You add each machine from the dot's profile in the ChatGPT desktop app, and each task still runs on one computer at a time, according to <a href="https://hermes-ai.net/news/openai-s-dots-agents-can-now-control-multiple-computers-at-once/">a summary of the updated docs</a>. There is no extra charge beyond the existing dots plans.</p>
 ]]></description>
 </item>
 </channel>
