@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:12:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:13:44 GMT</lastBuildDate>
 
     
     
@@ -59,7 +59,17 @@
     
     
     
+    
     <item>
+      <title>China built 97% of humanoids shipped in early 2026; makers eye South Korea</title>
+      <link>https://dailyaibrief.com/news/china-humanoid-robots-97-percent-shipments-south-korea-keis-majS4zM4</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-china-97-percent-korea</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://dailyaibrief.com/og/ai-brief.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://dailyaibrief.com/og/ai-brief.png" alt="" /></p>
+<p>Of the 19,100 humanoid robots shipped worldwide in the first half of 2026, 97% were made in China, and shipments ran 3.7 times the year-earlier level, according to a Korea Employment Information Service report released Nov. 30 and covered by BusinessKorea.</p><p>Chinese makers now see high-wage South Korea as a key overseas market: labour savings there let buyers recoup a robot in about 18 months, versus more than two years in China. AgiBot aims for 30% of sales overseas this year and eventually over 50%, while Anyverse Dynamics is studying coffee-serving robots for South Korean cafes.</p>]]></description>
+    </item>
+<item>
       <title>Cenotian raises $48M to finance factory robot deployments</title>
       <link>https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-cenotian-48m-preseed</guid>
@@ -638,21 +648,5 @@
 </ul>
 <p>Why it matters: U.S. security rules are quickly becoming a market filter for humanoids, and clearance is now a selling point on its own.</p>]]></description>
 </item>
-<item>
-    <title>Figure's San Jose HQ fills with dozens of walking Figure 03 robots in new campus videos</title>
-    <link>https://www.humanoidsdaily.com/news/figure-hq-crawling-with-figure-03-robots-adcock-videos</link>
-    <guid isPermaLink="false">updatebot-humanoid-2026-11-07-figure-03-hq-campus-videos</guid>
-    <pubDate>Sat, 07 Nov 2026 17:25:00 -0800</pubDate>
-    <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/figure-03-robots-hq-lawn-CnpbEmuIQ1tox5pgNL1fXzNWzfNtkJ.webp" type="image/webp" length="0"/>
-    <description><![CDATA[<img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/figure-03-robots-hq-lawn-CnpbEmuIQ1tox5pgNL1fXzNWzfNtkJ.webp"/>
-<p>Figure founder Brett Adcock posted two roughly 90-second campus walkthroughs on Nov 6 and Nov 7 showing dozens of Figure 03 humanoids walking and standing around the company's San Jose headquarters — on the lawn, along outdoor paths, in the lobby beside employees with coffee, and on wireless charging pads by the entrance.</p>
-<ul>
-<li>The Nov 6 clip, captioned "One day the entire world will look like this," had drawn more than 5,000 likes and about 387,000 views by this evening. A second clip on Nov 7, captioned "F.03 humanoid robots," covers the same ground in the opposite direction.</li>
-<li>Adcock said in the spring that Figure had about 500 employees and wanted more humanoids than people walking the halls. <a href="https://www.humanoidsdaily.com/news/figure-hq-crawling-with-figure-03-robots-adcock-videos">Humanoids Daily</a> says the new videos suggest that goal is close, if it has not already been met.</li>
-<li>Figure marked its 1,000th Figure 03 in July and said in April that BotQ had reached one robot per hour. It has not published a production total since July, and Adcock did not say how many robots were on campus in the videos.</li>
-<li>Almost none of the robots in the clips are doing a task beyond walking or standing. Figure has named a few customer sites, including BMW's Spartanburg plant and Catalyst Brands in Reno, but has not said how many robots are doing paid work.</li>
-</ul>
-<p>These videos are a fleet-scale campus demo, not a new customer deployment. Sources: <a href="https://www.humanoidsdaily.com/news/figure-hq-crawling-with-figure-03-robots-adcock-videos">Humanoids Daily</a>; <a href="https://x.com/adcock_brett/status/2118830039710285953">Adcock's Nov 6 post on X</a>; <a href="https://x.com/adcock_brett/status/2119127304265949511">his Nov 7 follow-up</a>.</p>]]></description>
-  </item>
 </channel>
 </rss>
