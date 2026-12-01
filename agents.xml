@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 21:07:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:08:17 GMT</lastBuildDate>
+<item>
+<title>Meta opens orders for the $299 Muse Charm wearable, launching Dec 3</title>
+<link>https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-01-muse-charm</guid>
+<pubDate>Tue, 01 Dec 2026 18:18:00 GMT</pubDate>
+<enclosure url="https://images.macrumors.com/t/02ohApdpPSqbk0OumpAATXKAlC4=/400x0/article-new/2026/12/muse-charm.jpg?lossy" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://images.macrumors.com/t/02ohApdpPSqbk0OumpAATXKAlC4=/400x0/article-new/2026/12/muse-charm.jpg?lossy" alt=""/></p>
+<p>Meta opened orders today for the Muse Charm, a $299 wearable for its Muse AI agent, launching Dec 3 in the US. It has a small OLED screen for the Muse mascot, but voice is the main control, with a side button to wake the agent.</p><p>The Charm takes meeting notes, sends price-drop alerts, manages scheduling and can make purchases, with 24-hour battery, Verizon 5G and 12 months of cellular included. After that a paid plan is required, price not yet listed.</p>]]></description>
+</item>
 <item>
 <title>DataDome: Muse took 53% of AI-agent traffic on Black Friday, agent visits up 47%</title>
 <link>https://ppc.land/ai-agents-outgrew-human-visitors-47-to-28-on-black-friday-datadome-finds/</link>
@@ -528,16 +537,6 @@
 <pubDate>Tue, 10 Nov 2026 22:37:03 GMT</pubDate>
 <enclosure url="https://pbs.twimg.com/media/HWy-eg_bwAARy5W.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<img src="https://pbs.twimg.com/media/HWy-eg_bwAARy5W.jpg" alt="Grok Bot and Tailscale logos connected"/><p>The official Grok Bot account <a href="https://x.com/bot/status/2120279511707386263">announced on Tuesday afternoon</a> that Grok Bot can now join your personal or company tailnets on Tailscale, the private networking service.</p><p>That lets your Bot securely reach private MCP servers, internal tools, and apps on your own network without exposing them to the public internet. Tailscale support first showed up in Grok Bot 0.77 prerelease builds in late October, and this is the official rollout.</p><p>The <a href="https://x.ai/changelog/bot">Grok Bot changelog</a> doesn't have a matching entry yet, so setup details may land there with the next release notes.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot resets weekly usage limits for every user</title>
-<link>https://x.com/bot/status/2119871982946971659</link>
-<guid isPermaLink="false">updatebot-agents-2026-11-09-grok-bot-weekly-limit-reset</guid>
-<pubDate>Tue, 10 Nov 2026 01:09:57 GMT</pubDate>
-<description><![CDATA[<p>The official Grok Bot account <a href="https://x.com/bot/status/2119871982946971659">posted on Nov 9 around 11:17am PT</a> that it has reset weekly limits for all Grok Bot users.</p>
-<p>The reset follows a week of complaints on X about tighter Grok Bot usage caps, after Elon Musk said running the agent costs far more than subscriptions bring in.</p>
-<p>The post gave no sign that the caps themselves changed, so this looks like a one-time reset rather than a new allowance. The <a href="https://x.ai/changelog/bot">Grok Bot changelog</a> is still on v0.79.3 from Nov 6.</p>
-]]></description>
 </item>
 </channel>
 </rss>
