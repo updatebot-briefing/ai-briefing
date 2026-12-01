@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:13:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:14:17 GMT</lastBuildDate>
 
     
     
@@ -60,7 +60,17 @@
     
     
     
+    
     <item>
+      <title>Guangxiang Technology closes Pre-A round led by Primavera Capital</title>
+      <link>https://www.embodiedglobal.com/en/article/primavera-capital-leads-guangxiang-pre-a-round-2026</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-guangxiang-pre-a-primavera</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://embodiedglobal.com/images/news/primavera-capital-leads-guangxiang-pre-a-round-2026.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://embodiedglobal.com/images/news/primavera-capital-leads-guangxiang-pre-a-round-2026.png" alt="" /></p>
+<p>Guangxiang Technology, a Chinese embodied-AI company incubated by Tsinghua University's vehicle and AI schools, completed a Pre-A round of several hundred million yuan led by Primavera Capital, the company announced Nov. 30. It is the firm's fourth reported round within a year; the exact amount was not disclosed.</p><p>The money will fund core robotics technology, product refinement and deliveries at scale. Guangxiang says its industrial robots have been validated on automakers' production lines and have secured orders — a single-source account with the automakers unnamed, so the deployment picture is unverified.</p>]]></description>
+    </item>
+<item>
       <title>China built 97% of humanoids shipped in early 2026; makers eye South Korea</title>
       <link>https://dailyaibrief.com/news/china-humanoid-robots-97-percent-shipments-south-korea-keis-majS4zM4</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-china-97-percent-korea</guid>
@@ -633,20 +643,6 @@
 <li>The robots are not autonomous. A trained operator drives each one remotely through head and wrist cameras, and every visit is recorded to train future autonomous models.</li>
 </ul>
 <p>An <a href="https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/">MIT Technology Review</a> reporter who booked a visit found the robots thorough but slow, and a <a href="https://read.corematter.com/p/tau-robotics-humanoid-house-cleaning-review-san-francisco">customer review</a> said two robots finished about 80% of one floor in an hour before batteries needed swapping.</p>]]></description>
-</item>
-<item>
-<title>ATI Robotics' Sherpa Mecha factory humanoid cleared for continued U.S. sale after national-security review</title>
-<link>https://www.prnewswire.com/news-releases/ati-robotics-sherpa-mecha-humanoid-sherpa-10k-tugger-and-sherpa-flexfork-cleared-for-continued-us-sale-following-national-security-review-302932093.html</link>
-<guid isPermaLink="false">updatebot-humanoid-2026-11-08-ati-sherpa-mecha-us-clearance</guid>
-<pubDate>Mon, 09 Nov 2026 01:20:25 GMT</pubDate>
-<enclosure url="https://mmx.prnewswire.com/media/MS1831632/Ati-Robotics-Logo-002-Logo.jpg?id=OA3063051&amp;p=facebook" type="image/jpeg" length="0"/>
-<description><![CDATA[<img src="https://mmx.prnewswire.com/media/MS1831632/Ati-Robotics-Logo-002-Logo.jpg?id=OA3063051&amp;p=facebook" alt="ATI Robotics logo">
-<p>ATI Robotics says five of its platforms, including the Sherpa Mecha factory humanoid, the Sherpa 10K tugger and the Sherpa FlexFork, have been cleared from the FCC Covered List, the list that blocks foreign-built connected robots from new U.S. sales, under a notice dated Oct 30. The company announced it in a <a href="https://www.prnewswire.com/news-releases/ati-robotics-sherpa-mecha-humanoid-sherpa-10k-tugger-and-sherpa-flexfork-cleared-for-continued-us-sale-following-national-security-review-302932093.html">press release on Nov 6</a>.</p>
-<ul>
-<li>ATI says Sherpa Mecha is one of only two humanoids cleared so far and the only one built for factory work, so it can keep selling and servicing robots in the U.S. while most imported rivals can't.</li>
-<li>That "one of only two" claim and its deployment figures are company-reported, as the <a href="https://servobrief.com/briefing/2026-11-08">Servo briefing</a> notes.</li>
-</ul>
-<p>Why it matters: U.S. security rules are quickly becoming a market filter for humanoids, and clearance is now a selling point on its own.</p>]]></description>
 </item>
 </channel>
 </rss>
