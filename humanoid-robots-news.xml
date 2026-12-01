@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:14:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:14:51 GMT</lastBuildDate>
 
     
     
@@ -61,7 +61,17 @@
     
     
     
+    
     <item>
+      <title>NVIDIA unveils Halos safety platform; Agility and Boston Dynamics adopt it</title>
+      <link>https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-nvidia-halos-safeworld-benchmark</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:08 GMT</pubDate>
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/12/gtc-dc-robotics-1-960x540.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogs.nvidia.com/wp-content/uploads/2026/12/gtc-dc-robotics-1-960x540.jpg" alt="" /></p>
+<p>NVIDIA unveiled Halos, a full-stack safety platform for physical AI, at GTC Washington, D.C. on Dec. 1, pairing its IGX Thor edge AI platform with safety software and inspection for third-party certification. IGX Thor has earned IEC 61508 conformity certification from TÜV Rheinland.</p><p>Agility is adding Halos and IGX Thor to the Digit 5 humanoid's human-detection safety system, and Boston Dynamics has integrated Halos for warehouse work near staff. SafeWorld also launched a public robot safety benchmark built on NVIDIA Isaac Lab-Arena, scoring task completion, human detection and stopping speed.</p>]]></description>
+    </item>
+<item>
       <title>Guangxiang Technology closes Pre-A round led by Primavera Capital</title>
       <link>https://www.embodiedglobal.com/en/article/primavera-capital-leads-guangxiang-pre-a-round-2026</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-guangxiang-pre-a-primavera</guid>
@@ -628,21 +638,6 @@
 <li>The same report cites market researcher SAG saying Chinese makers took more than 97% of global humanoid shipments in the first half of 2026, with AgiBot (about 8,400 units) passing Unitree (about 5,900) for the first time.</li>
 </ul>
 <p>Why it matters: it is one of the fastest consumer embodied-AI production ramps reported so far, though the company hasn't said how many units have actually been delivered to customers.</p>]]></description>
-</item>
-<item>
-<title>Tau Robotics' teleoperated humanoid house cleaners go viral as it adds weekly subscriptions at $60 a visit</title>
-<link>https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/</link>
-<guid isPermaLink="false">updatebot-humanoid-2026-11-08-tau-robotics-home-cleaning-subscriptions</guid>
-<pubDate>Mon, 09 Nov 2026 01:20:25 GMT</pubDate>
-<enclosure url="https://wp.technologyreview.com/wp-content/uploads/2026/11/TauRobot-3up.jpg?resize=1200,600" type="image/jpeg" length="0"/>
-<description><![CDATA[<img src="https://wp.technologyreview.com/wp-content/uploads/2026/11/TauRobot-3up.jpg?resize=1200,600" alt="Tau Robotics humanoid cleaning an apartment">
-<p>Videos of Tau Robotics' humanoid "Sergey" scrubbing a toilet in a San Francisco home were among the most-shared robot clips on X this weekend. The San Francisco startup runs an invite-only home-cleaning service using modified Unitree G1 humanoids, and it has now moved past its $30-per-robot-hour pilot pricing.</p>
-<ul>
-<li>Tau's <a href="https://www.tau-robotics.com/service-terms">service terms</a> now list $50 per humanoid per hour, with two robots normally sent, so a one-hour visit is $100.</li>
-<li>Recurring plans are cheaper: <a href="https://the-gadgeteer.com/2026/11/06/tau-robotics-robot-cleaner-subscriptions/">The Gadgeteer</a> reports $60 a visit weekly, $80 every two weeks and $90 every four weeks.</li>
-<li>The robots are not autonomous. A trained operator drives each one remotely through head and wrist cameras, and every visit is recorded to train future autonomous models.</li>
-</ul>
-<p>An <a href="https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/">MIT Technology Review</a> reporter who booked a visit found the robots thorough but slow, and a <a href="https://read.corematter.com/p/tau-robotics-humanoid-house-cleaning-review-san-francisco">customer review</a> said two robots finished about 80% of one floor in an hour before batteries needed swapping.</p>]]></description>
 </item>
 </channel>
 </rss>
