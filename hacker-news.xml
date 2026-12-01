@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 21:11:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:11:14 GMT</lastBuildDate>
+    
     
     
     
@@ -29,6 +30,13 @@
     
     
     <item>
+      <title>Hacker News top 10 — Tue, Dec 1</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 21:10:00 GMT</pubDate>
+      <description><![CDATA[<p>The top 10 stories on the Hacker News front page on Tuesday, Dec 1, 2026, in front-page order.</p><ol><li><p><strong><a href="https://adventofcode.com/">Advent of Code 2026</a></strong> · adventofcode.com</p><p>Advent of Code 2026 is live — daily coding puzzles through December</p><p><a href="https://news.ycombinator.com/item?id=50698717">189 points · 438 comments</a></p></li><li><p><strong><a href="https://www.aboutamazon.com/amazon-ergo">Amazon Ergo: A fast, cost-effective open-weights model</a></strong> · aboutamazon.com</p><p>Amazon's new open-weights model Ergo, built for fast, low-cost inference</p><p><a href="https://news.ycombinator.com/item?id=50718402">404 points · 184 comments</a></p></li><li><p><strong><a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live">ATProto's private data protocol is now in beta</a></strong> · atproto.com</p><p>ATProto's private data protocol Spaces enters public beta</p><p><a href="https://news.ycombinator.com/item?id=50719485">91 points · 34 comments</a></p></li><li><p><strong><a href="https://deadline.com/2026/12/michael-caine-dead-2-1237237066/">Michael Caine has died</a></strong> · deadline.com</p><p>Michael Caine has died, aged 93, Deadline reports</p><p><a href="https://news.ycombinator.com/item?id=50717648">249 points · 114 comments</a></p></li><li><p><strong><a href="https://astral.sh/blog/ty-1.0">Ty 1.0: Fast Python type checker and language server</a></strong> · astral.sh</p><p>Ty 1.0: Astral's fast Python type checker and language server</p><p><a href="https://news.ycombinator.com/item?id=50717444">277 points · 63 comments</a></p></li><li><p><strong><a href="https://www.argmin.net/p/cryptopocalypse">Cryptopocalypse</a></strong> · argmin.net</p><p>Cryptopocalypse: a long read on the coming post-quantum break</p><p><a href="https://news.ycombinator.com/item?id=50716305">354 points · 194 comments</a></p></li><li><p><strong><a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache">Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses</a></strong> · requesty.ai</p><p>Claude's 5-min vs GPT's 30-min prompt cache: the cost of pauses</p><p><a href="https://news.ycombinator.com/item?id=50717029">262 points · 113 comments</a></p></li><li><p><strong><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">CellGemma: Predicting cell responses to help accelerate cancer research</a></strong> · blog.google</p><p>Google DeepMind's CellGemma predicts cell responses to aid cancer research</p><p><a href="https://news.ycombinator.com/item?id=50717614">121 points · 24 comments</a></p></li><li><p><strong><a href="https://hugo0.com/micromorts">Micromorts – visualizing your chances of dying doing everyday activities</a></strong> · hugo0.com</p><p>Micromorts: visualize your odds of dying doing everyday activities</p><p><a href="https://news.ycombinator.com/item?id=50715275">248 points · 135 comments</a></p></li><li><p><strong><a href="https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/">TCP/IP over the air with LinHT</a></strong> · m17project.org</p><p>TCP/IP over the air with LinHT, an open radio protocol</p><p><a href="https://news.ycombinator.com/item?id=50687515">56 points · 9 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Mon, Nov 30</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-11-30</guid>
