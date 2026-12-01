@@ -7,7 +7,14 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 21:07:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:06:57 GMT</lastBuildDate>
+<item>
+<title>Grok Bot 1.4.0: event-triggered routines that can buy, plus data-broker opt-outs</title>
+<link>https://x.ai/changelog/bot</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-01-grok-bot-1-4-0</guid>
+<pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+<description><![CDATA[<p>SpaceXAI shipped Grok Bot 1.4.0 on Nov 30. Routines can now start on events — an email, a Slack alert, a new pull request — instead of only on a schedule, and event-triggered routines cost no credits on idle checks.</p><p>Routines you allow can now finish a checkout within a limit you set, with a per-routine buy permission card showing the saved card. The Bot can also opt you out of data-broker sites, reporting each as Done, Waiting or Blocked.</p>]]></description>
+</item>
 <item>
 <title>Cursor is now Grok Build as SpaceX unifies its AI coding tools</title>
 <link>https://grok.com/news/cursor-is-now-grok-build</link>
@@ -533,18 +540,6 @@
 <p><a href="https://x.com/OpenAIDevs/status/2119883176726409645">OpenAI Developers announced on Nov 9</a> that you can now connect multiple local computers to the same dot and choose which one it uses for a task.</p>
 <p>OpenAI's example is having the dot build and test your app on a dedicated machine while you keep coding on your laptop. Before this, a dot could link to only one desktop besides its own cloud computer.</p>
 <p>You add each machine from the dot's profile in the ChatGPT desktop app, and each task still runs on one computer at a time, according to <a href="https://hermes-ai.net/news/openai-s-dots-agents-can-now-control-multiple-computers-at-once/">a summary of the updated docs</a>. There is no extra charge beyond the existing dots plans.</p>
-]]></description>
-</item>
-<item>
-<title>Meta's Muse agent arrives on Apple Watch and Wear OS</title>
-<link>https://www.macrumors.com/2026/11/09/meta-muse-apple-watch/</link>
-<guid isPermaLink="false">updatebot-agents-2026-11-09-muse-smartwatches</guid>
-<pubDate>Tue, 10 Nov 2026 01:09:57 GMT</pubDate>
-<enclosure url="https://images.macrumors.com/t/Xim5fv6t6cpkTIwvTX8EpK9xui8=/1874x/article-new/2026/11/muse-apple-watch-app.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<img src="https://images.macrumors.com/t/Xim5fv6t6cpkTIwvTX8EpK9xui8=/1874x/article-new/2026/11/muse-apple-watch-app.jpg" alt="Muse on Apple Watch"/>
-<p>Meta launched Muse on Apple Watch and Android Wear OS on Nov 9, which <a href="https://x.com/alexandr_wang/status/2119918987543032038">Alexandr Wang announced on X</a> as a "Muse launch alert."</p>
-<p>On the watch you can text Muse, dictate to it, or call it, and a watch-face complication opens it in one tap, <a href="https://www.macrumors.com/2026/11/09/meta-muse-apple-watch/">MacRumors reports</a>. The Apple Watch app ships in version 15.0 of the Muse iOS app.</p>
-<p><a href="https://www.theverge.com/tech/1030492/muse-is-now-available-on-smartwatches">The Verge</a> also confirmed Wear OS support, while <a href="https://appleinsider.com/articles/26/11/09/metas-muse-ai-now-has-an-apple-watch-app-which-you-shouldnt-install">AppleInsider</a> urged readers to skip it over privacy concerns.</p>
 ]]></description>
 </item>
 </channel>
