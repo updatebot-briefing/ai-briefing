@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:12:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:12:56 GMT</lastBuildDate>
 
     
     
@@ -58,7 +58,17 @@
     
     
     
+    
     <item>
+      <title>Cenotian raises $48M to finance factory robot deployments</title>
+      <link>https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-cenotian-48m-preseed</guid>
+      <pubDate>Tue, 01 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://cdn.tech.eu/uploads/2026/11/untitled-design-51-485.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://cdn.tech.eu/uploads/2026/11/untitled-design-51-485.png" alt="" /></p>
+<p>Cenotian, a Dublin- and London-based market maker for robotics founded in April 2026, raised $48 million in pre-seed funding led by Plural, the company announced Dec. 1. The round mixes equity and debt, with Revent, Pareto and 2100 among the backers.</p><p>Its platform combines AI underwriting with technical checks by specialists to judge whether a proposed system can do the factory's production task, then pays for the whole deployment upfront. Cenotian wants to turn robot projects into an asset class institutional investors can buy.</p>]]></description>
+    </item>
+<item>
       <title>AgiBot reportedly closes new round valuing it above 60 billion yuan</title>
       <link>https://dailyaibrief.com/news/agibot-raises-several-billion-yuan-at-a-valuation-above-60-billion-yuan-H1PF0RLZ</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-agibot-60b-yuan-round</guid>
@@ -643,22 +653,6 @@
 <li>Almost none of the robots in the clips are doing a task beyond walking or standing. Figure has named a few customer sites, including BMW's Spartanburg plant and Catalyst Brands in Reno, but has not said how many robots are doing paid work.</li>
 </ul>
 <p>These videos are a fleet-scale campus demo, not a new customer deployment. Sources: <a href="https://www.humanoidsdaily.com/news/figure-hq-crawling-with-figure-03-robots-adcock-videos">Humanoids Daily</a>; <a href="https://x.com/adcock_brett/status/2118830039710285953">Adcock's Nov 6 post on X</a>; <a href="https://x.com/adcock_brett/status/2119127304265949511">his Nov 7 follow-up</a>.</p>]]></description>
-  </item>
-<item>
-    <title>Atlas battery pack to use 70 Samsung SDI 2170 cells totaling about 1.3 kWh, report says</title>
-    <link>https://www.thelec.net/news/articleView.html?idxno=15385</link>
-    <guid isPermaLink="false">updatebot-humanoid-2026-11-07-atlas-samsung-sdi-70-cells</guid>
-    <pubDate>Sat, 07 Nov 2026 17:25:00 -0800</pubDate>
-    <enclosure url="https://cdn.thelec.net/news/photo/202611/15385_15707_5411.png" type="image/png" length="0"/>
-    <description><![CDATA[<img src="https://cdn.thelec.net/news/photo/202611/15385_15707_5411.png"/>
-<p><strong>Unconfirmed industry report.</strong> <a href="https://www.thelec.net/news/articleView.html?idxno=15385">The Elec</a>, citing industry sources on Nov 6, says Hyundai Motor has finalized battery specs for Boston Dynamics' Atlas humanoid: each robot will use 70 cylindrical Samsung SDI 2170 cells (21 mm by 70 mm, 5,000 mAh each), for a pack of about 1.3 kWh.</p>
-<ul>
-<li>LG Energy Solution has also been selected as a supplier, but Samsung SDI is expected to handle most of the initial volume while production remains small.</li>
-<li>A capacity figure is not a runtime. How long Atlas can work still depends on the task, payload, motion and onboard compute. The Elec cites a typical humanoid operating window of about two to four hours; that has not been demonstrated publicly for this pack.</li>
-<li>Boston Dynamics has previously said Atlas can navigate to a charging station, swap its own batteries and return to work.</li>
-<li>The report repeats that Atlas mass production is scheduled for 2028 or later. Neither Boston Dynamics nor Samsung SDI has confirmed the cell count or pack size.</li>
-</ul>
-<p>The Oct 28 coverage that Samsung SDI and LG Energy Solution were in the Atlas battery lineup still stands; this is the first published pack specification. Also: <a href="https://www.humanoidsdaily.com/news/samsung-sdi-atlas-battery-70-cells-1-3-kwh">Humanoids Daily</a>.</p>]]></description>
   </item>
 </channel>
 </rss>
