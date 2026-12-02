@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 21:05:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:06:00 GMT</lastBuildDate>
+<item>
+<title>Hermes Agent v0.23.6 rolls up ~586 PRs</title>
+<link>https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-02-hermes-v0-23-6</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://opengraph.githubassets.com/41c7a95a69a6c3fd5e9deab3773e544af598016a2bc58670e1cf988a68bebeed/NousResearch/hermes-agent/releases/tag/v0.23.6" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://opengraph.githubassets.com/41c7a95a69a6c3fd5e9deab3773e544af598016a2bc58670e1cf988a68bebeed/NousResearch/hermes-agent/releases/tag/v0.23.6" alt=""/></p>
+<p>Nous Research shipped Hermes Agent v0.23.6 on Dec 1, a patch rolling up about 586 merged PRs since v0.23.5 — 2,533 non-merge commits across nearly 5,000 files.</p><p>Feishu/Lark, QQ Bot, DingTalk and Weixin now run as plugins instead of in core, and the ByteRover and RetainDB memory providers are removed. Also in the window: a cron Inbox for scheduled-job results, /loop --forever and --later, and /usage showing whether the prompt cache is live or cold. See the <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6">release notes</a>.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot 1.6.0: steadier routines and voice calls</title>
 <link>https://x.ai/changelog/bot</link>
@@ -526,16 +535,6 @@
 <description><![CDATA[<p>Nous Research shipped <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1">Hermes Agent v0.23.1</a> on Nov 9 (about 5:42pm PT), a patch that rolls up roughly 618 merged PRs since v0.23.0 into a stable build for the CLI, installers, the Microsoft Store app, Docker and Hermes Cloud.</p>
 <p>The headline fix: since Nov 9 the published plugin catalog had grown past the 2 MiB size cap clients accept, so <code>hermes plugins install</code> silently fell back to the bundled catalog, missing new plugins and newer pins. v0.23.1 raises the cap to 16 MiB (<a href="https://github.com/NousResearch/hermes-agent/pull/151860">PR #151860</a>); older installs keep falling back until they update.</p>
 <p>Also in the window but not yet documented: Esc backtrack in the TUI and CLI, group chats that run on a gateway without Desktop and can seat bots from other computers, signing the in-app browser in with your real browser profile and filling saved logins, <code>hermes gateway attach</code>, and new plugin API hooks. Nous says full curated notes come with v0.24.0. Update with <code>hermes update</code>; the .exe/.dmg desktop app is unchanged in this release.</p>
-]]></description>
-</item>
-<item>
-<title>You can now use a ChatGPT Business plan to power Hermes Agent through Sign in with ChatGPT</title>
-<link>https://x.com/OpenAIDevs/status/2120212596850663712</link>
-<guid isPermaLink="false">updatebot-agents-2026-11-10-hermes-chatgpt-business-signin</guid>
-<pubDate>Wed, 11 Nov 2026 01:12:42 GMT</pubDate>
-<description><![CDATA[<p>OpenAI Developers <a href="https://x.com/OpenAIDevs/status/2120212596850663712">announced on Nov 10</a> that ChatGPT Business plans now work with Sign in with ChatGPT in outside tools, naming Hermes from Nous Research alongside Notion, v0, Amp, Kilo Code, Warp, OpenClaw and OpenCode.</p>
-<p>Nous Research <a href="https://x.com/NousResearch/status/2120215605123178671">confirmed</a> that the Sign in with ChatGPT flow in Nous Portal now supports Business plans, so a team's ChatGPT Business seat can drive Hermes Agent without a separate API key.</p>
-<p>Until now this route was limited to eligible Plus and Pro personal plans, per OpenAI's <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">release notes</a>. Usage counts against the plan's existing allowance.</p>
 ]]></description>
 </item>
 </channel>
