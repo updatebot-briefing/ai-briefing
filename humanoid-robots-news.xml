@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:14:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:08:09 GMT</lastBuildDate>
 
     
     
@@ -62,7 +62,17 @@
     
     
     
+    
     <item>
+      <title>Proception ships $65,000 Pro-1 research robot built around $50,000 dexterous hands</title>
+      <link>https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-proception-pro-1</guid>
+      <pubDate>Tue, 01 Dec 2026 17:08:29 GMT</pubDate>
+      <enclosure url="https://www.therobotreport.com/wp-content/uploads/2026/12/Proception-Pro-1-Press-Hero-4096x6144-1.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://www.therobotreport.com/wp-content/uploads/2026/12/Proception-Pro-1-Press-Hero-4096x6144-1.png" alt="" /></p>
+<p>Mountain View startup Proception has introduced the Pro-1, a $65,000 two-armed research robot, and has already started shipping it, <a href="https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/">The Robot Report reports</a>. The price includes two tendon-driven ProHand Gen 2 dexterous hands, which retail for $50,000 on their own — about 77% of the robot's cost.</p><p>The upper torso sits on a manually moved wheeled stand, with 59 degrees of freedom and 5 kg payload per arm. Its founders previously worked on Tesla's Optimus; Tesla sued the company in June 2025 and the parties settled in June 2026. The heavy-object demos were teleoperated, and no buyers or unit numbers were disclosed.</p>]]></description>
+    </item>
+<item>
       <title>NVIDIA unveils Halos safety platform; Agility and Boston Dynamics adopt it</title>
       <link>https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-nvidia-halos-safeworld-benchmark</guid>
@@ -623,21 +633,6 @@
 <li>Topstar says it ran more than 30 scenario validations over the past year, but it disclosed no pricing, availability, battery life or customer deployments, so real-factory performance is unproven.</li>
 <li>Its machine-tool subsidiary also launched the S400 five-axis machine for making humanoid parts such as joints and housings.</li>
 </ul>]]></description>
-</item>
-<item>
-<title>PrimeBOT says its 10,000th personal robot rolled off the line, doubling output in two weeks</title>
-<link>https://www.globaltimes.cn/page/202611/1373887.shtml</link>
-<guid isPermaLink="false">updatebot-humanoid-2026-11-08-primebot-10000th-robot</guid>
-<pubDate>Mon, 09 Nov 2026 01:20:25 GMT</pubDate>
-<enclosure url="https://www.globaltimes.cn/Portals/0/attachment/2026/2026-11-08/9c396eb6-1740-4cbf-aabd-871d29b940c2.jpeg" type="image/jpeg" length="0"/>
-<description><![CDATA[<img src="https://www.globaltimes.cn/Portals/0/attachment/2026/2026-11-08/9c396eb6-1740-4cbf-aabd-871d29b940c2.jpeg" alt="PrimeBOT personal robot">
-<p>Chinese robotics company PrimeBOT said on Sunday, Nov 8, that its 10,000th personal robot has come off the production line, just 14 days after it announced the 5,000th unit on Oct 25. The figures come from a company statement to the <a href="https://www.globaltimes.cn/page/202611/1373887.shtml">Global Times</a> and have not been independently verified.</p>
-<ul>
-<li>PrimeBOT began handing over its first Q1 and T1 personal robots on Oct 1 in seven Chinese cities, including Shanghai, Shenzhen and Hangzhou.</li>
-<li>Both models reportedly start at 19,999 yuan, about $3,000.</li>
-<li>The same report cites market researcher SAG saying Chinese makers took more than 97% of global humanoid shipments in the first half of 2026, with AgiBot (about 8,400 units) passing Unitree (about 5,900) for the first time.</li>
-</ul>
-<p>Why it matters: it is one of the fastest consumer embodied-AI production ramps reported so far, though the company hasn't said how many units have actually been delivered to customers.</p>]]></description>
 </item>
 </channel>
 </rss>
