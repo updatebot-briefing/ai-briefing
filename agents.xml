@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 17:27:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:05:26 GMT</lastBuildDate>
+<item>
+<title>Grok Bot 1.6.0: steadier routines and voice calls</title>
+<link>https://x.ai/changelog/bot</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-02-grok-bot-1-6-0</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=84ffa84d43f5a77945fb67343fb5164711c1bf72" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=84ffa84d43f5a77945fb67343fb5164711c1bf72" alt=""/></p>
+<p>SpaceXAI shipped Grok Bot 1.6.0 on Dec 1, a reliability release for routines and voice calls that also folds in 1.5.0. When a routine's Gmail trigger can read no mail, the Bot now asks you to connect Gmail or switches the routine to a watch or schedule instead.</p><p>Voice calls get steadier handling too: after a call the Bot can read back what was said, including mid-call, and the Speed slider now snaps to quarter steps from 0.5x to 2.0x. Routines that hit a blocked page pause with a notice while other sources keep reporting. Read the <a href="https://x.ai/changelog/bot">official changelog</a>.</p>]]></description>
+</item>
 <item>
 <title>OpenAI brings dots to ChatGPT Plus worldwide</title>
 <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
@@ -527,16 +536,6 @@
 <description><![CDATA[<p>OpenAI Developers <a href="https://x.com/OpenAIDevs/status/2120212596850663712">announced on Nov 10</a> that ChatGPT Business plans now work with Sign in with ChatGPT in outside tools, naming Hermes from Nous Research alongside Notion, v0, Amp, Kilo Code, Warp, OpenClaw and OpenCode.</p>
 <p>Nous Research <a href="https://x.com/NousResearch/status/2120215605123178671">confirmed</a> that the Sign in with ChatGPT flow in Nous Portal now supports Business plans, so a team's ChatGPT Business seat can drive Hermes Agent without a separate API key.</p>
 <p>Until now this route was limited to eligible Plus and Pro personal plans, per OpenAI's <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">release notes</a>. Usage counts against the plan's existing allowance.</p>
-]]></description>
-</item>
-<item>
-<title>Perplexity launches Teammates, always-on personal agents that each work in their own Computer environment</title>
-<link>https://www.perplexity.ai/hub/blog/teammates-are-agents-for-complex-ongoing-work</link>
-<guid isPermaLink="false">updatebot-agents-2026-11-10-perplexity-teammates</guid>
-<pubDate>Wed, 11 Nov 2026 01:12:42 GMT</pubDate>
-<description><![CDATA[<p>Perplexity <a href="https://www.perplexity.ai/hub/blog/teammates-are-agents-for-complex-ongoing-work">launched Teammates</a>, personal agents that own ongoing work: they plan projects, run tasks in parallel, remember goals and files across runs, and bring results back for review. It's Perplexity's direct answer to Grok Bot, OpenAI dots and Claude Duet.</p>
-<p>Teammates are built on Perplexity Computer. Each one runs in a separate environment with its own browser sessions, saved credentials are encrypted, and you can take over the desktop or redirect a teammate mid-task. They can coordinate other teammates and message coworkers in Slack, per the <a href="https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode">Nov 6 changelog</a>.</p>
-<p>Access is limited to the $200/month Perplexity Max plan on the web, with iOS coming soon, as <a href="https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work">The Verge</a> notes. The same release added a fully local Computer mode on Apple-silicon Macs.</p>
 ]]></description>
 </item>
 </channel>
