@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:08:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:08:43 GMT</lastBuildDate>
 
     
     
@@ -63,7 +63,15 @@
     
     
     
+    
     <item>
+      <title>VLAI Robotics closes three funding rounds, claims nearly 1,000 dual-arm robots shipped</title>
+      <link>https://www.europesays.com/unitedstates/170777/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-vlai-three-rounds</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Shenzhen-based VLAI Robotics Future Power has completed three consecutive financing rounds — Angel, Angel+ and Angel++ — backed by Nanshan Strategic Emerging Industry Investment, MIZUHO LEAGUER and others, <a href="https://www.europesays.com/unitedstates/170777/">according to a Dec. 1 GlobeNewswire release</a>. Round sizes were not disclosed.</p><p>The company says its X1 dual-arm robot and L1/K1 wheeled dual-arm humanoids serve 70–80% of clients in the embodied-intelligence industry, with nearly 1,000 units shipped in under a year. All shipment and client figures are the company's own claims; the flagship X1 starts at RMB 19,800.</p>]]></description>
+    </item>
+<item>
       <title>Proception ships $65,000 Pro-1 research robot built around $50,000 dexterous hands</title>
       <link>https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-proception-pro-1</guid>
@@ -619,20 +627,6 @@
 <li>Boston Dynamics' <a href="https://x.com/BostonDynamics/status/2119808355745071495">post on X</a> passed 2,000 likes and 129,000 views within hours.</li>
 </ul>
 <p>More: <a href="https://www.therobotreport.com/boston-dynamics-adds-wheels-to-atlas-humanoid-to-test-whole-body-control/">The Robot Report</a>.</p>]]></description>
-</item>
-<item>
-<title>Industrial-equipment maker Topstar unveils Star, a full-size bipedal humanoid for factory sorting and material handling</title>
-<link>https://tech.yahoo.com/ai/meta-ai/articles/159-pound-humanoid-robot-handle-161941958.html</link>
-<guid isPermaLink="false">updatebot-humanoid-2026-11-09-topstar-star-biped</guid>
-<pubDate>Tue, 10 Nov 2026 01:13:57 GMT</pubDate>
-<enclosure url="https://s.yimg.com/lo/mysterio/api/ca2b17731294cfc50c0e5091cd183f0e132246139fe37862cc4c4eb13a33357e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finteresting_engineering_646%2Fac2467a5aa142f419a9b6fd35db7b955.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<img src="https://s.yimg.com/lo/mysterio/api/ca2b17731294cfc50c0e5091cd183f0e132246139fe37862cc4c4eb13a33357e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finteresting_engineering_646%2Fac2467a5aa142f419a9b6fd35db7b955.jpg" alt="Topstar Star humanoid">
-<p>Dongguan-based Topstar, which already sells injection-molding machines and CNC tools, showed Star, its first bipedal humanoid, at its TOPS DAY event on Nov 7 (<a href="https://tech.yahoo.com/ai/meta-ai/articles/159-pound-humanoid-robot-handle-161941958.html">Interesting Engineering via Yahoo Tech</a>).</p>
-<ul>
-<li>Star is 172 cm tall, weighs 72 kg, has seven-axis arms and a 10 kg dual-arm payload, and is aimed at small-batch sorting, multi-step tasks and material handling.</li>
-<li>Topstar says it ran more than 30 scenario validations over the past year, but it disclosed no pricing, availability, battery life or customer deployments, so real-factory performance is unproven.</li>
-<li>Its machine-tool subsidiary also launched the S400 five-axis machine for making humanoid parts such as joints and housings.</li>
-</ul>]]></description>
 </item>
 </channel>
 </rss>
