@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:08:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:09:32 GMT</lastBuildDate>
 
     
     
@@ -64,7 +64,17 @@
     
     
     
+    
     <item>
+      <title>Air Force awards Asylon $2M to manage humanoid robot fleets for aircraft maintenance</title>
+      <link>https://defence-blog.com/u-s-air-force-wants-humanoid-robots-for-aircraft-maintenance/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-02-asylon-air-force-fleet</guid>
+      <pubDate>Wed, 02 Dec 2026 14:31:58 GMT</pubDate>
+      <enclosure url="https://defence-blog.com/wp-content/uploads/2024/03/8277857.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://defence-blog.com/wp-content/uploads/2024/03/8277857.jpg" alt="" /></p>
+<p>The U.S. Air Force awarded Asylon a $1,999,698 SBIR Phase II contract on Dec. 1 to build software that manages fleets of humanoid robots doing aircraft maintenance, <a href="https://defence-blog.com/u-s-air-force-wants-humanoid-robots-for-aircraft-maintenance/">Defence Blog reports</a>. The award, from the Air Force Sustainment Center at Robins Air Force Base, Georgia, covers a centralized platform to monitor, control and coordinate multiple robots across manufacturing and maintenance work.</p><p>Asylon doesn't build humanoids itself — it makes drone and ground-robot systems already used on Air Force bases. The contract should end with a prototype tested on physical humanoid and industrial robot fleets; no robot models, quantities or test sites were named.</p>]]></description>
+    </item>
+<item>
       <title>VLAI Robotics closes three funding rounds, claims nearly 1,000 dual-arm robots shipped</title>
       <link>https://www.europesays.com/unitedstates/170777/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-01-vlai-three-rounds</guid>
@@ -612,21 +622,6 @@
 <li>Foxconn, Siemens and Nexuni are testing it; none has announced production use yet.</li>
 </ul>
 <p>More: <a href="https://www.therobotreport.com/nvidia-launches-gr00t-2-isaac-lab-3-0-corl/">The Robot Report</a>.</p>]]></description>
-</item>
-<item>
-<title>Boston Dynamics puts scooter wheels on Atlas to stress-test its learned whole-body controller</title>
-<link>https://www.theverge.com/tech/1029779/boston-dynamics-atlas-robot-balance-wheels</link>
-<guid isPermaLink="false">updatebot-humanoid-2026-11-09-boston-dynamics-atlas-wheels</guid>
-<pubDate>Tue, 10 Nov 2026 01:13:57 GMT</pubDate>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/atlas1.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.716724659361%2C100%2C78.566550681279&amp;w=1200" type="image/jpeg" length="0"/>
-<description><![CDATA[<img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/atlas1.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.716724659361%2C100%2C78.566550681279&amp;w=1200" alt="Atlas on wheels">
-<p>Boston Dynamics released a video on Nov 9 of its electric Atlas humanoid rolling through a mock warehouse with off-the-shelf scooter rims bolted to its ankle motors, pulling off jumps, 360-degree spins and quick side dashes (<a href="https://www.theverge.com/tech/1029779/boston-dynamics-atlas-robot-balance-wheels">The Verge</a>).</p>
-<ul>
-<li>The company calls wheeled Atlas "a research testbed," not a product. The point was to see how faithfully a reinforcement-learning whole-body controller works with real actuators running at their limits under sustained high torque.</li>
-<li>One custom adapter was the only new hardware; in software each wheel is modeled as an ankle that can spin continuously, according to controls engineer Andy Wu.</li>
-<li>Boston Dynamics' <a href="https://x.com/BostonDynamics/status/2119808355745071495">post on X</a> passed 2,000 likes and 129,000 views within hours.</li>
-</ul>
-<p>More: <a href="https://www.therobotreport.com/boston-dynamics-adds-wheels-to-atlas-humanoid-to-test-whole-body-control/">The Robot Report</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
