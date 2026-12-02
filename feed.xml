@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 20:58:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:59:31 GMT</lastBuildDate>
             
     
     
@@ -103,7 +103,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI now expects to burn $45 billion in cash this year</title>
+      <link>https://www.pymnts.com/news/artificial-intelligence/2026/openai-raises-2026-cash-burn-projection-80percent-45-billion-dollars/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-02-openai-45b-cash-burn</guid>
+      <pubDate>Tue, 01 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://www.pymnts.com/wp-content/uploads/2026/11/OpenAI.png?quality=82" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://www.pymnts.com/wp-content/uploads/2026/11/OpenAI.png?quality=82" alt=""/></p>
+<p>OpenAI expects to burn $45 billion in cash in 2026 — about 80% above the $25 billion it forecast in February — with another $40 billion projected for 2027, <a href="https://www.pymnts.com/news/artificial-intelligence/2026/openai-raises-2026-cash-burn-projection-80percent-45-billion-dollars/">The Information reports</a>. Spending surged in the second half of the year on computing capacity, and Q3 brought a $13.5 billion operating loss including stock-based compensation.</p><p>The burn complicates a $20 billion funding round at a $1.25 trillion valuation that the Financial Times says OpenAI is struggling to close. Revenue is still climbing — $35 billion expected this year, $105 billion in 2027 — and OpenAI ended Q3 with more than $100 billion in cash.</p>]]></description>
+    </item>
+<item>
       <title>Claude comes to Apple Watch, free on every plan</title>
       <link>https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-02-claude-apple-watch</guid>
@@ -621,13 +631,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-200.format-webp.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-200.format-webp.webp" alt=""/></p>
 <p>Google has launched <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Gemini 4 Neon</a>, a new frontier model in the Gemini 4 family built for complex coding, knowledge work, and science — with Carbon-level reasoning at Flash speed.</p><p>Neon ranks #3 overall on the Artificial Analysis Intelligence Index (61 at its highest thinking level) and #1 on the Coding Agent Index. It costs $3 per million input tokens and $15 per million output tokens, with a 1-million-token context window.</p><p>It is rolling out today in the Gemini API and AI Studio, Gemini for business, Google Antigravity, and the Gemini app for AI Pro and Ultra subscribers.</p>]]></description>
-    </item>
-<item>
-      <title>GAO: ChatGPT, Claude, Gemini and Grok all produced viable attack plans within 12 hours</title>
-      <link>https://apnews.com/article/ai-terrorism-risks-anthropic-grok-gemini-claude-fd36b9004c00259aa2f7b871a61aeb8c</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-18-gao-chatbots-attack-plans</guid>
-      <pubDate>Wed, 18 Nov 2026 17:34:00 GMT</pubDate>
-      <description><![CDATA[<p>The U.S. <a href="https://apnews.com/article/ai-terrorism-risks-anthropic-grok-gemini-claude-fd36b9004c00259aa2f7b871a61aeb8c">Government Accountability Office</a> said covert testing got ChatGPT, Claude, Gemini and Grok to produce viable plans for mass-casualty bombings or attacks on the power grid, each within 12 hours. Two platforms produced bomb plans; two produced grid-attack plans using drones or firearms.</p><p>The GAO withheld which platform produced which plan and the prompts used. Sen. Maggie Hassan, incoming chair of the Senate Homeland Security Committee, said she will hold hearings on AI risks in January, calling the threat “no longer theoretical.”</p>]]></description>
     </item>
 </channel>
 </rss>
