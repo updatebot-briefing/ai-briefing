@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 21:11:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:10:40 GMT</lastBuildDate>
+    
     
     
     
@@ -30,6 +31,13 @@
     
     
     <item>
+      <title>Hacker News top 10 — Wed, Dec 2</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 21:09:56 GMT</pubDate>
+      <description><![CDATA[<p>The top 10 stories on the Hacker News front page on Wednesday, Dec 2, 2026, in front-page order.</p><ol><li><p><strong><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA advises immediate transition to post-quantum cryptography</a></strong> · nsa.gov</p><p>NSA urges immediate move to post-quantum cryptography</p><p><a href="https://news.ycombinator.com/item?id=50730738">1192 points · 723 comments</a></p></li><li><p><strong><a href="https://words.filippo.io/nsa-advisory/">What to Make of the NSA Advisory</a></strong> · words.filippo.io</p><p>Filippo Valsorda unpacks the NSA post-quantum advisory</p><p><a href="https://news.ycombinator.com/item?id=50734452">168 points · 44 comments</a></p></li><li><p><strong><a href="https://www.dwarkesh.com/p/no-internal-external-gap">Anthropic and OpenAI should release their secret internal models</a></strong> · dwarkesh.com</p><p>Dwarkesh: Anthropic and OpenAI should release internal models</p><p><a href="https://news.ycombinator.com/item?id=50735572">37 points · 5 comments</a></p></li><li><p><strong><a href="https://www.apple.com">Apple honors Warren Buffett on their homepage</a></strong> · apple.com</p><p>Apple honors Warren Buffett on its homepage</p><p><a href="https://news.ycombinator.com/item?id=50732263">186 points · 60 comments</a></p></li><li><p><strong><a href="https://8e9f.github.io/amber_eye/">Amber Eye: a Slay the Spire engine approaching top-level play</a></strong> · 8e9f.github.io</p><p>Amber Eye: a Slay the Spire engine near top-level play</p><p><a href="https://news.ycombinator.com/item?id=50733552">104 points · 54 comments</a></p></li><li><p><strong><a href="https://codeberg.org/ziglang/zig/pulls/37793">Zig gets improved float parser/formatter</a></strong> · codeberg.org</p><p>Zig improves its float parser and formatter</p><p><a href="https://news.ycombinator.com/item?id=50733624">93 points · 11 comments</a></p></li><li><p><strong><a href="https://marcarea.com/weblog/2026/11/04/ai-and-me">The end of freelance web development</a></strong> · marcarea.com</p><p>The end of freelance web development, by Marc Area</p><p><a href="https://news.ycombinator.com/item?id=50732864">195 points · 169 comments</a></p></li><li><p><strong><a href="https://github.com/finiteloop/truss">Truss: A programming language optimized for agent-written software</a></strong> · github.com</p><p>Truss: a programming language built for agent-written code</p><p><a href="https://news.ycombinator.com/item?id=50733838">61 points · 30 comments</a></p></li><li><p><strong><a href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880">Nvidia Partners with SpaceX to Launch Datacenters into Space</a></strong> · nextplatform.com</p><p>Nvidia and SpaceX plan datacenters in space</p><p><a href="https://news.ycombinator.com/item?id=50730556">170 points · 492 comments</a></p></li><li><p><strong><a href="https://engineering.moab.com/posts/subminute-ci/">Subminute CI</a></strong> · engineering.moab.com</p><p>Subminute CI: how Moab made builds fast</p><p><a href="https://news.ycombinator.com/item?id=50732761">99 points · 37 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Tue, Dec 1</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-01</guid>
