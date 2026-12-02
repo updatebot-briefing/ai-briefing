@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 20:57:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:58:25 GMT</lastBuildDate>
             
     
     
@@ -101,7 +101,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI's GPT-6.2 Astra cracks the UK's hardest cyber range in every run</title>
+      <link>https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-02-aisi-zero-energy-astra</guid>
+      <pubDate>Tue, 01 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://image.theregister.com/5313851.jpg?imageId=5313851&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://image.theregister.com/5313851.jpg?imageId=5313851&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" alt=""/></p>
+<p>The UK AI Security Institute says OpenAI's GPT-6.2 Astra compromised its Zero Energy cyber range — its hardest enterprise network yet — in all 12 runs, with no human help and no planted attack path. GPT-6 Astra solved all 11 runs that finished; the older GPT-5.6 Sol failed every attempt.</p><p>The fastest GPT-6.2 Astra solve took 5 hours 18 minutes and about $50 in tokens; its median cost was $168 per solve. AISI says the result supports OpenAI's “critical” cyber rating for both models — and that it expected the range to hold out for months.</p><p>Caveats: safeguards were disabled, no security team was defending the network, and a misconfiguration gave the models more starting access than intended. <a href="https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838">Read the report</a></p>]]></description>
+    </item>
+<item>
       <title>DeepMind's CellGemma predicts how human cells respond to treatments</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-02-deepmind-cellgemma</guid>
@@ -617,15 +627,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.width-200.format-webp.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.width-200.format-webp.webp" alt=""/></p>
 <p>Google is making <a href="https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/">Tasks in Gemini</a> free for hundreds of millions of people in the U.S., Japan, Korea, Canada, Australia and India, running on the new Gemini 4 Hydrogen model. Tasks works in the background in a hardware-isolated virtual machine, handling multi-step jobs like booking appointments and sorting email.</p><p>In the U.S., Gemini can now also call businesses, check out with Google Pay, sign into accounts via Password Manager, and take assignments by email or text. It asks for confirmation before purchases and lets users set a spending cap.</p>]]></description>
-    </item>
-<item>
-      <title>Musk: SpaceX assumes zero compute sales to OpenAI as Colossus targets 1.2M GPUs</title>
-      <link>https://wccftech.com/elon-musk-says-spacex-is-assuming-zero-sales-to-openai-and-says-something-is-wrong-with-their-products-if-theyre-not-seeing-super-fast-demand-growth/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-17-musk-spacex-zero-openai-sales</guid>
-      <pubDate>Tue, 17 Nov 2026 14:07:00 GMT</pubDate>
-      <enclosure url="https://cdn.wccftech.com/wp-content/uploads/2026/08/Terafab-Elon-Musk-SpaceX-Tesla-1-728x410.jpeg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://cdn.wccftech.com/wp-content/uploads/2026/08/Terafab-Elon-Musk-SpaceX-Tesla-1-728x410.jpeg" alt=""/></p>
-<p>Elon Musk said on X that SpaceX is assuming zero sales of computing capacity to OpenAI, replying to Sam Altman's warning that chipmakers may be overcounting demand from OpenAI and Anthropic. Musk added that if OpenAI is not seeing demand rising fast, “something is wrong with their products.”</p><p>SpaceX's Colossus data centers, which already sell capacity to Google and Anthropic, plan to bring more than 1.2 million Nvidia GPUs online by the end of 2026.</p>]]></description>
     </item>
 </channel>
 </rss>
