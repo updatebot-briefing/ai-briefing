@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 00:28:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:57:37 GMT</lastBuildDate>
             
     
     
@@ -100,7 +100,17 @@
     
     
     
+    
     <item>
+      <title>DeepMind's CellGemma predicts how human cells respond to treatments</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-02-deepmind-cellgemma</guid>
+      <pubDate>Tue, 01 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png" alt=""/></p>
+<p>Google DeepMind released CellGemma, an open foundation model that predicts how human cells respond to candidate treatments — drugs, immune signals, CRISPR edits and patient-tumor data. Built on the Gemma 4 E4B architecture with 4.5 billion effective parameters, it runs on a single workstation GPU and is Apache 2.0 licensed.</p><p>Trained on more than 564 million cell states, it helped researchers identify drugs that sensitize previously resistant tumor cells to CAR T immunotherapy, verified in the lab. <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">DeepMind's post</a></p>]]></description>
+    </item>
+<item>
       <title>Amazon launches Ergo, a 1.1T open-weights frontier model</title>
       <link>https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-01-amazon-ergo</guid>
@@ -616,15 +626,6 @@
       <enclosure url="https://cdn.wccftech.com/wp-content/uploads/2026/08/Terafab-Elon-Musk-SpaceX-Tesla-1-728x410.jpeg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://cdn.wccftech.com/wp-content/uploads/2026/08/Terafab-Elon-Musk-SpaceX-Tesla-1-728x410.jpeg" alt=""/></p>
 <p>Elon Musk said on X that SpaceX is assuming zero sales of computing capacity to OpenAI, replying to Sam Altman's warning that chipmakers may be overcounting demand from OpenAI and Anthropic. Musk added that if OpenAI is not seeing demand rising fast, “something is wrong with their products.”</p><p>SpaceX's Colossus data centers, which already sell capacity to Google and Anthropic, plan to bring more than 1.2 million Nvidia GPUs online by the end of 2026.</p>]]></description>
-    </item>
-<item>
-      <title>Anthropic IPO likely to price above $70–$78 range, trading starts Nov 19</title>
-      <link>https://nypost.com/2026/11/17/business/anthropic-will-likely-price-mammoth-ipo-above-current-range-report/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-17-anthropic-ipo-above-range</guid>
-      <pubDate>Tue, 17 Nov 2026 20:36:00 GMT</pubDate>
-      <enclosure url="https://nypost.com/wp-content/uploads/sites/2/2026/11/models-san-francisco-based-lab-149110550.jpg?quality=75&amp;strip=all&amp;w=1200" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://nypost.com/wp-content/uploads/sites/2/2026/11/models-san-francisco-based-lab-149110550.jpg?quality=75&amp;strip=all&amp;w=1200" alt=""/></p>
-<p>Anthropic is likely to price its IPO above the $70–$78 range set in its filings, multiple sources told CNBC's David Faber, with order books closing Tuesday afternoon and demand near seven times the shares on offer.</p><p>Final pricing is expected Nov 18, with trading on Nasdaq under the ticker ANT starting Nov 19. At the top of the filed range the offering would value Anthropic at roughly $1.4 trillion.</p>]]></description>
     </item>
 </channel>
 </rss>
