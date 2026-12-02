@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 21:08:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:27:48 GMT</lastBuildDate>
+<item>
+<title>OpenAI brings dots to ChatGPT Plus worldwide</title>
+<link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+<guid isPermaLink="false">updatebot-muse-breaking-2026-12-02-openai-dots-plus-worldwide</guid>
+<pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
+<p>OpenAI is bringing dots to ChatGPT Plus worldwide, expanding its proactive personal assistants beyond the $100-a-month Pro tier to the $20 Plus plan — and into the EEA, UK and Switzerland for the first time. Dots are also switched on by default for ChatGPT Enterprise.</p><p>New features include secure logins and checkout: with your approval, a dot can fill in a saved login or complete a purchase with ChatGPT Wallet. There is also a new dots Privacy Center and an activity view showing what your dot is working on. Read the <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">full announcement</a>.</p>]]></description>
+</item>
 <item>
 <title>Meta opens orders for the $299 Muse Charm wearable, launching Dec 3</title>
 <link>https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/</link>
@@ -529,14 +538,6 @@
 <p>Teammates are built on Perplexity Computer. Each one runs in a separate environment with its own browser sessions, saved credentials are encrypted, and you can take over the desktop or redirect a teammate mid-task. They can coordinate other teammates and message coworkers in Slack, per the <a href="https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode">Nov 6 changelog</a>.</p>
 <p>Access is limited to the $200/month Perplexity Max plan on the web, with iOS coming soon, as <a href="https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work">The Verge</a> notes. The same release added a fully local Computer mode on Apple-silicon Macs.</p>
 ]]></description>
-</item>
-<item>
-<title>Grok Bot can now join your Tailscale tailnets to reach private MCP servers and internal tools</title>
-<link>https://x.com/bot/status/2120279511707386263</link>
-<guid isPermaLink="false">updatebot-breaking-2026-11-10-grok-bot-tailscale-tailnets</guid>
-<pubDate>Tue, 10 Nov 2026 22:37:03 GMT</pubDate>
-<enclosure url="https://pbs.twimg.com/media/HWy-eg_bwAARy5W.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<img src="https://pbs.twimg.com/media/HWy-eg_bwAARy5W.jpg" alt="Grok Bot and Tailscale logos connected"/><p>The official Grok Bot account <a href="https://x.com/bot/status/2120279511707386263">announced on Tuesday afternoon</a> that Grok Bot can now join your personal or company tailnets on Tailscale, the private networking service.</p><p>That lets your Bot securely reach private MCP servers, internal tools, and apps on your own network without exposing them to the public internet. Tailscale support first showed up in Grok Bot 0.77 prerelease builds in late October, and this is the official rollout.</p><p>The <a href="https://x.ai/changelog/bot">Grok Bot changelog</a> doesn't have a matching entry yet, so setup details may land there with the next release notes.</p>]]></description>
 </item>
 </channel>
 </rss>
