@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:09:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:10:04 GMT</lastBuildDate>
 
     
     
@@ -65,7 +65,17 @@
     
     
     
+    
     <item>
+      <title>Swan Robotics raises $1.9M seed for industrial humanoids</title>
+      <link>https://theroboticsmedia.com/article/swan-robotics-seed-funding-industrial-humanoids</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-02-swan-robotics-seed</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://theroboticsmedia.com/storage/articles/covers/2026/12/uWXGiLho3MwcyC1qbeoav5oD.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://theroboticsmedia.com/storage/articles/covers/2026/12/uWXGiLho3MwcyC1qbeoav5oD.png" alt="" /></p>
+<p>Swan Robotics, a Kookmin University lab spinout in Seoul, raised 2.5 billion won (about $1.9 million) in seed funding signed Nov. 25, <a href="https://theroboticsmedia.com/article/swan-robotics-seed-funding-industrial-humanoids">The Robotics Media reports</a>. Shinsung Delta Tech, an LG Electronics supplier, led with 2 billion won.</p><p>The startup's pitch is differential-control tech that coordinates a humanoid's joints together to cut energy use and smooth complex movements. It targets factory and logistics assembly work, and says the money will speed development toward commercial sales.</p>]]></description>
+    </item>
+<item>
       <title>Air Force awards Asylon $2M to manage humanoid robot fleets for aircraft maintenance</title>
       <link>https://defence-blog.com/u-s-air-force-wants-humanoid-robots-for-aircraft-maintenance/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-02-asylon-air-force-fleet</guid>
@@ -607,21 +617,5 @@
 </ul>
 <p>Sources: <a href="https://en.fnnews.com/news/202611100809176510">Financial News</a>, <a href="https://www.mk.co.kr/en/business/12204171">Maeil Business</a>, <a href="https://biz.heraldcorp.com/article/10931609">Herald Business</a>.</p>]]></description>
     </item>
-<item>
-<title>Nvidia unveils GR00T 2, an open world action model for humanoids, with an onboard Turbo version running on Unitree G1</title>
-<link>https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/</link>
-<guid isPermaLink="false">updatebot-humanoid-2026-11-09-nvidia-gr00t-2-corl</guid>
-<pubDate>Tue, 10 Nov 2026 01:13:57 GMT</pubDate>
-<enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/corl-corp-blog-promo-pack-1920x1080-1-1680x945.png" type="image/jpeg" length="0"/>
-<description><![CDATA[<img src="https://blogs.nvidia.com/wp-content/uploads/2026/11/corl-corp-blog-promo-pack-1920x1080-1-1680x945.png" alt="Nvidia GR00T 2 at CoRL">
-<p>At the Conference on Robot Learning (CoRL) in Austin on Monday, Nov 9, Nvidia introduced <a href="https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/">GR00T 2</a>, an open "world action model" built on Cosmos that predicts future video and robot actions together. It runs on parallel grippers, dexterous hands and humanoids, and launched alongside Isaac Lab 3.0.</p>
-<ul>
-<li>Trained on robot data plus 100,000 hours of human first-person video that Nvidia is releasing openly.</li>
-<li>Nvidia says it completed 40 of 50 evaluated tasks at least once with no task-specific demos, averaging 71% success with one demonstration and 95% with five (company figures; <a href="https://thenextweb.com/news/nvidia-gr00t-2-robots-human-video-corl">The Next Web</a> notes the tasks were ones the model could already learn well).</li>
-<li>GR00T 2 Turbo, a 2B-parameter version, runs onboard a Unitree G1's Jetson Thor at 124 ms per prediction, steering whole-body tasks like serving popcorn and clearing tables, per the <a href="https://research.nvidia.com/labs/gear/gr00t-2/">research page</a>.</li>
-<li>Foxconn, Siemens and Nexuni are testing it; none has announced production use yet.</li>
-</ul>
-<p>More: <a href="https://www.therobotreport.com/nvidia-launches-gr00t-2-isaac-lab-3-0-corl/">The Robot Report</a>.</p>]]></description>
-</item>
 </channel>
 </rss>
