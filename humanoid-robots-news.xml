@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:10:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:08:34 GMT</lastBuildDate>
 
     
     
@@ -66,7 +66,17 @@
     
     
     
+    
     <item>
+      <title>Tesla files to buy German drive-parts maker EMAG for Optimus push</title>
+      <link>https://www.fool.com/investing/2026/12/03/tesla-s-robot-bet-just-got-bigger-what-investors-should-watch-next/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-03-tesla-emag-acquisition</guid>
+      <pubDate>Thu, 03 Dec 2026 17:24:00 GMT</pubDate>
+      <enclosure url="https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F685daf1e44fef050bf7e41380a037112ef2f38f0-3840x2160.jpg&amp;amp;w=3840&amp;amp;op=resize" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F685daf1e44fef050bf7e41380a037112ef2f38f0-3840x2160.jpg&amp;amp;w=3840&amp;amp;op=resize" alt="" /></p>
+<p>Tesla has filed with Germany's antitrust authority to buy EMAG, a Stuttgart-area maker of machines that cut and grind precision parts for humanoid-robot drive systems, <a href="https://www.fool.com/investing/2026/12/03/tesla-s-robot-bet-just-got-bigger-what-investors-should-watch-next/">the Motley Fool reports</a>. Reuters first reported the filing on Nov. 27.</p><p>German media report about 220 EMAG employees could move to Tesla if regulators approve the deal; no price or timing is public. Tesla's Optimus team is still developing special gears for the robot, and owning the supplier would fill that gap.</p><p>The deal still needs German approval and is not a customer order. Musk expects outside Optimus deliveries around the end of 2027.</p>]]></description>
+    </item>
+<item>
       <title>Swan Robotics raises $1.9M seed for industrial humanoids</title>
       <link>https://theroboticsmedia.com/article/swan-robotics-seed-funding-industrial-humanoids</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-02-swan-robotics-seed</guid>
@@ -600,22 +610,6 @@
 <li>No valuation was disclosed.</li>
 </ul>
 <p>Sources: <a href="https://www.spectrumweb.co/news/unix-ai-500m-yuan-pre-a-humanoids">Spectrum</a>, <a href="https://eastfrontier.com/2026/11/10/chinas-unix-ai-raises-rmb500-million-as-greenland-group-joins-its-robot-investors/">EastFrontier</a>, <a href="https://www.zhidx.com/p/608289.html">Zhidx (Chinese)</a>.</p>]]></description>
-    </item>
-<item>
-      <title>LG Electronics targets late-2027 sales of its Nvidia-built bipedal humanoid, starting with research labs, and opens a Silicon Valley robotics hub</title>
-      <link>https://en.fnnews.com/news/202611100809176510</link>
-      <guid isPermaLink="false">updatebot-humanoid-2026-11-10-lg-nvidia-biped-humanoid-2027</guid>
-      <pubDate>Wed, 11 Nov 2026 01:12:45 GMT</pubDate>
-      <enclosure url="https://image.fnnews.com/resource/media/image/2026/10/29/202610290927464715_l.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://image.fnnews.com/resource/media/image/2026/10/29/202610290927464715_l.jpg" alt="" /></p>
-<p>At a Robotics Investor Forum on Nov 9, LG Electronics laid out its humanoid roadmap with Nvidia: unveil the bipedal robot in the first quarter of 2027 (Korean press expects CES 2027) and commercialize it in the second half of 2027, selling first to universities and research institutes along with developer tools.</p>
-<ul>
-<li>LG builds the hardware, including its AXIUM actuators, while Nvidia supplies the software stack. AXIUM is slated for outside sales next year.</li>
-<li>Its wheeled CLOiD robot is being validated at LG's Tennessee washing-machine plant, trained with Nvidia's Isaac GR00T to hang 4 kg top panels, and in Changwon.</li>
-<li>LG has 170,000 hours of robot training data and aims for over 500,000 hours by year end.</li>
-<li>Korean press reports a new North American robotics research base in Santa Clara opening this month, and current humanoid capacity of only a few hundred units a year (an industry estimate).</li>
-</ul>
-<p>Sources: <a href="https://en.fnnews.com/news/202611100809176510">Financial News</a>, <a href="https://www.mk.co.kr/en/business/12204171">Maeil Business</a>, <a href="https://biz.heraldcorp.com/article/10931609">Herald Business</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
