@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 20:58:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:58:33 GMT</lastBuildDate>
             
     
     
@@ -109,7 +109,15 @@
     
     
     
+    
     <item>
+      <title>NSA urges immediate move to post-quantum encryption after undisclosed AI discoveries</title>
+      <link>https://www.reuters.com/legal/litigation/why-race-is-protect-encryption-ai-quantum-computers-2026-12-03/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-03-nsa-post-quantum-urgency</guid>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate>
+      <description><![CDATA[<p>On Dec 2 the NSA told operators of national security systems to “immediately accelerate” the move to post-quantum cryptography, saying frontier AI companies had privately disclosed discoveries affecting some cryptographic systems in use today. A joint NSA, White House cyber office and CISA statement added the advances pose no immediate, widespread threat.</p><p>Eight tech companies — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — backed the guidance the same day, urging organizations to adopt NIST post-quantum standards “as soon as possible.” Cloudflare said it will go fully post-quantum by 2027, two years early. Bitcoin fell nearly 14% on Dec 3 as the warnings spread.</p><p>Which algorithms are affected and what was found remain undisclosed — the “AI broke encryption” claims circulating online are unconfirmed.</p>]]></description>
+    </item>
+<item>
       <title>Jeff Dean’s Discovery Loop closes a $1.2B seed round</title>
       <link>https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-03-discovery-loop-1-2b-seed</guid>
@@ -631,15 +639,6 @@
       <enclosure url="https://blog.google/static/blogv2/images/google-1440x754.jpg?version=pr20261117-1738" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blog.google/static/blogv2/images/google-1440x754.jpg?version=pr20261117-1738" alt=""/></p>
 <p>Google has signed Blue Origin to launch the first heavy-lift mission for <a href="https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/">Project Suncatcher</a>, its long-term experiment in running AI compute in space. Targeted for Q1 2029, New Glenn will carry several satellites into sun-synchronous orbit.</p><p>Each satellite carries Google's TPUs with roughly the computing capacity of a data-center rack, drawing near-continuous solar power. A prototype already flew in October and ran a Gemma model in orbit. The goal: ease the pressure AI data centers put on power grids, land and cooling on Earth.</p>]]></description>
-    </item>
-<item>
-      <title>European Commission confirms AI-assisted cyberattack knocked staff systems offline</title>
-      <link>https://www.theregister.com/cyber-crime/2026/11/19/european-commission-scrambles-to-contain-ai-assisted-cyberattack/5311103</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-20-ec-ai-cyberattack-artex</guid>
-      <pubDate>Thu, 19 Nov 2026 15:14:54 GMT</pubDate>
-      <enclosure url="https://image.theregister.com/5311112.jpg?imageId=5311112&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=84.87&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=84.87&amp;width=1200&amp;height=683" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://image.theregister.com/5311112.jpg?imageId=5311112&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=84.87&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=84.87&amp;width=1200&amp;height=683" alt=""/></p>
-<p>The European Commission has <a href="https://www.theregister.com/cyber-crime/2026/11/19/european-commission-scrambles-to-contain-ai-assisted-cyberattack/5311103">confirmed</a> it was hit by an AI-assisted cyberattack that disrupted internal systems for more than ten days. Payroll, leave and medical-reimbursement platforms went offline, though the Commission says it has found no evidence of a staff data breach.</p><p>Investigators suspect the publicly available ARTEX framework, which uses AI agents to automate intrusions — the FBI flagged it in an advisory on Nov 13. The Commission detected the campaign on Oct 22 and disclosed it Nov 19; whether any personal data was taken is still unclear.</p>]]></description>
     </item>
 </channel>
 </rss>
