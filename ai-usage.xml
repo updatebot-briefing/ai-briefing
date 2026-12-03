@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 03 Dec 2026 21:41:57 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 21:43:00 GMT</lastBuildDate>
+    
     
     
     
@@ -20,6 +21,14 @@
     
     
     <item>
+<title>Claude Pro vs Google AI Pro: limits and real cost (Dec 2026)</title>
+<link>https://www.benchleader.com/coding-plans/claude-pro-vs-google-ai-pro</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-03-claude-pro-vs-google-ai-pro</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+<enclosure url="https://www.benchleader.com/opengraph-image" type="image/jpeg" length="0"/>
+<description><![CDATA[<img src="https://www.benchleader.com/opengraph-image" alt=""/><p>Benchleader’s December comparison of $20-a-month coding plans finds Claude Pro goes much further per dollar than Google AI Pro: at full use, Claude Pro is worth about $1,200 a month in API usage on Claude Opus 5.5 — roughly 60× its price — against about $346, or 17×, for Google AI Pro on Gemini 3.8 Flash.</p><p>Both plans cost $20 a month. The figures are estimates from Artificial Analysis benchmark tasks, and heavier workloads burn an allowance sooner. Read the <a href="https://www.benchleader.com/coding-plans/claude-pro-vs-google-ai-pro">full comparison</a>.</p>]]></description>
+    </item>
+<item>
 <title>GPT-6.2 Astra and Sol: usage limits after the November metering fix</title>
 <link>https://aiprimetech.io/blog/gpt-6-2-astra-sol-usage-limits-what-changed/</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-03-gpt-6-2-usage-limits</guid>
