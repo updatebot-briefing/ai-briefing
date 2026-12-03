@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 02 Dec 2026 21:06:34 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 21:41:57 GMT</lastBuildDate>
+    
     
     
     
@@ -19,6 +20,14 @@
     
     
     <item>
+<title>GPT-6.2 Astra and Sol: usage limits after the November metering fix</title>
+<link>https://aiprimetech.io/blog/gpt-6-2-astra-sol-usage-limits-what-changed/</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-03-gpt-6-2-usage-limits</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+<enclosure url="https://aiprimetech.io/assets/og/gpt-6-2-astra-sol-usage-limits-what-changed-e9880f72-1200x630.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<img src="https://aiprimetech.io/assets/og/gpt-6-2-astra-sol-usage-limits-what-changed-e9880f72-1200x630.jpg" alt=""/><p>OpenAI’s Nov 26 metering fix means ChatGPT users now reach their plan limits 40% faster on GPT-6.2 Astra and 25% faster on Sol than the week before, AI Prime Tech reported Dec 3, citing OpenAI’s Thibault Sottiaux. A launch error had undercounted GPT-6.2 usage for most users.</p><p>Plus and Business Standard get an estimated 6–50 local Astra messages or 17–180 Sol messages per five hours, depending on workload. OpenAI also rolled out a shared, token-metered ChatGPT and Codex allowance. Read the <a href="https://aiprimetech.io/blog/gpt-6-2-astra-sol-usage-limits-what-changed/">full breakdown</a>.</p>]]></description>
+    </item>
+<item>
 <title>Nine AI assistants compared: what each plan's limits really buy</title>
 <link>https://metarix.io/ai-tools-comparison-2026</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-02-metarix-ai-tools-comparison</guid>
