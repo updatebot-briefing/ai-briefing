@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 21:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:37:33 GMT</lastBuildDate>
+<item>
+<title>Meta revives shelved hardware around Muse; CTO would consider a phone</title>
+<link>https://www.pymnts.com/news/artificial-intelligence/2026/meta-rethinks-shelved-hardware-devices-thanks-to-muse/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-03-muse-hardware-rethink</guid>
+<pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://www.pymnts.com/wp-content/uploads/2026/12/Meta-Muse-AI-hardware-1.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://www.pymnts.com/wp-content/uploads/2026/12/Meta-Muse-AI-hardware-1.jpg" alt=""/></p>
+<p>Meta is reviving hardware projects it had shelved, rebuilding its device plans around the Muse AI agent, CTO Andrew Bosworth told Bloomberg on Dec 3. A long-developed smartwatch is back on the table, and asked about a larger phone-like handheld he said, “I’d consider it.”</p><p>Instead of one flagship like Apple’s iPhone, Meta wants a “constellation” of devices with Muse at the center — glasses, watches and handhelds, each a different way to reach the same agent. The shift follows this week’s launch of the $299 Muse Charm. Read the <a href="https://www.pymnts.com/news/artificial-intelligence/2026/meta-rethinks-shelved-hardware-devices-thanks-to-muse/">PYMNTS report</a>.</p>]]></description>
+</item>
 <item>
 <title>Hermes Agent v0.23.6 rolls up ~586 PRs</title>
 <link>https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6</link>
@@ -526,16 +535,6 @@
 <guid isPermaLink="false">updatebot-muse-agents-2026-11-10-muse-india-pricing</guid>
 <pubDate>Wed, 11 Nov 2026 02:14:32 GMT</pubDate>
 <description><![CDATA[<p>Meta has yet to officially launch its Muse personal AI agent in India, but its pricing and subscription tiers for the country have surfaced online. <a href="https://www.gadgets360.com/ai/news/meta-muse-ai-price-in-india-revealed-launch-report-12306267">The Hindu reports</a> the Power subscription will cost ₹1,799 and the higher-end Maximum plan ₹8,999, roughly in line with the US prices of $20 and $100 a month.</p><p>Indian users can currently visit the Muse website to register and join a waitlist for access when the service launches in the country. The report doesn't say whether the quoted prices are monthly or yearly, or what benefits each Indian tier includes — globally, Power offers 500 million Muse tokens a week and Maximum offers 3 billion.</p>]]></description>
-</item>
-<item>
-<title>Hermes Agent v0.23.1 rolls up 618 PRs and fixes plugin installs that silently used a stale catalog</title>
-<link>https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1</link>
-<guid isPermaLink="false">updatebot-agents-2026-11-10-hermes-v0-23-1</guid>
-<pubDate>Wed, 11 Nov 2026 01:12:42 GMT</pubDate>
-<description><![CDATA[<p>Nous Research shipped <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1">Hermes Agent v0.23.1</a> on Nov 9 (about 5:42pm PT), a patch that rolls up roughly 618 merged PRs since v0.23.0 into a stable build for the CLI, installers, the Microsoft Store app, Docker and Hermes Cloud.</p>
-<p>The headline fix: since Nov 9 the published plugin catalog had grown past the 2 MiB size cap clients accept, so <code>hermes plugins install</code> silently fell back to the bundled catalog, missing new plugins and newer pins. v0.23.1 raises the cap to 16 MiB (<a href="https://github.com/NousResearch/hermes-agent/pull/151860">PR #151860</a>); older installs keep falling back until they update.</p>
-<p>Also in the window but not yet documented: Esc backtrack in the TUI and CLI, group chats that run on a gateway without Desktop and can seat bots from other computers, signing the in-app browser in with your real browser profile and filling saved logins, <code>hermes gateway attach</code>, and new plugin API hooks. Nous says full curated notes come with v0.24.0. Update with <code>hermes update</code>; the .exe/.dmg desktop app is unchanged in this release.</p>
-]]></description>
 </item>
 </channel>
 </rss>
