@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:08:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:09:07 GMT</lastBuildDate>
 
     
     
@@ -67,7 +67,17 @@
     
     
     
+    
     <item>
+      <title>XPeng prices Iron humanoid above $44,740, CEO sees 50% margin</title>
+      <link>https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-03-xpeng-iron-price</guid>
+      <pubDate>Thu, 03 Dec 2026 07:20:03 GMT</pubDate>
+      <enclosure url="https://cnevpost.com/wp-content/uploads/2026/12/2026120307152681.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://cnevpost.com/wp-content/uploads/2026/12/2026120307152681.jpg" alt="" /></p>
+<p>XPeng CEO He Xiaopeng says the Iron humanoid will sell for more than 300,000 yuan (about $44,740) in China, with margins potentially around 50%, <a href="https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/">CnEVPost reports</a>, citing a Dec. 3 Securities Times report.</p><p>He expects robot profits to pass XPeng's car business within three to five years, with about 98% of units going to external commercial partners. Iron starts hardware mass production in January 2027 and officially launches in Q2 2027.</p><p>XPeng also confirmed China's new export controls on legged robots, effective Dec. 29, will not affect exports of complete Iron units, and global deliveries are still planned for the second half of 2027.</p>]]></description>
+    </item>
+<item>
       <title>Tesla files to buy German drive-parts maker EMAG for Optimus push</title>
       <link>https://www.fool.com/investing/2026/12/03/tesla-s-robot-bet-just-got-bigger-what-investors-should-watch-next/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-03-tesla-emag-acquisition</guid>
@@ -595,21 +605,6 @@
 <li>Access is rolling out to robotics partners only, with no public download or API.</li>
 </ul>
 <p>Sources: <a href="https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/">Google DeepMind blog</a>, <a href="https://x.com/GoogleDeepMind/status/2120169787896525104">DeepMind on X</a>, <a href="https://www.unite.ai/apollo-2-humanoids-hit-96-in-mercedes-benz-sorting-proof-of-concept/">Unite.AI</a>.</p>]]></description>
-    </item>
-<item>
-      <title>China's UniX AI raises RMB 500M (~$70M) Pre-A for service humanoids, with customer Greenland Group joining as investor</title>
-      <link>https://www.spectrumweb.co/news/unix-ai-500m-yuan-pre-a-humanoids</link>
-      <guid isPermaLink="false">updatebot-humanoid-2026-11-10-unix-ai-500m-yuan-pre-a</guid>
-      <pubDate>Wed, 11 Nov 2026 01:12:45 GMT</pubDate>
-      <enclosure url="https://www.spectrumweb.co/news/unix-ai-500m-yuan-pre-a-humanoids/opengraph-image?5faf2755b58664e1" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.spectrumweb.co/news/unix-ai-500m-yuan-pre-a-humanoids/opengraph-image?5faf2755b58664e1" alt="" /></p>
-<p>Suzhou-based UniX AI, which makes the Wanda and Panther wheeled dual-arm humanoids and the Martian biped, closed a RMB 500 million Pre-A round, eight months after a RMB 300 million raise. Existing backers Xienuo and Yonghua added again; new investors include property developer Greenland Group, sensor maker Keli Sensing and Huagong Venture Capital.</p>
-<ul>
-<li>Greenland is already a customer and joins as a strategic investor, with plans to deploy robots in building security, hotels and elder care.</li>
-<li>The company claims more than 100 deliveries a month since late 2025, with a peak above 300, and deployments at Hilton and other hotel chains. These figures are company claims.</li>
-<li>No valuation was disclosed.</li>
-</ul>
-<p>Sources: <a href="https://www.spectrumweb.co/news/unix-ai-500m-yuan-pre-a-humanoids">Spectrum</a>, <a href="https://eastfrontier.com/2026/11/10/chinas-unix-ai-raises-rmb500-million-as-greenland-group-joins-its-robot-investors/">EastFrontier</a>, <a href="https://www.zhidx.com/p/608289.html">Zhidx (Chinese)</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
