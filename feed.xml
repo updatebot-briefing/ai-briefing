@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 17:28:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:57:27 GMT</lastBuildDate>
             
     
     
@@ -107,7 +107,17 @@
     
     
     
+    
     <item>
+      <title>Claude claims a machine-checked answer to the invariant subspace problem</title>
+      <link>https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-03-claude-invariant-subspace</guid>
+      <pubDate>Wed, 02 Dec 2026 18:16:00 GMT</pubDate>
+      <enclosure url="https://opengraph.githubassets.com/7b32453fe477477318d738f2842556a13d2e613ece786373961fd2dd1c5317c8/anthropics/formal-math" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://opengraph.githubassets.com/7b32453fe477477318d738f2842556a13d2e613ece786373961fd2dd1c5317c8/anthropics/formal-math" alt=""/></p>
+<p>Anthropic published a five-page paper bylined “Claude, Anthropic” claiming a negative answer to the invariant subspace problem on Hilbert space — a question open for decades. The paper constructs a bounded operator on ℓ² whose only closed invariant subspaces are {0} and the whole space.</p><p>The proof was produced Nov 14 by an internal Claude research model, Anthropic says, and comes with a ~3,700-line Lean 4 formalization that passed Lean’s kernel and two external checkers with no gaps. Anthropic researchers say they read and confirmed the argument.</p><p>No journal has reviewed it and no outside mathematician has yet confirmed the result; it also runs against 2023 preprints that claimed the opposite answer. Treat it as a serious claim, not a settled result.</p>]]></description>
+    </item>
+<item>
       <title>MiniMax launches M4, a 2.74T-parameter flagship model with a 1M-token context</title>
       <link>https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-03-minimax-m4</guid>
@@ -627,13 +637,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-19-openai-jagged-frontier</guid>
       <pubDate>Wed, 18 Nov 2026 20:00:00 GMT</pubDate>
       <description><![CDATA[<p>OpenAI's second research-acceleration report, “The jagged frontier,” says its coding agents now complete 46% of research tasks estimated to take a human two to four hours, with no person stepping in — up from 23% in March. For four-to-eight-hour tasks the rate rose from 13% to 35%.</p><p>The frontier is uneven: agents succeeded 79% of the time monitoring training runs but only 25% writing inference and serving code. Median researcher agent spending hit $2,400 a day in October. OpenAI stresses the figures are its own internal estimates, not an independent evaluation.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI models found up to 14% gains on AMD's flagship GPU design</title>
-      <link>https://openai.com/index/advancing-chip-design-with-our-models/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-19-openai-chip-design-amd</guid>
-      <pubDate>Wed, 18 Nov 2026 17:05:00 GMT</pubDate>
-      <description><![CDATA[<p>OpenAI says its models rewrote SystemVerilog circuit code for AMD's flagship GPU design, delivering up to 14% better power, performance and area against heavily optimized baselines — roughly a year of design progress in under five months. AMD has put some changes into a design sent for manufacturing; it has published no figures of its own.</p><p>Model-proposed changes also cut standard-cell area about 13% in the vector unit and 10% in the matrix unit of OpenAI's own Jalapeño inference chip, verified in silicon. GPT-6.2 Astra scored highest in OpenAI's RISC-V chip-design tests.</p>]]></description>
     </item>
 </channel>
 </rss>
