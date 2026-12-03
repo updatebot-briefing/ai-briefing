@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 21:32:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:28:33 GMT</lastBuildDate>
             
     
     
@@ -106,7 +106,17 @@
     
     
     
+    
     <item>
+      <title>MiniMax launches M4, a 2.74T-parameter flagship model with a 1M-token context</title>
+      <link>https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-03-minimax-m4</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/20yZQiIRVIrL4Y5mvQlsTe/3c8935388762292ca142432e205b9b9f/Vercel_x_MiniMax.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/20yZQiIRVIrL4Y5mvQlsTe/3c8935388762292ca142432e205b9b9f/Vercel_x_MiniMax.png" alt=""/></p>
+<p>MiniMax has launched M4, its new flagship multimodal reasoning model, built for long-horizon coding and computer-use agents. The mixture-of-experts model has 2.74 trillion total parameters with 66 billion active per token, and a 1-million-token context window.</p><p>M4 is available now through the <a href="https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway">MiniMax API, M Plan and paid MiniMax Code plans</a>, priced at $0.80 per million input tokens. The open weights are promised but not yet released — MiniMax says they will follow after safety evaluations.</p>]]></description>
+    </item>
+<item>
       <title>Google launches Gemini 4 Live and Gemini 4 Live Translate</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-02-gemini-4-live</guid>
@@ -624,15 +634,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-19-openai-chip-design-amd</guid>
       <pubDate>Wed, 18 Nov 2026 17:05:00 GMT</pubDate>
       <description><![CDATA[<p>OpenAI says its models rewrote SystemVerilog circuit code for AMD's flagship GPU design, delivering up to 14% better power, performance and area against heavily optimized baselines — roughly a year of design progress in under five months. AMD has put some changes into a design sent for manufacturing; it has published no figures of its own.</p><p>Model-proposed changes also cut standard-cell area about 13% in the vector unit and 10% in the matrix unit of OpenAI's own Jalapeño inference chip, verified in silicon. GPT-6.2 Astra scored highest in OpenAI's RISC-V chip-design tests.</p>]]></description>
-    </item>
-<item>
-      <title>Google DeepMind opens Genie 4 to AI Ultra subscribers in Project Genie</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=&amp;utm_content=</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-19-genie-4-project-genie</guid>
-      <pubDate>Wed, 18 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_Thumbnail_v02.width-1300.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_Thumbnail_v02.width-1300.png" alt=""/></p>
-<p>Google is rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening first-time access to Genie 4, its most realistic and interactive world model yet. Users can type prompts mid-session to change weather, characters or events without starting over, and Genie 4 pairs the visuals with real-time native audio for the first time.</p><p>The model itself was announced Oct 27 as a research preview; this is its first public rollout. Google AI Pro members can join a waitlist. Google still calls Genie 3 and Genie 4 frontier research, with camera latency and long-term scene permanence unresolved.</p>]]></description>
     </item>
 </channel>
 </rss>
