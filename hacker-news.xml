@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 21:10:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:10:32 GMT</lastBuildDate>
+    
     
     
     
@@ -31,6 +32,14 @@
     
     
     <item>
+      <title>Hacker News top 10 — Thu, Dec 3</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 21:10:00 GMT</pubDate>
+      <enclosure url="https://openeurollm.eu/opengraph-image.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<img src="https://openeurollm.eu/opengraph-image.jpg" alt="Top story preview"/><p>The top 10 stories on the Hacker News front page on Thursday, Dec 3, 2026, in front-page order.</p><ol><li><p><strong><a href="https://openeurollm.eu/blog/prelude-announcement">Prelude 9B open European model</a></strong> · openeurollm.eu</p><p>Prelude 9B: open European model from OpenEuroLLM</p><p><a href="https://news.ycombinator.com/item?id=50749376">493 points · 117 comments</a></p></li><li><p><strong><a href="https://nixos.org/blog/announcements/2026/nixos-2611/">NixOS 26.11</a></strong> · nixos.org</p><p>NixOS 26.11 released</p><p><a href="https://news.ycombinator.com/item?id=50751083">150 points · 55 comments</a></p></li><li><p><strong><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">How Far Behind Are Open-Weight Models?</a></strong> · sebastianraschka.com</p><p>How far behind are open-weight models? Sebastian Raschka</p><p><a href="https://news.ycombinator.com/item?id=50748168">354 points · 294 comments</a></p></li><li><p><strong><a href="https://www.superlogical.com/updates/rex-available-to-everyone">Rex is now available to everyone</a></strong> · superlogical.com</p><p>Rex is now available to everyone</p><p><a href="https://news.ycombinator.com/item?id=50749139">398 points · 164 comments</a></p></li><li><p><strong><a href="https://tailscale.com/blog/pqc-key-exchange">Post-quantum key exchange in Tailscale v1.106</a></strong> · tailscale.com</p><p>Post-quantum key exchange lands in Tailscale v1.106</p><p><a href="https://news.ycombinator.com/item?id=50750276">151 points · 26 comments</a></p></li><li><p><strong><a href="https://github.com/pihedy/laravel-cobol">Laravel for COBOL</a></strong> · github.com</p><p>Laravel for COBOL — a port of Laravel to COBOL</p><p><a href="https://news.ycombinator.com/item?id=50748433">303 points · 104 comments</a></p></li><li><p><strong><a href="https://github.com/MiniMax-AI/MiniMax-M4">MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model</a></strong> · github.com</p><p>MiniMax-M4: open-weight natively multimodal MoE model</p><p><a href="https://news.ycombinator.com/item?id=50747624">328 points · 109 comments</a></p></li><li><p><strong><a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare will be fully post-quantum in 2027</a></strong> · blog.cloudflare.com</p><p>Cloudflare says it will be fully post-quantum in 2027</p><p><a href="https://news.ycombinator.com/item?id=50744609">664 points · 370 comments</a></p></li><li><p><strong><a href="https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901">Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency</a></strong> · ethresear.ch</p><p>Vitalik Buterin on hard-forking to save funds in a quantum emergency</p><p><a href="https://news.ycombinator.com/item?id=50751763">40 points · 7 comments</a></p></li><li><p><strong><a href="https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding">Man Hooks Up His 1994 Jeep Cherokee to ChatGPT</a></strong> · thedrive.com</p><p>Man hooks up his 1994 Jeep Cherokee to ChatGPT</p><p><a href="https://news.ycombinator.com/item?id=50736151">86 points · 60 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Wed, Dec 2</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-02</guid>
