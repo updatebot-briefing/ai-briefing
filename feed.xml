@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 20:57:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:58:00 GMT</lastBuildDate>
             
     
     
@@ -108,7 +108,17 @@
     
     
     
+    
     <item>
+      <title>Jeff Dean’s Discovery Loop closes a $1.2B seed round</title>
+      <link>https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-03-discovery-loop-1-2b-seed</guid>
+      <pubDate>Wed, 02 Dec 2026 21:42:00 GMT</pubDate>
+      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014" alt=""/></p>
+<p>Discovery Loop, the AI research startup former Google chief scientist Jeff Dean co-founded in August, closed an oversubscribed $1.2 billion seed round, Dean announced Dec 2. Radical Ventures and Khosla Ventures led; Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet joined, plus more than 200 individual investors including Geoffrey Hinton, Yann LeCun, Jennifer Doudna and Fei-Fei Li.</p><p>The 43-person public benefit company aims to automate the full research loop — AI proposing experiments, running them and learning from results. Dean says the team is already at least 10x as productive per person as elsewhere, a company claim, and has shared early results with a small group of companies.</p>]]></description>
+    </item>
+<item>
       <title>Claude claims a machine-checked answer to the invariant subspace problem</title>
       <link>https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-03-claude-invariant-subspace</guid>
@@ -630,13 +640,6 @@
       <enclosure url="https://image.theregister.com/5311112.jpg?imageId=5311112&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=84.87&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=84.87&amp;width=1200&amp;height=683" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://image.theregister.com/5311112.jpg?imageId=5311112&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=84.87&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=84.87&amp;width=1200&amp;height=683" alt=""/></p>
 <p>The European Commission has <a href="https://www.theregister.com/cyber-crime/2026/11/19/european-commission-scrambles-to-contain-ai-assisted-cyberattack/5311103">confirmed</a> it was hit by an AI-assisted cyberattack that disrupted internal systems for more than ten days. Payroll, leave and medical-reimbursement platforms went offline, though the Commission says it has found no evidence of a staff data breach.</p><p>Investigators suspect the publicly available ARTEX framework, which uses AI agents to automate intrusions — the FBI flagged it in an advisory on Nov 13. The Commission detected the campaign on Oct 22 and disclosed it Nov 19; whether any personal data was taken is still unclear.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI: coding agents now finish 46% of 2–4 hour research tasks alone</title>
-      <link>https://openai.com/index/research-acceleration-jagged-frontier/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-19-openai-jagged-frontier</guid>
-      <pubDate>Wed, 18 Nov 2026 20:00:00 GMT</pubDate>
-      <description><![CDATA[<p>OpenAI's second research-acceleration report, “The jagged frontier,” says its coding agents now complete 46% of research tasks estimated to take a human two to four hours, with no person stepping in — up from 23% in March. For four-to-eight-hour tasks the rate rose from 13% to 35%.</p><p>The frontier is uneven: agents succeeded 79% of the time monitoring training runs but only 25% writing inference and serving code. Median researcher agent spending hit $2,400 a day in October. OpenAI stresses the figures are its own internal estimates, not an independent evaluation.</p>]]></description>
     </item>
 </channel>
 </rss>
