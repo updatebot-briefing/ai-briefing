@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 21:37:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:38:37 GMT</lastBuildDate>
+<item>
+<title>Grok Bot 1.7.0: routine dialogs, saved logins, gentler updates</title>
+<link>https://x.ai/changelog/bot</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-03-grok-bot-1-7-0</guid>
+<pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=84ffa84d43f5a77945fb67343fb5164711c1bf72" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=84ffa84d43f5a77945fb67343fb5164711c1bf72" alt=""/></p>
+<p>SpaceXAI shipped Grok Bot 1.7.0 on Dec 3. Routines now open in a dialog with their name and status, and a routine on your own unshared Bot can fill in your saved logins without changing them.</p><p>Forced updates no longer take over the whole window — the app stays usable and flags the update in the sidebar and Settings. Checkout is smoother too: the Bot settles required fields and totals before sending an order card, and pays with the card or wallet the Pay button names.</p><p>Read the <a href="https://x.ai/changelog/bot">official changelog</a>.</p>]]></description>
+</item>
 <item>
 <title>Meta revives shelved hardware around Muse; CTO would consider a phone</title>
 <link>https://www.pymnts.com/news/artificial-intelligence/2026/meta-rethinks-shelved-hardware-devices-thanks-to-muse/</link>
@@ -528,13 +537,6 @@
 <enclosure url="https://www.webpronews.com/wp-content/uploads/2026/11/grok-bot-shopping-product-cards.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://www.webpronews.com/wp-content/uploads/2026/11/grok-bot-shopping-product-cards.jpg" alt=""/></p>
 <p>SpaceXAI's Matt Palmer posted a 7½-minute “What's new in Grok Bot” video on Tuesday, Nov 10, showing the agent doing things it could only talk about before. The headline demo: a Bot calls to cancel an internet plan, waits 14 minutes on hold, identifies itself as a virtual assistant on a recorded line, and turns down a 10%-off retention offer.</p><p>Calls work across the US except Washington and Illinois, with a live transcript and a take-over button, and the Bot can work through phone menus. Shopping got the same treatment: product cards now show sale prices, checkout applies promo codes, totals update for shipping and tax before you pay, and checkout cards stay valid for six hours instead of 30 minutes. A new Gift Concierge template tracks holiday gift lists, budgets, and shipping deadlines.</p>]]></description>
-</item>
-<item>
-<title>Meta's Muse India pricing surfaces: ₹1,799 Power, ₹8,999 Maximum (unconfirmed)</title>
-<link>https://www.gadgets360.com/ai/news/meta-muse-ai-price-in-india-revealed-launch-report-12306267</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-10-muse-india-pricing</guid>
-<pubDate>Wed, 11 Nov 2026 02:14:32 GMT</pubDate>
-<description><![CDATA[<p>Meta has yet to officially launch its Muse personal AI agent in India, but its pricing and subscription tiers for the country have surfaced online. <a href="https://www.gadgets360.com/ai/news/meta-muse-ai-price-in-india-revealed-launch-report-12306267">The Hindu reports</a> the Power subscription will cost ₹1,799 and the higher-end Maximum plan ₹8,999, roughly in line with the US prices of $20 and $100 a month.</p><p>Indian users can currently visit the Muse website to register and join a waitlist for access when the service launches in the country. The report doesn't say whether the quoted prices are monthly or yearly, or what benefits each Indian tier includes — globally, Power offers 500 million Muse tokens a week and Maximum offers 3 billion.</p>]]></description>
 </item>
 </channel>
 </rss>
