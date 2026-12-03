@@ -7,7 +7,14 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 21:38:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:39:09 GMT</lastBuildDate>
+<item>
+<title>Destination XL brings its catalog to Meta's Muse for AI shopping</title>
+<link>https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-03-muse-destination-xl</guid>
+<pubDate>Thu, 03 Dec 2026 13:23:00 GMT</pubDate>
+<description><![CDATA[<p>Men’s big-and-tall chain Destination XL is integrating its product catalog with Meta’s Muse AI agent, Retail Dive reported Dec 3. Shoppers using Muse will now see DXL products with pricing and availability details, powered by the retailer’s e-commerce partner Commercetools.</p><p>The integration is limited to product discovery in the US for now. It adds to a growing list of retailers plugging into Muse — Walmart opened its own gateway to the agent in late November. Read the <a href="https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/">Retail Dive report</a>.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot 1.7.0: routine dialogs, saved logins, gentler updates</title>
 <link>https://x.ai/changelog/bot</link>
@@ -528,15 +535,6 @@
 <enclosure url="https://agentstacklist.com/og/trending--muse.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://agentstacklist.com/og/trending--muse.png" alt=""/></p>
 <p>Meta's Muse agent now has a dedicated email address that can send and receive email on your behalf. You can add it to an existing thread so it follows the conversation, or forward it a booking, a bill, or a form and ask it to deal with the follow-ups.</p><p>Alexandr Wang announced it as “out now to paid subscribers in the US and Canada,” and <a href="https://agentstacklist.com/trending/muse/">The Verge reports</a> Meta first showed the feature at Connect in September. Other regions and exact limits weren't announced.</p><p>This matters because it changes what you hand the agent: instead of connecting your whole personal mailbox, you can give Muse its own inbox and let vendors write to it directly. It's the same pattern Grok Bot already uses with its own email, and it makes Muse a plausible owner of back-and-forth email chores like chasing bookings, quotes, and bills.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot can now make phone calls, shop with promo codes, and work as a shared Team Bot</title>
-<link>https://www.webpronews.com/grok-bot-update-phone-calls-gift-planning-team-bots-analytics/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-10-grok-bot-phone-calls</guid>
-<pubDate>Wed, 11 Nov 2026 02:14:32 GMT</pubDate>
-<enclosure url="https://www.webpronews.com/wp-content/uploads/2026/11/grok-bot-shopping-product-cards.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://www.webpronews.com/wp-content/uploads/2026/11/grok-bot-shopping-product-cards.jpg" alt=""/></p>
-<p>SpaceXAI's Matt Palmer posted a 7½-minute “What's new in Grok Bot” video on Tuesday, Nov 10, showing the agent doing things it could only talk about before. The headline demo: a Bot calls to cancel an internet plan, waits 14 minutes on hold, identifies itself as a virtual assistant on a recorded line, and turns down a 10%-off retention offer.</p><p>Calls work across the US except Washington and Illinois, with a live transcript and a take-over button, and the Bot can work through phone menus. Shopping got the same treatment: product cards now show sale prices, checkout applies promo codes, totals update for shipping and tax before you pay, and checkout cards stay valid for six hours instead of 30 minutes. A new Gift Concierge template tracks holiday gift lists, budgets, and shipping deadlines.</p>]]></description>
 </item>
 </channel>
 </rss>
