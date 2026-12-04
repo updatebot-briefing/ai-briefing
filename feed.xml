@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 17:27:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:58:50 GMT</lastBuildDate>
             
     
     
@@ -111,7 +111,17 @@
     
     
     
+    
     <item>
+      <title>Cognition raises over $3B at a $78B valuation, tripling in seven months</title>
+      <link>https://cognition.com/blog/cognition-at-78b</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-cognition-3b-78b-valuation</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <enclosure url="https://cognition.com/images/cognition-at-78b/cover.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://cognition.com/images/cognition-at-78b/cover.png" alt=""/></p>
+<p>Cognition, maker of the Devin coding agent, raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. It is the company's third raise of 2026, after $48 billion in September and $26 billion in May.</p><p>Cognition says its revenue run rate grew from nearly $900 million to over $1.4 billion since September, and daily merged Devin pull requests rose 95%.</p>]]></description>
+    </item>
+<item>
       <title>Black Forest Labs ships FLUX 3.1 Image, a frontier image model that makes a 1 MP picture in ~3 seconds</title>
       <link>https://bfl.ai/blog/flux-3-1</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-03-flux-3-1-image</guid>
@@ -631,15 +641,6 @@
       <enclosure url="https://oossa.com/social/anthropic-s-ipo-sparks-new-ai-oversight-push-in-congress/card.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://oossa.com/social/anthropic-s-ipo-sparks-new-ai-oversight-push-in-congress/card.jpg" alt=""/></p>
 <p>A bipartisan group of four senators <a href="https://oossa.com/en/anthropic-s-ipo-sparks-new-ai-oversight-push-in-congress">introduced legislation on Nov 19</a> that would require publicly traded companies to disclose more about their AI systems, following Anthropic's record IPO debut. Sen. Elizabeth Warren has called for fast safeguards on advanced AI, and Sen. Chris Van Hollen is pressing for mandatory third-party evaluation of frontier systems.</p><p>The push reflects new scrutiny now that a frontier lab is a public company: Anthropic's own IPO filing warned its models could pose "existential risks to humanity." The bill is at the introduction stage, with no vote scheduled.</p>]]></description>
-    </item>
-<item>
-      <title>Meta's Muse AI mixed up conversations and showed strangers' private data, Reuters reports</title>
-      <link>https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-20-meta-muse-privacy-mixup</guid>
-      <pubDate>Thu, 19 Nov 2026 17:38:00 GMT</pubDate>
-      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200" alt=""/></p>
-<p>Meta employees say the company's Muse AI agent has been mixing up conversations between accounts, surfacing childcare requests, product orders and bank balances that were not theirs, according to a <a href="https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/">Reuters investigation reported by TechCrunch</a>. One employee saw another person's Capital One and Charles Schwab balances appear in a weather chat.</p><p>Reuters also found Muse reminding an employee about a message on Signal, the encrypted app it should not be able to read — and reproduced the issue in testing. Meta called the cases isolated incidents and said many were hallucinations that have been fixed; Reuters could not confirm whether the balances shown were real.</p>]]></description>
     </item>
 </channel>
 </rss>
