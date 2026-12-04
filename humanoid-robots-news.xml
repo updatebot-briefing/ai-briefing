@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:09:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:07:55 GMT</lastBuildDate>
 
     
     
@@ -68,7 +68,17 @@
     
     
     
+    
     <item>
+      <title>Optimus Gen 3 makes first live public demo at Humanoids Summit as NASA taps industry for lunar robots</title>
+      <link>https://www.tradingview.com/news/seekingalpha:891f63c66094b:0-optimus-gen-3-ai-labs-and-nasa-star-at-the-humanoids-summit/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-04-humanoids-summit-optimus-gen3</guid>
+      <pubDate>Fri, 04 Dec 2026 18:33:49 GMT</pubDate>
+      <enclosure url="https://s.tradingview.com/static/images/illustrations/news-story.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://s.tradingview.com/static/images/illustrations/news-story.jpg" alt="" /></p>
+<p>Tesla showed Optimus Gen 3 in its first live public demonstration at the <a href="https://www.tradingview.com/news/seekingalpha:891f63c66094b:0-optimus-gen-3-ai-labs-and-nasa-star-at-the-humanoids-summit/">Humanoids Summit in Silicon Valley</a>, where 1X opened day two with a keynote on moving NEO from early units to mass production.</p><p>NASA's Johnson Space Center robotics lead said the agency will start tapping private companies and academia in January 2027 to help build general-purpose humanoids ahead of a crewed lunar landing and base operations in 2028.</p><p>Chinese makers, who ship most of the world's humanoids, were largely absent from the floor amid tightening U.S. export controls and visa scrutiny.</p>]]></description>
+    </item>
+<item>
       <title>XPeng prices Iron humanoid above $44,740, CEO sees 50% margin</title>
       <link>https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-03-xpeng-iron-price</guid>
@@ -588,23 +598,6 @@
       <enclosure url="https://www.unite.ai/wp-content/uploads/2026/11/ubtech-partners-with-tianyi-to-scale-humanoid-robot-adoption.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.unite.ai/wp-content/uploads/2026/11/ubtech-partners-with-tianyi-to-scale-humanoid-robot-adoption.jpg" alt="" /></p>
 <p>UBTECH and Tianyi Telecom Terminal, a China Telecom subsidiary, signed a deal on Nov 9 aiming to help the home-companion robot market pass 1 million units and the humanoid terminal market pass 100,000 units within three years.</p><p>The partners will sell through telecom stores, offer robot rentals and service bundles, and run hands-on trials in shops, plus a joint lab on product validation and standards.</p><p>Why it matters: a major carrier's retail network is now aimed at getting humanoids into homes — though the 1M and 100K figures are industry targets, not UBTECH's own deliveries. <a href="https://www.unite.ai/ubtech-partners-with-tianyi-to-scale-humanoid-robot-adoption/">Unite.AI</a></p>]]></description>
-    </item>
-<item>
-      <title>Google DeepMind launches Gemini Robotics 2.5; Apptronik Apollo 2 humanoids hit 96% kitting car parts on Mercedes-Benz lines</title>
-      <link>https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/</link>
-      <guid isPermaLink="false">updatebot-humanoid-2026-11-10-gemini-robotics-2-5-apollo-mercedes</guid>
-      <pubDate>Wed, 11 Nov 2026 01:12:45 GMT</pubDate>
-      <enclosure url="https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w1200-h630-n-nu-rw" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w1200-h630-n-nu-rw" alt="" /></p>
-<p>Google DeepMind released Gemini Robotics 2.5, its newest vision-language-action model, and paired the launch with a factory proof of concept: Apptronik's Apollo 2 humanoid, fitted with a five-finger SharpaWave hand, sorted metal brackets from bulk bins into vehicle-specific sequencing trays on active Mercedes-Benz production lines in Kecskemét, Hungary, and Sindelfingen, Germany.</p>
-<ul>
-<li><strong>96% success</strong> on the kitting task, per DeepMind. The company did not say how many robots ran, how many attempts were counted, or for how long.</li>
-<li>Gemini Robotics ER tracked the job while Gemini Robotics 2.5 drove the arms and hands.</li>
-<li>Across more than 200 evaluated tasks (tying bows, serving with tongs, pipetting), DeepMind reports 30% to 100% higher success and 20% to 30% faster completion than the previous version. These are company figures with no independent evaluation yet.</li>
-<li>DeepMind says Gemini 4 Argon accelerated development, including generating simulated practice runs, and it open-sourced an ASIMOV-Jailbreak robot safety benchmark.</li>
-<li>Access is rolling out to robotics partners only, with no public download or API.</li>
-</ul>
-<p>Sources: <a href="https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/">Google DeepMind blog</a>, <a href="https://x.com/GoogleDeepMind/status/2120169787896525104">DeepMind on X</a>, <a href="https://www.unite.ai/apollo-2-humanoids-hit-96-in-mercedes-benz-sorting-proof-of-concept/">Unite.AI</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
