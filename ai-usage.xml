@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 03 Dec 2026 21:43:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 21:05:37 GMT</lastBuildDate>
+    
     
     
     
@@ -21,6 +22,14 @@
     
     
     <item>
+<title>AI Personal Agents by Plan: Dots, Muse, Grok Bot, Duet</title>
+<link>https://www.toolcolumn.com/learn/ai-personal-agents-by-plan</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-04-personal-agents-by-plan</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+<enclosure url="https://www.toolcolumn.com/learn/ai-personal-agents-by-plan/opengraph-image-rs0zs?7266010f7a751ce6" type="image/jpeg" length="0"/>
+<description><![CDATA[<img src="https://www.toolcolumn.com/learn/ai-personal-agents-by-plan/opengraph-image-rs0zs?7266010f7a751ce6" alt=""/><p>Toolcolumn's updated guide lines up seven personal AI agents — ChatGPT Dots, Meta Muse, Grok Bot, Claude Duet, Tasks in Gemini, Perplexity Teammates and Manus Cue — by the subscription that buys each one, where it works, and how its work counts against plan limits.</p><p>The cheapest way in is $20 a month for Dots on ChatGPT Plus, Duet on Claude Pro, or Muse Power; Muse is the only one with a free tier. Grok Bot starts at $30 a month on X Premium and draws on one weekly pool shared with Grok and Cursor.</p><p>Read the <a href="https://www.toolcolumn.com/learn/ai-personal-agents-by-plan">full plan-by-plan comparison</a>, grounded in 26 official sources.</p>]]></description>
+    </item>
+<item>
 <title>Claude Pro vs Google AI Pro: limits and real cost (Dec 2026)</title>
 <link>https://www.benchleader.com/coding-plans/claude-pro-vs-google-ai-pro</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-03-claude-pro-vs-google-ai-pro</guid>
