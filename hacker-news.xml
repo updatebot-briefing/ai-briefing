@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 21:10:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:10:50 GMT</lastBuildDate>
+    
     
     
     
@@ -32,6 +33,13 @@
     
     
     <item>
+      <title>Hacker News top 10 — Fri, Dec 4</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 21:11:00 GMT</pubDate>
+      <description><![CDATA[<p>The top 10 stories on the Hacker News front page on Friday, Dec 4, 2026, in front-page order.</p><ol><li><p><strong><a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></strong> · an.dywa.ng</p><p>Did AI rediscover an NSA-known crypto attack from 2015?</p><p><a href="https://news.ycombinator.com/item?id=50762585">567 points · 370 comments</a></p></li><li><p><strong><a href="https://spectrum.ieee.org/anthropic-ipo-security">Claude still falls for old jailbreak exploits</a></strong> · spectrum.ieee.org</p><p>Claude still falls for old jailbreak exploits, IEEE reports</p><p><a href="https://news.ycombinator.com/item?id=50764475">181 points · 84 comments</a></p></li><li><p><strong><a href="https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/">Rare books destroyed in freakish truck crash, upending Oakland man's future</a></strong> · oaklandside.org</p><p>Truck crash destroys rare-book dealer's stock, upends his future</p><p><a href="https://news.ycombinator.com/item?id=50764364">133 points · 38 comments</a></p></li><li><p><strong><a href="https://cleanyour.tv">CleanYourTV: Remove Ads and Bloat from Android TV and Google TV</a></strong> · cleanyour.tv</p><p>CleanYourTV strips ads and bloat from Android/Google TV</p><p><a href="https://news.ycombinator.com/item?id=50762368">264 points · 111 comments</a></p></li><li><p><strong><a href="https://blesswrong.com">Into which trinitarian heresy hath ye fallen?</a></strong> · blesswrong.com</p><p>Which trinitarian heresy have you fallen into? A quiz</p><p><a href="https://news.ycombinator.com/item?id=50764235">193 points · 118 comments</a></p></li><li><p><strong><a href="https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/">Our next chapter: Thunderbird Technologies Corporation</a></strong> · blog.thunderbird.net</p><p>Thunderbird becomes its own company: Thunderbird Technologies</p><p><a href="https://news.ycombinator.com/item?id=50764602">100 points · 40 comments</a></p></li><li><p><strong><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Measuring model capabilities for pacing the frontier</a></strong> · anthropic.com</p><p>Anthropic on measuring model capability to pace the frontier</p><p><a href="https://news.ycombinator.com/item?id=50765700">51 points · 17 comments</a></p></li><li><p><strong><a href="https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/">Darling: Steam, WebKit and the Road to Mac OS 9</a></strong> · blog.darlinghq.org</p><p>Darling brings Steam and WebKit toward Mac OS 9</p><p><a href="https://news.ycombinator.com/item?id=50764816">79 points · 12 comments</a></p></li><li><p><strong><a href="https://ritmps.github.io/chumps/">Open Source Volumetric Capture</a></strong> · ritmps.github.io</p><p>Open-source volumetric capture with Chumps</p><p><a href="https://news.ycombinator.com/item?id=50764457">52 points · 0 comments</a></p></li><li><p><strong><a href="https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve">I pen plotted secp256k1 (Bitcoin's elliptic curve)</a></strong> · harmonique.one</p><p>Pen-plotting secp256k1, Bitcoin's elliptic curve</p><p><a href="https://news.ycombinator.com/item?id=50763308">128 points · 36 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Thu, Dec 3</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-03</guid>
