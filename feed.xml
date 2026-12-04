@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 20:59:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:01:13 GMT</lastBuildDate>
             
     
     
@@ -114,7 +114,17 @@
     
     
     
+    
     <item>
+      <title>Google releases MedGemma 2, its most advanced open model for health AI</title>
+      <link>https://blog.google/innovation-and-ai/technology/health/medgemma-2/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-google-medgemma-2</guid>
+      <pubDate>Thu, 03 Dec 2026 18:04:00 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png" alt=""/></p>
+<p>Google released MedGemma 2, its most advanced open model for health AI developers, built on Gemma 4. It moves beyond medical question-answering to tool-enabled clinical workflows: querying health records, computing clinical scores and citing guidelines.</p><p>It comes in two sizes - a 26B mixture-of-experts model activating about 4B parameters, and a compact E4B for phones and laptops - and is available on Hugging Face, Ollama and other ecosystems.</p>]]></description>
+    </item>
+<item>
       <title>Anthropic fast-tracked into the Nasdaq-100, effective Dec 21</title>
       <link>https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-anthropic-nasdaq-100</guid>
@@ -632,15 +642,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-21-inkling-2-mini</guid>
       <pubDate>Fri, 20 Nov 2026 20:00:00 GMT</pubDate>
       <description><![CDATA[<p>Thinking Machines Lab released Inkling 2 Mini on Friday, an open-weights multimodal model that loops its middle layers three times per token instead of adding parameters — 26.4 billion total, 3.4 billion active — in a ~20GB checkpoint that runs offline on a 32GB MacBook Pro or a single desktop GPU.</p><p>It ties Alibaba's Qwen3.8-27B on the Artificial Analysis Intelligence Index and leads sub-100B open models on agentic coding tests, scoring 79.2% on SWE-bench Verified. Weights are Apache 2.0 on Hugging Face, with a 1M-token context window.</p>]]></description>
-    </item>
-<item>
-      <title>Anthropic mathematician says he and Claude proved the Riemann Hypothesis; Lean checkers confirm</title>
-      <link>https://phys.org/news/2026-11-anthropic-claude-math-greatest-riddle.html</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-21-claude-riemann-hypothesis</guid>
-      <pubDate>Sat, 21 Nov 2026 14:00:00 GMT</pubDate>
-      <enclosure url="https://scx2.b-cdn.net/gfx/news/2026/the-researcher-consult.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://scx2.b-cdn.net/gfx/news/2026/the-researcher-consult.jpg" alt=""/></p>
-<p>Anthropic mathematician Levent Alpöge announced Friday that he and Claude have proved the Riemann Hypothesis — math's most famous open problem since 1859 — releasing the proof only as 175,187 Lean files, a formalization that would run over 250,000 pages in prose.</p><p>On Saturday, the Lean Focused Research Organization and Mathlib Initiative said the proof checks out, and independent checkers (nanoda, con-leche, lean4lean) accepted the artifact. Hours after the claim, Stanford posted an all-human competing draft of the generalized version. The Clay Institute still lists the problem unsolved pending peer review.</p>]]></description>
     </item>
 </channel>
 </rss>
