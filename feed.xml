@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 20:59:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:59:56 GMT</lastBuildDate>
             
     
     
@@ -113,7 +113,15 @@
     
     
     
+    
     <item>
+      <title>Anthropic fast-tracked into the Nasdaq-100, effective Dec 21</title>
+      <link>https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-anthropic-nasdaq-100</guid>
+      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Nasdaq announced Anthropic will join the Nasdaq-100 Index before the market opens on Monday, Dec 21, under the index's Fast Entry rules, just weeks after its record $93.5 billion IPO.</p><p>The addition coincides with the annual December reconstitution. JPMorgan estimates index-tracking funds will need to buy roughly $12.7 billion of Anthropic shares; lockups on up to 303 million shares expire Dec 15.</p>]]></description>
+    </item>
+<item>
       <title>DeepSeek sets rules to withhold its most advanced models' open weights</title>
       <link>https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-deepseek-open-weight-limits</guid>
@@ -633,15 +641,6 @@
       <enclosure url="https://scx2.b-cdn.net/gfx/news/2026/the-researcher-consult.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://scx2.b-cdn.net/gfx/news/2026/the-researcher-consult.jpg" alt=""/></p>
 <p>Anthropic mathematician Levent Alpöge announced Friday that he and Claude have proved the Riemann Hypothesis — math's most famous open problem since 1859 — releasing the proof only as 175,187 Lean files, a formalization that would run over 250,000 pages in prose.</p><p>On Saturday, the Lean Focused Research Organization and Mathlib Initiative said the proof checks out, and independent checkers (nanoda, con-leche, lean4lean) accepted the artifact. Hours after the claim, Stanford posted an all-human competing draft of the generalized version. The Clay Institute still lists the problem unsolved pending peer review.</p>]]></description>
-    </item>
-<item>
-      <title>AI stocks rout: Nasdaq erases 2026 gains as Nvidia plunges 14% on SEC probe report</title>
-      <link>https://particle.news/story/ai-driven-sell-off-erases-tech-gains-and-sends-markets-lower</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-21-ai-stock-rout-nvidia-sec-probe</guid>
-      <pubDate>Fri, 20 Nov 2026 21:00:00 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/uploads.mongoosehq.com/url/media/202221927/d8cb45323d2b65c3bb1df140b54df2ae322267d99b648c9890688755505b650a" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/uploads.mongoosehq.com/url/media/202221927/d8cb45323d2b65c3bb1df140b54df2ae322267d99b648c9890688755505b650a" alt=""/></p>
-<p>U.S. markets plunged Friday, Nov 20: the Nasdaq fell 5.28%, wiping out its 2026 gains, while the S&amp;P 500 dropped 3.7% into correction. Nvidia fell about 14% — its worst day in nearly two years — after Reuters reported SEC enforcement staff are examining its accounting practices; neither the SEC nor Nvidia has confirmed the probe.</p><p>Anthropic gave back 8.5% on its second day of trading, closing at $88.91 after dipping to $83.05 intraday, just above its $83 IPO price. The sell-off spread across chipmakers and into Asian and European markets.</p>]]></description>
     </item>
 </channel>
 </rss>
