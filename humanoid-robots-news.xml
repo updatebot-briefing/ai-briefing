@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:07:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:08:28 GMT</lastBuildDate>
 
     
     
@@ -69,7 +69,17 @@
     
     
     
+    
     <item>
+      <title>1X's NEO home robot lands a backflip in head-cam video</title>
+      <link>https://interestingengineering.com/ai-robotics/humanoid-lands-a-backflip</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-03-1x-neo-backflip</guid>
+      <pubDate>Fri, 04 Dec 2026 13:59:31 GMT</pubDate>
+      <enclosure url="https://cms.interestingengineering.com/wp-content/uploads/2026/12/Untitled-Design-1.png?w=650" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://cms.interestingengineering.com/wp-content/uploads/2026/12/Untitled-Design-1.png?w=650" alt="" /></p>
+<p>1X Technologies' NEO home humanoid performed a backflip in a 3.6-second head-camera video <a href="https://interestingengineering.com/ai-robotics/humanoid-lands-a-backflip">shared on X by CEO Bernt Børnich on Dec. 3</a>, landing in a squat on a concrete floor.</p><p>The 36 kg tendon-driven robot's flip is its most dynamic move shown yet, well beyond the walking and household tasks in earlier demos. Børnich captioned it: "Safe does not mean less capable."</p><p>1X has not said whether the move used a general-purpose controller, a trained motion policy or a one-off trajectory, or how many attempts it took.</p>]]></description>
+    </item>
+<item>
       <title>Optimus Gen 3 makes first live public demo at Humanoids Summit as NASA taps industry for lunar robots</title>
       <link>https://www.tradingview.com/news/seekingalpha:891f63c66094b:0-optimus-gen-3-ai-labs-and-nasa-star-at-the-humanoids-summit/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-04-humanoids-summit-optimus-gen3</guid>
@@ -589,15 +599,6 @@
       <enclosure url="https://www.intelligentcio.com/me/wp-content/uploads/sites/12/2026/11/Untitled-November-10-2026-at-11.54.21.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://www.intelligentcio.com/me/wp-content/uploads/sites/12/2026/11/Untitled-November-10-2026-at-11.54.21.webp" alt="" /></p>
 <p>Over 22,000 humanoid robots shipped globally in the first half of 2026, up nearly 300% year on year, according to Counterpoint Research, with shipments expected to top 50,000 by year-end. Unitree leads with 31% share.</p><p>The figures came with the announcement of GITEX World RobotiX in Dubai (Dec 8-11), where Unitree, UBTECH, Chery's AiMOGA and others will show new humanoids and embodied-AI systems.</p><p>Why it matters: the clearest market-wide yardstick yet for 2026 — shipments are scaling fast and Chinese makers dominate volume, though most deployments remain pilots. <a href="https://www.intelligentcio.com/me/2026/11/10/gitex-world-robotix-2026-brings-humanoid-debuts-and-next-gen-embodied-ai-to-dubai/">Intelligent CIO</a></p>]]></description>
-    </item>
-<item>
-      <title>UBTECH partners with China Telecom's Tianyi to push humanoids into homes, targeting 100,000 units in three years</title>
-      <link>https://www.unite.ai/ubtech-partners-with-tianyi-to-scale-humanoid-robot-adoption/</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-10-ubtech-tianyi</guid>
-      <pubDate>Mon, 09 Nov 2026 10:25:38 GMT</pubDate>
-      <enclosure url="https://www.unite.ai/wp-content/uploads/2026/11/ubtech-partners-with-tianyi-to-scale-humanoid-robot-adoption.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.unite.ai/wp-content/uploads/2026/11/ubtech-partners-with-tianyi-to-scale-humanoid-robot-adoption.jpg" alt="" /></p>
-<p>UBTECH and Tianyi Telecom Terminal, a China Telecom subsidiary, signed a deal on Nov 9 aiming to help the home-companion robot market pass 1 million units and the humanoid terminal market pass 100,000 units within three years.</p><p>The partners will sell through telecom stores, offer robot rentals and service bundles, and run hands-on trials in shops, plus a joint lab on product validation and standards.</p><p>Why it matters: a major carrier's retail network is now aimed at getting humanoids into homes — though the 1M and 100K figures are industry targets, not UBTECH's own deliveries. <a href="https://www.unite.ai/ubtech-partners-with-tianyi-to-scale-humanoid-robot-adoption/">Unite.AI</a></p>]]></description>
     </item>
 </channel>
 </rss>
