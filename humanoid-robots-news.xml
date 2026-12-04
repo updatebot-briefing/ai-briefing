@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:08:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:09:02 GMT</lastBuildDate>
 
     
     
@@ -70,7 +70,17 @@
     
     
     
+    
     <item>
+      <title>Humanoid shipments topped 16,000 in Q3 2026, passing 38,000 for the year</title>
+      <link>https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-03-counterpoint-q3-shipments</guid>
+      <pubDate>Fri, 04 Dec 2026 00:43:23 GMT</pubDate>
+      <enclosure url="https://counterpointresearch.com/images/og/og-default.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://counterpointresearch.com/images/og/og-default.png" alt="" /></p>
+<p>Global humanoid robot shipments exceeded 16,000 units in Q3 2026, lifting cumulative 2026 shipments past 38,000, <a href="https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service">Counterpoint Research reports</a>.</p><p>AgiBot led the quarter with a 28.8% share, followed by Unitree at 26.1% and UBTech at 19.8%; the top five vendors took 85% of shipments.</p><p>Service and guidance deployments supplied most of the growth, with robots moving into theme parks, retail, pharmacies and public venues, while factory and warehouse pilots keep expanding.</p>]]></description>
+    </item>
+<item>
       <title>1X's NEO home robot lands a backflip in head-cam video</title>
       <link>https://interestingengineering.com/ai-robotics/humanoid-lands-a-backflip</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-03-1x-neo-backflip</guid>
@@ -590,15 +600,6 @@
       <enclosure url="https://ml.globenewswire.com/Resource/Download/1356c641-4154-419a-95d4-d9ac5e368f16/ai-humanoid-robots.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://ml.globenewswire.com/Resource/Download/1356c641-4154-419a-95d4-d9ac5e368f16/ai-humanoid-robots.jpg" alt="" /></p>
 <p>Matrix Robotics' third-generation general-purpose humanoid, <a href="https://www.globenewswire.com/news-release/2026/11/11/3400917/0/en/matrix-robotics-matrix-3-makes-its-ciie-debut-as-a-humanoid-tour-guide-in-a-real-world-setting-for-the-first-time.html">MATRIX-3, debuted at the 9th China International Import Expo</a> in Shanghai, working as an autonomous tour guide in a crowded, noisy hall — its first real-world service deployment.</p><p>The 1.70 m, 65 kg robot runs the company's WAVE physical world base model, a “brain-cerebellum” system: WAVE handles perception, dialogue and planning while a motion-control model drives walking and gestures. It carries a 27-DoF rope-driven dexterous hand with 0.1 N fingertip sensing.</p><p>The tour system works without pre-set scripts, retrieving explanations based on visitor status — a company claim, with no independent test yet.</p>]]></description>
-    </item>
-<item>
-      <title>Humanoid shipments topped 22,000 in H1 2026, up nearly 300% year on year, Counterpoint says</title>
-      <link>https://www.intelligentcio.com/me/2026/11/10/gitex-world-robotix-2026-brings-humanoid-debuts-and-next-gen-embodied-ai-to-dubai/</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-10-gitex-counterpoint-shipments</guid>
-      <pubDate>Tue, 10 Nov 2026 11:45:00 GMT</pubDate>
-      <enclosure url="https://www.intelligentcio.com/me/wp-content/uploads/sites/12/2026/11/Untitled-November-10-2026-at-11.54.21.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://www.intelligentcio.com/me/wp-content/uploads/sites/12/2026/11/Untitled-November-10-2026-at-11.54.21.webp" alt="" /></p>
-<p>Over 22,000 humanoid robots shipped globally in the first half of 2026, up nearly 300% year on year, according to Counterpoint Research, with shipments expected to top 50,000 by year-end. Unitree leads with 31% share.</p><p>The figures came with the announcement of GITEX World RobotiX in Dubai (Dec 8-11), where Unitree, UBTECH, Chery's AiMOGA and others will show new humanoids and embodied-AI systems.</p><p>Why it matters: the clearest market-wide yardstick yet for 2026 — shipments are scaling fast and Chinese makers dominate volume, though most deployments remain pilots. <a href="https://www.intelligentcio.com/me/2026/11/10/gitex-world-robotix-2026-brings-humanoid-debuts-and-next-gen-embodied-ai-to-dubai/">Intelligent CIO</a></p>]]></description>
     </item>
 </channel>
 </rss>
