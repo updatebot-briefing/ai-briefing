@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 21:01:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:02:29 GMT</lastBuildDate>
             
     
     
@@ -116,7 +116,17 @@
     
     
     
+    
     <item>
+      <title>Alibaba open-weights Qwen4-35B-A3B, a multimodal MoE with a 1M-token context</title>
+      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-qwen4-35b-a3b-open-weights</guid>
+      <pubDate>Fri, 04 Dec 2026 07:12:20 GMT</pubDate>
+      <enclosure url="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png" alt=""/></p>
+<p>Alibaba's Qwen team released Qwen4-35B-A3B, the first small open-weight model in the Qwen4 family, under Apache 2.0. It is a natively multimodal mixture-of-experts model with 35 billion total parameters, about 3 billion active per token, and a native 1-million-token context window.</p><p>It accepts text, image and video input, and shipped with day-one support in transformers, vLLM, SGLang, llama.cpp and MLX - small enough to run locally on a single GPU.</p>]]></description>
+    </item>
+<item>
       <title>WSJ: OpenAI's revenue stalls at $50B, nearly 20% below its Q4 target</title>
       <link>https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-openai-revenue-stalls-50b</guid>
@@ -634,15 +644,6 @@
       <enclosure url="https://i0.wp.com/technode.com/wp-content/uploads/2026/10/feed-20261014-cn-365024.jpg?fit=1920%2C1280&amp;ssl=1" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://i0.wp.com/technode.com/wp-content/uploads/2026/10/feed-20261014-cn-365024.jpg?fit=1920%2C1280&amp;ssl=1" alt=""/></p>
 <p>Tencent published the full weights of Hy4, its 770-billion-parameter flagship, on Friday — the instruction-tuned model, an FP8 build and the pretrained base — on Hugging Face, ModelScope and GitCode, about two weeks after the model reached Tencent's API.</p><p>The mixture-of-experts model activates 49 billion parameters per token, handles text, image and video, and supports a roughly 1-million-token context. It ships under Tencent's custom Hy License, which adds a commercial gate for large model-as-a-service operators above $50M revenue or 100M monthly users.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI releases MedChemBench, a 99-problem test of AI medicinal chemistry</title>
-      <link>https://openai.com/index/introducing-medchembench/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-21-openai-medchembench</guid>
-      <pubDate>Fri, 20 Nov 2026 22:56:32 GMT</pubDate>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/37ZvKdwVigsgJ7G3FMr4Nb/12854063a79d19d63278704bf54e3010/introducing-medchembench-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/37ZvKdwVigsgJ7G3FMr4Nb/12854063a79d19d63278704bf54e3010/introducing-medchembench-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
-<p>OpenAI introduced MedChemBench on Friday, a benchmark of 99 problems drawn from 117 papers and patents that tests whether models can connect molecular structures with experimental evidence to explain results, compare compounds and predict properties.</p><p>GPT-6.2 Astra earned 84.5% of available credit at the highest reasoning setting, including 95.4% on reconstructing structures — but only about half the credit for selecting compounds and predicting numerical properties. OpenAI cautions the results don't show models can discover new drugs.</p>]]></description>
     </item>
 </channel>
 </rss>
