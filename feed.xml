@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 21:01:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:01:51 GMT</lastBuildDate>
             
     
     
@@ -118,7 +118,17 @@
     
     
     
+    
     <item>
+      <title>King Charles unveils 10 voluntary AI principles with tech leaders</title>
+      <link>https://dailyfoxnews.com/news/99547/king-charles-unveiling-human-centered-ai-principles-with-tech-giants</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-05-dumfries-house-principles</guid>
+      <pubDate>Fri, 04 Dec 2026 13:07:00 GMT</pubDate>
+      <enclosure url="https://dailyfoxnews.com/media/2026/12/1e539b32d4c18cf9177c.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://dailyfoxnews.com/media/2026/12/1e539b32d4c18cf9177c.jpg" alt=""/></p>
+<p>King Charles unveiled the Dumfries House Principles at Buckingham Palace on Dec 4, a 10-point code for AI development drawn up with Nvidia, Google DeepMind, OpenAI, Anthropic and others after a September summit at Dumfries House.</p><p>The principles say AI must serve people and the environment, stay safe, honest and transparent by design, and keep humans accountable for high-stakes decisions. They are voluntary, with no enforcement mechanism.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI says an internal AI model disproved the smooth 4D Poincaré conjecture</title>
       <link>https://www.nature.com/articles/d41586-026-03994-0</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-05-openai-poincare-exotic-four-spheres</guid>
@@ -636,15 +646,6 @@
       <enclosure url="https://theapexwire.com/img/articles/openai-chatgpt-outage-nov21-postgres-failure.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://theapexwire.com/img/articles/openai-chatgpt-outage-nov21-postgres-failure.webp" alt=""/></p>
 <p>Routine database maintenance took down ChatGPT and OpenAI's API for 211 minutes on Saturday, Nov 21, with request failures peaking at 75% between 1:48 and 5:21 p.m. PT. Both read replicas of the Postgres service behind OpenAI's authentication layer failed at once.</p><p>The outage hit logins, conversations, search, file uploads and voice mode in ChatGPT, plus nearly every API endpoint. OpenAI has paused similar maintenance and added a way to shift traffic off the replicas. <a href="https://status.openai.com/">OpenAI's status page</a> shows all systems operational again.</p>]]></description>
-    </item>
-<item>
-      <title>Together AI: AI coding agent leaked credential, exposing stored customer prompts</title>
-      <link>https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-22-together-ai-prompt-leak</guid>
-      <pubDate>Sat, 21 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b022ac06b3b148585570c47_OG-image_20261121-security-event-prompt-leakage2.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b022ac06b3b148585570c47_OG-image_20261121-security-event-prompt-leakage2.png" alt=""/></p>
-<p>Together AI disclosed on Nov 21 that an unauthorized party downloaded stored samples of customer prompts from June and July 2026. An AI coding agent had committed a credential for a private Hugging Face repository to the company's public GitHub repo, xorl.</p><p>The samples came from requests to MiniMax M3, GLM-5.2 and Kimi K2.6. The intruder searched them for other services' credentials and tested them - five were canaries from a Dragos security experiment. <a href="https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026">Together AI's notice</a> says zero data retention is now the default for new accounts.</p>]]></description>
     </item>
 </channel>
 </rss>
