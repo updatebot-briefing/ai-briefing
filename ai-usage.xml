@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 04 Dec 2026 21:05:37 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 21:13:23 GMT</lastBuildDate>
+    
     
     
     
@@ -22,6 +23,14 @@
     
     
     <item>
+<title>Claude Max vs Google AI Ultra 5x: 72x vs 13x API value per dollar</title>
+<link>https://www.benchleader.com/coding-plans/claude-max-vs-google-ai-ultra-5x</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-05-claude-max-vs-google-ultra-5x</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
+<enclosure url="https://www.benchleader.com/opengraph-image" type="image/jpeg" length="0"/>
+<description><![CDATA[<img src="https://www.benchleader.com/opengraph-image" alt=""/><p>BenchLeader's new head-to-head of the two $100-a-month plans finds Claude Max goes much further per dollar: at full use it is worth about $7,224 a month in API usage on Claude Opus 5.5 — 72x its price — against about $1,272, or 13x, for Google AI Ultra 5x on Gemini 4 Neon.</p><p>Google's edge is the stronger best model: Gemini 4 Neon scores 83.6 on BenchLeader's index vs 79.0 for Opus 5.5. Both figures are estimates that assume the whole allowance is used. Read the <a href="https://www.benchleader.com/coding-plans/claude-max-vs-google-ai-ultra-5x">full comparison</a>.</p>]]></description>
+    </item>
+<item>
 <title>AI Personal Agents by Plan: Dots, Muse, Grok Bot, Duet</title>
 <link>https://www.toolcolumn.com/learn/ai-personal-agents-by-plan</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-04-personal-agents-by-plan</guid>
