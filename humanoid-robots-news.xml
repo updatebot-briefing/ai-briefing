@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:15:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:15:34 GMT</lastBuildDate>
 
     
     
@@ -73,7 +73,17 @@
     
     
     
+    
     <item>
+      <title>China unveils Norinco military humanoid 'Dasheng' ahead of Zhuhai air show</title>
+      <link>https://wtbx.com/2026/12/03/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-04-norinco-dasheng-military</guid>
+      <pubDate>Fri, 04 Dec 2026 10:21:00 GMT</pubDate>
+      <enclosure url="https://media-cdn.socastsrm.com/uploads/station/2213/fbShare.png?r=61112" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://media-cdn.socastsrm.com/uploads/station/2213/fbShare.png?r=61112" alt="" /></p>
+<p>Footage aired by state broadcaster CCTV on Dec. 3 shows the helmeted, armor-clad humanoid crawling under barbed wire and placing a dummy demolition charge alongside three quadruped “robot wolves.” Norinco says prototypes cover combat engineer, chemical defense and reconnaissance roles.</p><p>The robot, codenamed Dasheng, makes its public debut at Airshow China in Zhuhai on Dec. 7. No weight, speed, battery or payload figures were published, and there is no confirmed military deployment — for now it is a prototype on a test range.</p>]]></description>
+    </item>
+<item>
       <title>AgiBot humanoids take on office chores at Mitsubishi Estate's Tokyo HQ</title>
       <link>https://interestingengineering.com/ai-robotics/agibot-humanoids-take-on-office-duties</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-04-agibot-mitsubishi-estate-tokyo</guid>
@@ -595,15 +605,6 @@
       <enclosure url="https://gizmodo.com/app/uploads/2026/11/03_CoRL_Dexterous_Hands_1920x1280.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://gizmodo.com/app/uploads/2026/11/03_CoRL_Dexterous_Hands_1920x1280.jpg" alt="" /></p>
 <p>GENTO, a humanoid brand incubated by Tianji Intelligence, showed its first <a href="https://gizmodo.com/at-corl-2026-gento-unveils-a-21-dof-hand-as-nvidia-introduces-gr00t-2-with-tianji-marvin-pro-2000833526">21-degree-of-freedom dexterous hand prototype</a> at the Conference on Robot Learning (CoRL 2026) in Austin, alongside its Luna humanoid and the TIANJI Marvin Pro dual-arm platform.</p><p>The hand uses a single linkage architecture aimed at four long-standing problems — backlash, fragility, backdrivability and fingertip force — while the Marvin Pro, running on NVIDIA Jetson AGX Orin, demonstrated voice-command grasping.</p><p>NVIDIA also used a Marvin Pro to demo its new GR00T 2 world action model, including transferring human hand skills to the robot for two-handed tasks like preparing banana yogurt.</p>]]></description>
-    </item>
-<item>
-      <title>NeodraDynamics unveils Neo1, a 4-metre hydraulic humanoid for dangerous industrial jobs</title>
-      <link>https://www.femalefirst.co.uk/bizarre/transformer-robot-unveiled-china-1453532.html</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-11-neodradynamics-neo1-hydraulic</guid>
-      <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
-      <enclosure url="https://www.femalefirst.co.uk/image-library/partners/bang/land/500/t/transformer-robot-unveiled-in-china-image-is-not-the-actual-.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.femalefirst.co.uk/image-library/partners/bang/land/500/t/transformer-robot-unveiled-in-china-image-is-not-the-actual-.jpg" alt="" /></p>
-<p>NeodraDynamics Robotics and <a href="https://www.femalefirst.co.uk/bizarre/transformer-robot-unveiled-china-1453532.html">JD Industrial unveiled Neo1</a>, a four-metre-class heavy-duty hydraulic humanoid, at the 2026 China International Industry Fair (CIIF). It is built for “4D” jobs: dangerous, dirty, difficult and dull.</p><p>Unlike most humanoids, Neo1 uses a hybrid hydraulic-electric drive, with 41 active degrees of freedom and 39 joints on miniature digital hydraulic actuators. The company claims a 500 kg dual-arm payload and ±0.005 mm repeat positioning accuracy — company figures, not independently verified.</p><p>The robot is aimed at mining, disaster zones, nuclear facilities and deep-sea work, with JD Industrial helping match it to pilot projects.</p>]]></description>
     </item>
 </channel>
 </rss>
