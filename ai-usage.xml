@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 05 Dec 2026 21:13:23 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 21:13:56 GMT</lastBuildDate>
+    
     
     
     
@@ -23,6 +24,14 @@
     
     
     <item>
+<title>SemiAnalysis limit tests: Claude Ultra worth ~59x its $200 fee on Opus 5.5</title>
+<link>https://aiaffer.com/2026/12/claude-ultra-worth-200-month-2026/</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-05-claude-ultra-semi-analysis</guid>
+<pubDate>Sat, 05 Dec 2026 16:16:00 GMT</pubDate>
+<enclosure url="https://aiaffer.com/images/covers/claude-ultra-worth-200-month-2026.webp" type="image/webp" length="0"/>
+<description><![CDATA[<img src="https://aiaffer.com/images/covers/claude-ultra-worth-200-month-2026.webp" alt=""/><p>SemiAnalysis limit-tested the major labs' subscription plans and priced the results at API list prices, <a href="https://aiaffer.com/2026/12/claude-ultra-worth-200-month-2026/">aiaffer reports</a> from the Dec 3 research. Claude Ultra's full monthly limit is worth $11,726 on Claude Opus 5.5 — 58.6x its $200 fee.</p><p>Google AI Ultra 20x is close behind at $10,436 (52.2x) on Gemini 4 Neon, while ChatGPT Pro 200 trails at 22.4x on GPT-6.2 Sol. The figures are ceilings: they assume the whole weekly limit is used every week.</p>]]></description>
+    </item>
+<item>
 <title>Claude Max vs Google AI Ultra 5x: 72x vs 13x API value per dollar</title>
 <link>https://www.benchleader.com/coding-plans/claude-max-vs-google-ai-ultra-5x</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-05-claude-max-vs-google-ultra-5x</guid>
