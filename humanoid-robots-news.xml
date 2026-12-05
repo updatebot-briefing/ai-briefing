@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:14:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:15:01 GMT</lastBuildDate>
 
     
     
@@ -72,7 +72,17 @@
     
     
     
+    
     <item>
+      <title>AgiBot humanoids take on office chores at Mitsubishi Estate's Tokyo HQ</title>
+      <link>https://interestingengineering.com/ai-robotics/agibot-humanoids-take-on-office-duties</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-04-agibot-mitsubishi-estate-tokyo</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
+      <enclosure url="https://cms.interestingengineering.com/wp-content/uploads/2026/12/Agibot.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://cms.interestingengineering.com/wp-content/uploads/2026/12/Agibot.png" alt="" /></p>
+<p>Mitsubishi Estate has been testing two AgiBot humanoids — the bipedal A3 Ultra and the wheeled G2 — at its Tokyo head office since Nov. 16, carrying goods, pushing carts and handing documents to staff. The trial runs to late February 2027.</p><p>The office run is a rehearsal for cargo handling at its LOGICROSS warehouses. The company has not said how autonomous the robots are; this is a pilot, not a deployment.</p>]]></description>
+    </item>
+<item>
       <title>Agility's Digit humanoid heads to the U.S. Air Force for aircraft inspections</title>
       <link>https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-03-asylon-agility-digit-air-force</guid>
@@ -594,13 +604,6 @@
       <enclosure url="https://www.femalefirst.co.uk/image-library/partners/bang/land/500/t/transformer-robot-unveiled-in-china-image-is-not-the-actual-.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.femalefirst.co.uk/image-library/partners/bang/land/500/t/transformer-robot-unveiled-in-china-image-is-not-the-actual-.jpg" alt="" /></p>
 <p>NeodraDynamics Robotics and <a href="https://www.femalefirst.co.uk/bizarre/transformer-robot-unveiled-china-1453532.html">JD Industrial unveiled Neo1</a>, a four-metre-class heavy-duty hydraulic humanoid, at the 2026 China International Industry Fair (CIIF). It is built for “4D” jobs: dangerous, dirty, difficult and dull.</p><p>Unlike most humanoids, Neo1 uses a hybrid hydraulic-electric drive, with 41 active degrees of freedom and 39 joints on miniature digital hydraulic actuators. The company claims a 500 kg dual-arm payload and ±0.005 mm repeat positioning accuracy — company figures, not independently verified.</p><p>The robot is aimed at mining, disaster zones, nuclear facilities and deep-sea work, with JD Industrial helping match it to pilot projects.</p>]]></description>
-    </item>
-<item>
-      <title>Xinhua and UBTECH unveil Xinyan and Xinyu, billed as the first bionic humanoid news anchors</title>
-      <link>https://www.wcia.com/business/press-releases/globenewswire/9875236/worlds-first-bionic-humanoid-robot-news-anchors-unveiled/</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-11-xinhua-ubtech-robot-news-anchors</guid>
-      <pubDate>Wed, 11 Nov 2026 04:27:00 GMT</pubDate>
-      <description><![CDATA[<p>Xinhua News Agency and UBTECH unveiled Xinyan and Xinyu, described as the <a href="https://www.wcia.com/business/press-releases/globenewswire/9875236/worlds-first-bionic-humanoid-robot-news-anchors-unveiled/">world's first bionic humanoid robot news anchors</a>, at a forum during the 7th World Media Summit in Beijing on Nov 5; the announcement was released Nov 11.</p><p>The human-scale anchors, visually designed with director Zhang Yimou, are built to deliver on-site news broadcasts, powered by Xinhua's “Xinhua Yudian” newsbot and UBTECH's biomimetic skin, embodied-AI hardware and emotion-driven language models.</p><p>Xinhua says the anchors will assist journalists with news presentation, multilingual delivery and on-site interaction — not replace them — with future uses planned in education, public venues and cultural exchange.</p>]]></description>
     </item>
 </channel>
 </rss>
