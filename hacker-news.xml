@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 21:10:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:12:09 GMT</lastBuildDate>
+    
     
     
     
@@ -33,6 +34,14 @@
     
     
     <item>
+      <title>Hacker News top 10 — Sat, Dec 5</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 21:11:36 GMT</pubDate>
+      <enclosure url="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<img src="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" alt="Top story preview"/><p>The top 10 stories on the Hacker News front page on Saturday, Dec 5, 2026, in front-page order.</p><ol><li><p><strong><a href="https://www.anthropic.com/news/joint-statement-cryptography">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></strong> · anthropic.com</p><p>Anthropic and OpenAI joint statement on recent cryptography advances</p><p><a href="https://news.ycombinator.com/item?id=50775641">580 points · 473 comments</a></p></li><li><p><strong><a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals">Anthropic is not living up to its ideals</a></strong> · lesswrong.com</p><p>Critique: Anthropic is not living up to its ideals</p><p><a href="https://news.ycombinator.com/item?id=50777628">40 points · 8 comments</a></p></li><li><p><strong><a href="https://dreamstation.systems/personal/dkimdebian.html">DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166</a></strong> · dreamstation.systems</p><p>DKIM at 20: the unlucky timing behind CVE-2008-0166</p><p><a href="https://news.ycombinator.com/item?id=50776787">85 points · 16 comments</a></p></li><li><p><strong><a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8">OpenSSH: "switch default key type generated to ECDSA NISTP384"</a></strong> · github.com</p><p>OpenSSH to switch default generated key type to ECDSA P-384</p><p><a href="https://news.ycombinator.com/item?id=50772977">464 points · 240 comments</a></p></li><li><p><strong><a href="https://mistral.ai/products/vibe/">Mistral Vibe: The coding agent for chonky codebases</a></strong> · mistral.ai</p><p>Mistral Vibe: a coding agent built for chonky codebases</p><p><a href="https://news.ycombinator.com/item?id=50774578">224 points · 80 comments</a></p></li><li><p><strong><a href="https://www.int08h.com/post/how-cooked-are-your-keys/">Yes, P-256 is probably cooked</a></strong> · int08h.com</p><p>Yes, P-256 is probably cooked</p><p><a href="https://news.ycombinator.com/item?id=50775795">93 points · 37 comments</a></p></li><li><p><strong><a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">Google Play Integrity locks out alternative operating systems</a></strong> · consumerrights.wiki</p><p>Google Play Integrity locks out alternative operating systems</p><p><a href="https://news.ycombinator.com/item?id=50770970">725 points · 364 comments</a></p></li><li><p><strong><a href="https://github.com/eslint/eslint/discussions/21626">Why not rewrite ESLint in Rust?</a></strong> · github.com</p><p>Why not rewrite ESLint in Rust?</p><p><a href="https://news.ycombinator.com/item?id=50773224">181 points · 182 comments</a></p></li><li><p><strong><a href="https://rlvrbook.com/">Reinforcement Learning from Verifiable Rewards (eBook)</a></strong> · rlvrbook.com</p><p>Reinforcement Learning from Verifiable Rewards, free eBook</p><p><a href="https://news.ycombinator.com/item?id=50773827">87 points · 8 comments</a></p></li><li><p><strong><a href="https://journals.sagepub.com/doi/10.1177/10949968261487442">AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</a></strong> · journals.sagepub.com</p><p>Study: the AI-driven scam economy and persuasion knowledge</p><p><a href="https://news.ycombinator.com/item?id=50773867">82 points · 33 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Fri, Dec 4</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-04</guid>
