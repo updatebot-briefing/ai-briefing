@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:15:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:16:07 GMT</lastBuildDate>
 
     
     
@@ -74,7 +74,17 @@
     
     
     
+    
     <item>
+      <title>OpenMind wires living human neurons into its Iris humanoid to shape its 'mood'</title>
+      <link>https://www.superhuman.ai/p/robotics-special-openmind-puts-the-human-in-humanoid</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-05-openmind-iris-neurons</guid>
+      <pubDate>Sat, 05 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/cc7ffaf5-ac8f-4139-804b-8e73ea0089b0/image_-_2026-12-04T130721.450.jpg?t=1796422794" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/cc7ffaf5-ac8f-4139-804b-8e73ea0089b0/image_-_2026-12-04T130721.450.jpg?t=1796422794" alt="" /></p>
+<p>San Francisco startup OpenMind has connected living human neurons to its Iris humanoid, sending camera data to brain-cell cultures in labs and using their electrical responses to influence the robot's “mood.”</p><p>Conventional AI still handles movement, language and reasoning; the biological layer acts as a personality reflex. NBC News has an <a href="https://www.superhuman.ai/p/robotics-special-openmind-puts-the-human-in-humanoid">exclusive deep-dive</a> on the experiment.</p>]]></description>
+    </item>
+<item>
       <title>China unveils Norinco military humanoid 'Dasheng' ahead of Zhuhai air show</title>
       <link>https://wtbx.com/2026/12/03/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-04-norinco-dasheng-military</guid>
@@ -596,15 +606,6 @@
       <enclosure url="https://gxo.com/wp-content/uploads/2026/11/Apptronik-pr-news-1.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://gxo.com/wp-content/uploads/2026/11/Apptronik-pr-news-1.jpg" alt="" /></p>
 <p>GXO Logistics signed a letter of intent with Apptronik to expand live trials of the Apollo humanoid in warehouses, with a path to a global rollout of up to 1,000 robots over four years. Trials starting in 2027 will test picking, packing, case and tote movement and sortation.</p><p>The rollout is conditional on the robots meeting agreed productivity, safety and operational targets, with first commercial deployment in North America targeted for late 2027 under a Robotics-as-a-Service model. The pair have worked together since 2024 and already ran a successful U.S. picking pilot.</p>]]></description>
-    </item>
-<item>
-      <title>GENTO unveils a 21-DoF dexterous hand at CoRL 2026 as its Marvin Pro powers NVIDIA's GR00T 2 demos</title>
-      <link>https://gizmodo.com/at-corl-2026-gento-unveils-a-21-dof-hand-as-nvidia-introduces-gr00t-2-with-tianji-marvin-pro-2000833526</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-11-gento-21-dof-hand-corl</guid>
-      <pubDate>Wed, 11 Nov 2026 09:40:49 GMT</pubDate>
-      <enclosure url="https://gizmodo.com/app/uploads/2026/11/03_CoRL_Dexterous_Hands_1920x1280.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://gizmodo.com/app/uploads/2026/11/03_CoRL_Dexterous_Hands_1920x1280.jpg" alt="" /></p>
-<p>GENTO, a humanoid brand incubated by Tianji Intelligence, showed its first <a href="https://gizmodo.com/at-corl-2026-gento-unveils-a-21-dof-hand-as-nvidia-introduces-gr00t-2-with-tianji-marvin-pro-2000833526">21-degree-of-freedom dexterous hand prototype</a> at the Conference on Robot Learning (CoRL 2026) in Austin, alongside its Luna humanoid and the TIANJI Marvin Pro dual-arm platform.</p><p>The hand uses a single linkage architecture aimed at four long-standing problems — backlash, fragility, backdrivability and fingertip force — while the Marvin Pro, running on NVIDIA Jetson AGX Orin, demonstrated voice-command grasping.</p><p>NVIDIA also used a Marvin Pro to demo its new GR00T 2 world action model, including transferring human hand skills to the robot for two-handed tasks like preparing banana yogurt.</p>]]></description>
     </item>
 </channel>
 </rss>
