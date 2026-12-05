@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 21:02:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:01:17 GMT</lastBuildDate>
             
     
     
@@ -117,7 +117,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI says an internal AI model disproved the smooth 4D Poincaré conjecture</title>
+      <link>https://www.nature.com/articles/d41586-026-03994-0</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-05-openai-poincare-exotic-four-spheres</guid>
+      <pubDate>Sat, 05 Dec 2026 01:03:00 GMT</pubDate>
+      <enclosure url="https://media.nature.com/lw767/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063444.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://media.nature.com/lw767/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063444.jpg" alt=""/></p>
+<p>OpenAI says an unnamed internal AI model has disproved the smooth four-dimensional Poincaré conjecture, one of topology's most famous open problems. On Dec 4 it posted <a href="https://www.nature.com/articles/d41586-026-03994-0">six manuscripts</a> constructing infinitely many 'exotic' four-spheres — spaces shaped like a sphere but not smoothly equivalent to it.</p><p>The claim is not yet independently verified: the papers are unreviewed, and the accompanying Lean proof has not been built by anyone outside OpenAI. Nature notes an Anthropic mathematician reached similar results but chose not to publish them.</p>]]></description>
+    </item>
+<item>
       <title>Alibaba open-weights Qwen4-35B-A3B, a multimodal MoE with a 1M-token context</title>
       <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-qwen4-35b-a3b-open-weights</guid>
@@ -635,15 +645,6 @@
       <enclosure url="https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b022ac06b3b148585570c47_OG-image_20261121-security-event-prompt-leakage2.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b022ac06b3b148585570c47_OG-image_20261121-security-event-prompt-leakage2.png" alt=""/></p>
 <p>Together AI disclosed on Nov 21 that an unauthorized party downloaded stored samples of customer prompts from June and July 2026. An AI coding agent had committed a credential for a private Hugging Face repository to the company's public GitHub repo, xorl.</p><p>The samples came from requests to MiniMax M3, GLM-5.2 and Kimi K2.6. The intruder searched them for other services' credentials and tested them - five were canaries from a Dragos security experiment. <a href="https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026">Together AI's notice</a> says zero data retention is now the default for new accounts.</p>]]></description>
-    </item>
-<item>
-      <title>Tencent publishes Hy4's 770B weights for download</title>
-      <link>https://technode.com/2026/11/20/tencent-releases-hy4-model-weights-with-million-token-context/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-21-tencent-hy4-open-weights</guid>
-      <pubDate>Fri, 20 Nov 2026 14:14:26 GMT</pubDate>
-      <enclosure url="https://i0.wp.com/technode.com/wp-content/uploads/2026/10/feed-20261014-cn-365024.jpg?fit=1920%2C1280&amp;ssl=1" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://i0.wp.com/technode.com/wp-content/uploads/2026/10/feed-20261014-cn-365024.jpg?fit=1920%2C1280&amp;ssl=1" alt=""/></p>
-<p>Tencent published the full weights of Hy4, its 770-billion-parameter flagship, on Friday — the instruction-tuned model, an FP8 build and the pretrained base — on Hugging Face, ModelScope and GitCode, about two weeks after the model reached Tencent's API.</p><p>The mixture-of-experts model activates 49 billion parameters per token, handles text, image and video, and supports a roughly 1-million-token context. It ships under Tencent's custom Hy License, which adds a commercial gate for large model-as-a-service operators above $50M revenue or 100M monthly users.</p>]]></description>
     </item>
 </channel>
 </rss>
