@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 21:02:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:03:50 GMT</lastBuildDate>
             
     
     
@@ -120,7 +120,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI and Anthropic confirm AI found weaknesses in internet cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-05-openai-anthropic-crypto-weaknesses</guid>
+      <pubDate>Sat, 05 Dec 2026 18:12:00 GMT</pubDate>
+      <enclosure url="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" alt=""/></p>
+<p>OpenAI and Anthropic confirmed on Dec 5 that their researchers separately found weaknesses in some of the cryptography protecting the internet while testing unreleased AI models. The flaws are in the underlying mathematics and have always existed; they pose no immediate threat to the public.</p><p>The labs reported the findings to the U.S. government, which cited them in the <a href="https://www.anthropic.com/news/joint-statement-cryptography">Dec 2 NSA advisory</a> urging faster post-quantum migration. NIST's post-quantum standards are unaffected, and both labs are accelerating their own migration to the first half of 2027.</p>]]></description>
+    </item>
+<item>
       <title>White House gives six frontier labs until Dec 31 to hire external AI safety auditors</title>
       <link>https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-05-white-house-safety-audit-deadlines</guid>
@@ -638,15 +648,6 @@
       <enclosure url="https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w1200-h630-n-nu-rw" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w1200-h630-n-nu-rw" alt=""/></p>
 <p>Google DeepMind and Google Quantum AI used teams of Gemini 4 agents to improve well-known quantum algorithms, with every result proved correct in Lean, a formal theorem prover. A fusion-energy simulation got 11.8x cheaper, an arcsin routine 290x, and Grover's algorithm 2.57x faster.</p><p>Agent teams shared ideas at a virtual conference every four hours, and only Lean-verified results entered the shared notebook. DeepMind open-sourced its Lean library, problem specs and verified solutions. <a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/">Google DeepMind</a></p>]]></description>
-    </item>
-<item>
-      <title>OpenRouter off-boards three providers after Dragos canary research catches prompt theft</title>
-      <link>https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-22-openrouter-offboards-providers</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://openrouter.ai/og.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://openrouter.ai/og.png" alt=""/></p>
-<p>OpenRouter said on Nov 22 it has off-boarded three inference providers, removed 125 endpoints from Zero Data Retention eligibility and notified potentially affected customers, after Dragos researchers caught providers copying, keeping or losing customer prompts.</p><p>Dragos planted unique canary secrets in about two million prompts sent between July and November and watched where they surfaced. OpenRouter says its own systems were not breached, and it will now run similar canary checks itself. <a href="https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/">Read OpenRouter's announcement</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
