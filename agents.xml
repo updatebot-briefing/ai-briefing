@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 21:39:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:12:50 GMT</lastBuildDate>
+<item>
+<title>Grok Bot adds Apple Health, calls from your own number</title>
+<link>https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-05-grok-bot-apple-health-calls</guid>
+<pubDate>Fri, 04 Dec 2026 20:47:51 GMT</pubDate>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?resize=1200,628" type="image/webp" length="0"/>
+<description><![CDATA[<p><img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?resize=1200,628" alt=""/></p>
+<p>Grok Bot on iOS can now connect to Apple Health, <a href="https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/">9to5Mac reported Dec 4</a>. With your permission it answers questions about steps, sleep, workouts and other health data you allow it to read; it never changes your Health data.</p><p>The same Dec 4 round lets Grok Bot make calls from your own phone number, adds a more detailed usage breakdown and an Eight Sleep connector, <a href="https://panke.app/grokbot/digest/2026-12-05/">per the day's Grok Bot digest</a>, which quotes the official @bot posts.</p>]]></description>
+</item>
 <item>
 <title>Destination XL brings its catalog to Meta's Muse for AI shopping</title>
 <link>https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/</link>
@@ -526,15 +535,6 @@
 <enclosure url="https://x.ai/images/news/grok-bot-1-0-og-2.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://x.ai/images/news/grok-bot-1-0-og-2.png" alt=""/></p>
 <p>SpaceXAI has launched <a href="https://x.ai/news/grok-bot-1-0">Grok Bot 1.0</a>, a major update that makes its AI teammates multiplayer: Team Bots can be shared with specific people or groups and brought into Slack, Microsoft Teams and video calls, where they follow discussions and offer to pick up work.</p><p>Bots can join Google Meet, Zoom and Microsoft Teams calls from a link, answer in the meeting chat and send a summary afterward. Owners can also share app logins as shared connectors. Meetings are on Team, Enterprise and Ultra plans.</p><p>Bots now act more proactively too, spotting unfinished work and following up, with safeguards that respect each person's permissions in shared spaces.</p>]]></description>
-</item>
-<item>
-<title>Meta's Muse now has its own email address: CC it on a thread or forward it a bill</title>
-<link>https://agentstacklist.com/trending/muse/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-10-muse-email-address</guid>
-<pubDate>Wed, 11 Nov 2026 02:14:32 GMT</pubDate>
-<enclosure url="https://agentstacklist.com/og/trending--muse.png" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://agentstacklist.com/og/trending--muse.png" alt=""/></p>
-<p>Meta's Muse agent now has a dedicated email address that can send and receive email on your behalf. You can add it to an existing thread so it follows the conversation, or forward it a booking, a bill, or a form and ask it to deal with the follow-ups.</p><p>Alexandr Wang announced it as “out now to paid subscribers in the US and Canada,” and <a href="https://agentstacklist.com/trending/muse/">The Verge reports</a> Meta first showed the feature at Connect in September. Other regions and exact limits weren't announced.</p><p>This matters because it changes what you hand the agent: instead of connecting your whole personal mailbox, you can give Muse its own inbox and let vendors write to it directly. It's the same pattern Grok Bot already uses with its own email, and it makes Muse a plausible owner of back-and-forth email chores like chasing bookings, quotes, and bills.</p>]]></description>
 </item>
 </channel>
 </rss>
