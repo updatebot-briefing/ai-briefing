@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 21:01:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:02:23 GMT</lastBuildDate>
             
     
     
@@ -119,7 +119,17 @@
     
     
     
+    
     <item>
+      <title>White House gives six frontier labs until Dec 31 to hire external AI safety auditors</title>
+      <link>https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-05-white-house-safety-audit-deadlines</guid>
+      <pubDate>Fri, 04 Dec 2026 01:59:00 GMT</pubDate>
+      <enclosure url="https://aiweekly.co/sites/default/files/og-cards/alert-26071-1b1660c0a0.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://aiweekly.co/sites/default/files/og-cards/alert-26071-1b1660c0a0.png" alt=""/></p>
+<p>The White House AI task force, chaired by Director of National Intelligence Jay Clayton, set its first firm deadlines for the six labs that signed September's safety accord: internal safety teams and external auditors by Dec 31, and independent board compliance committees by Jan 31.</p><p>The accord remains nonbinding, with no penalties for missing a date, and the definition of the 'critical areas' auditors will monitor is still unresolved. <a href="https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs">Semafor first reported the deadlines</a>; the White House later confirmed the meeting.</p>]]></description>
+    </item>
+<item>
       <title>King Charles unveils 10 voluntary AI principles with tech leaders</title>
       <link>https://dailyfoxnews.com/news/99547/king-charles-unveiling-human-centered-ai-principles-with-tech-giants</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-05-dumfries-house-principles</guid>
@@ -637,15 +647,6 @@
       <enclosure url="https://openrouter.ai/og.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://openrouter.ai/og.png" alt=""/></p>
 <p>OpenRouter said on Nov 22 it has off-boarded three inference providers, removed 125 endpoints from Zero Data Retention eligibility and notified potentially affected customers, after Dragos researchers caught providers copying, keeping or losing customer prompts.</p><p>Dragos planted unique canary secrets in about two million prompts sent between July and November and watched where they surfaced. OpenRouter says its own systems were not breached, and it will now run similar canary checks itself. <a href="https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/">Read OpenRouter's announcement</a>.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI: ChatGPT and API failed at up to 75% for 211 minutes after auth database replicas crashed</title>
-      <link>https://theapexwire.com/ai/openai-chatgpt-outage-nov21-postgres-failure/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-22-openai-outage-211-min</guid>
-      <pubDate>Sun, 22 Nov 2026 01:21:00 GMT</pubDate>
-      <enclosure url="https://theapexwire.com/img/articles/openai-chatgpt-outage-nov21-postgres-failure.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://theapexwire.com/img/articles/openai-chatgpt-outage-nov21-postgres-failure.webp" alt=""/></p>
-<p>Routine database maintenance took down ChatGPT and OpenAI's API for 211 minutes on Saturday, Nov 21, with request failures peaking at 75% between 1:48 and 5:21 p.m. PT. Both read replicas of the Postgres service behind OpenAI's authentication layer failed at once.</p><p>The outage hit logins, conversations, search, file uploads and voice mode in ChatGPT, plus nearly every API endpoint. OpenAI has paused similar maintenance and added a way to shift traffic off the replicas. <a href="https://status.openai.com/">OpenAI's status page</a> shows all systems operational again.</p>]]></description>
     </item>
 </channel>
 </rss>
