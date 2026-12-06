@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:11:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:12:09 GMT</lastBuildDate>
 
     
     
@@ -79,7 +79,17 @@
     
     
     
+    
     <item>
+      <title>Tesla brings Optimus V2.5 to London for its first UK public display</title>
+      <link>https://theroboticsmedia.com/article/tesla-optimus-v2-5-london-battersea-power-station</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-06-tesla-optimus-v25-london</guid>
+      <pubDate>Sun, 06 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://theroboticsmedia.com/logo.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://theroboticsmedia.com/logo.png" alt="" /></p>
+<p>Tesla gave its Optimus V2.5 humanoid its first UK public appearance at the Glide holiday showcase inside London's Battersea Power Station on December 5-6, where it waved to visitors and handled small objects on a table to show fine-motor dexterity.</p><p>The free two-day event ran alongside a Cybertruck display. Optimus remains unavailable for purchase, with no UK sales timeline announced — the appearance is brand-building ahead of 2027 rather than a launch.</p>]]></description>
+    </item>
+<item>
       <title>Horizon Robotics unveils three foundation models for humanoid robots</title>
       <link>https://theroboticsmedia.com/article/horizon-robotics-loft-holobrain-holomotion-2-foundation-models</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-06-horizon-robotics-foundation-models</guid>
@@ -601,15 +611,6 @@
       <enclosure url="https://press.asus.com/assets/w_1200,h_630/a20cb302-3313-499d-8ddc-4d565eaaadf0/Factory-Proven%20Physical%20AI_%20Why%20ASUS%20Is%20Building%20a%20Humanoid%20Robot.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://press.asus.com/assets/w_1200,h_630/a20cb302-3313-499d-8ddc-4d565eaaadf0/Factory-Proven%20Physical%20AI_%20Why%20ASUS%20Is%20Building%20a%20Humanoid%20Robot.jpg" alt="" /></p>
 <p>ASUS has unveiled Gallop, its first humanoid robot, and put it straight to work on a real production line at an ASUS-group electronics plant, packing 15 motherboard accessories per board. The program began in early 2026 and was introduced by co-CEO S.Y. Hsu on CNBC.</p><p>Gallop runs on a single NVIDIA Jetson AGX Thor computer and learns by watching skilled workers via head cameras, simulation and VR teleoperation. ASUS says its target is 99.5% success within 20 seconds per board, the same standard it holds a person to — a target, not a measured result, and no success rate has been published.</p><p>The robot is currently a fixed-base, two-arm unit; a wheeled version and the in-house dexterous hand follow. Customer pilots are planned for 2027, with market availability targeted for the second half of 2028.</p>]]></description>
-    </item>
-<item>
-      <title>Humanoids could outnumber people by 2083 — if robots start building each other, study finds</title>
-      <link>https://www.zmescience.com/future/humanoid-robot-population-projection/</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-13-humanoid-population-2083-study</guid>
-      <pubDate>Fri, 13 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://cdn.zmescience.com/wp-content/uploads/2026/11/608ff250-0044-485f-a878-35483f3717f4.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://cdn.zmescience.com/wp-content/uploads/2026/11/608ff250-0044-485f-a878-35483f3717f4.jpg" alt="" /></p>
-<p>A new arXiv preprint by researchers at the University of Milan, University of Exeter and Rockefeller University models humanoid population growth — and finds robots could match the human population around 2083, when it is projected to peak near 10.3 billion.</p><p>The catch: parity only happens if deployed robots start helping manufacture their own successors. Human-run factories alone, the model says, will never produce enough machines.</p><p>It is a mathematical model, not a forecast — reaching parity by 2050 in the fastest scenario would need about 73.5% annual growth for 25 straight years.</p>]]></description>
     </item>
 </channel>
 </rss>
