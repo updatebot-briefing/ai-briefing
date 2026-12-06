@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 21:00:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:01:28 GMT</lastBuildDate>
             
     
     
@@ -123,7 +123,17 @@
     
     
     
+    
     <item>
+      <title>MI6 chief warns of 'potentially catastrophic' AI risks, urges crisis hotlines with China</title>
+      <link>https://wtbx.com/2026/12/05/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-06-mi6-chief-ai-warning-doha</guid>
+      <pubDate>Sat, 05 Dec 2026 08:51:46 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/05/2026-12-05T085146Z_1_LYNXMPEMB405Z_RTROPTP_3_BRITAIN-SECURITY-MI6.JPG" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/05/2026-12-05T085146Z_1_LYNXMPEMB405Z_RTROPTP_3_BRITAIN-SECURITY-MI6.JPG" alt=""/></p>
+<p>MI6 chief Blaise Metreweli warned at the Doha Forum on Dec 5 that AI poses "potentially catastrophic risks," saying it could speed up chemical, biological and autonomous weapons and attacks on critical infrastructure and the cryptography underpinning society.</p><p>She called for pre-release safety testing like aviation and medicine, and for crisis hotlines, incident reporting and shared testing with China, arguing humans — not algorithms — must stay in control. Britain will use its 2027 G20 presidency to push a global AI-for-good agreement.</p>]]></description>
+    </item>
+<item>
       <title>Google DeepMind publishes ~28,000 AI-generated Lean 4 formalizations of math and CS papers</title>
       <link>https://github.com/google-deepmind/formal-papers</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-06-deepmind-formal-papers</guid>
@@ -641,15 +651,6 @@
       <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
 <p>OpenAI chief scientist Jakub Pachocki published the lab's internal pretraining curve, showing log-perplexity falling from about 0.99 for GPT-3.5 to about 0.76 for the model that began producing new math results. He proposes frontier labs adopt perplexity as a shared yardstick and agree on common limits not to cross until AI monitoring catches up.</p><p>He flags the 0.68-0.70 band as the next window where unknown capabilities may emerge. Microsoft AI chief Mustafa Suleyman endorsed the idea and disclosed MAI-2 Base at 0.819 on OpenAI's holdout set. <a href="https://openai.com/index/perplexity-and-intelligence/">OpenAI</a></p>]]></description>
-    </item>
-<item>
-      <title>CrowdStrike to buy Zscaler in a $43.9B all-stock deal</title>
-      <link>https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-23-crowdstrike-buys-zscaler</guid>
-      <pubDate>Mon, 23 Nov 2026 11:00:00 GMT</pubDate>
-      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/11/crowdstrike-2162041873.jpg?resize=1200,800" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/11/crowdstrike-2162041873.jpg?resize=1200,800" alt=""/></p>
-<p>CrowdStrike agreed to acquire cloud-security firm Zscaler in an all-stock deal valuing Zscaler at about $43.9 billion. Zscaler shareholders get 1.135 CrowdStrike shares per share, about $260.41 each, a 34% premium to Friday's close.</p><p>The deal unites two cybersecurity giants, pairing CrowdStrike's endpoint security with Zscaler's zero-trust network security, and is pitched as built for the era of AI agents. It is expected to close in the second half of CrowdStrike's fiscal 2028, pending regulatory approval. <a href="https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/">TechCrunch</a></p>]]></description>
     </item>
 </channel>
 </rss>
