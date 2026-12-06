@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:09:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:10:30 GMT</lastBuildDate>
 
     
     
@@ -77,7 +77,17 @@
     
     
     
+    
     <item>
+      <title>Geek+ starts shipping Gino 1 humanoid robots to warehouses for real-world trials</title>
+      <link>https://theroboticsmedia.com/article/geek-plus-gino-1-humanoid-robot-warehouse-shipment</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-06-geek-plus-gino-1-shipments</guid>
+      <pubDate>Sun, 06 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://theroboticsmedia.com/storage/articles/covers/2026/12/nq8NSFeUkhX4Ym1LIxLOSc0K.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://theroboticsmedia.com/storage/articles/covers/2026/12/nq8NSFeUkhX4Ym1LIxLOSc0K.webp" alt="" /></p>
+<p>Hong Kong-listed Geek+ has begun batch shipments of its Gino 1 general-purpose humanoid to customer warehouses for full-scenario operational validation, moving the robot out of controlled demos and into live picking, packing and inspection work.</p><p>Gino 1 runs on Geek+Brain, a fast-slow vision-language-action system trained on Geek+'s own warehouse data, and uses a wheeled base, force-controlled arms and three-fingered hands. Geek+ has not disclosed batch sizes or customer names.</p>]]></description>
+    </item>
+<item>
       <title>Changhong unveils Honghu, a home humanoid from the Chinese appliance giant</title>
       <link>https://theroboticsmedia.com/article/changhong-honghu-humanoid-robot-home</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-06-changhong-honghu-home-humanoid</guid>
@@ -599,15 +609,6 @@
       <enclosure url="https://explainx.ai/images/blog-library/humanoid-robot-walk.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://explainx.ai/images/blog-library/humanoid-robot-walk.webp" alt="" /></p>
 <p>Fortune reported Nov. 13 that OpenAI has disbanded its standalone robotics team, confirmed by a company spokesperson. Researchers moved to chief research officer Mark Chen's main research team; applied robotics and hardware staff went to president Greg Brockman's Applied org.</p><p>OpenAI's stated reason: general-purpose models like GPT-6 Astra can now be applied to robots directly. Fortune cites an Nvidia study in which an Astra-powered agent hit 74.8% on a simulated manipulation benchmark, vs 51.0% for the best specialized models — a simulation, not a physical robot.</p><p>OpenAI says robotics remains core to its vision and a humanoid demo is still targeted for 2027. This is its second robotics-team shutdown; the first came in 2020-21.</p>]]></description>
-    </item>
-<item>
-      <title>J.P. Morgan projects U.S. humanoid output of up to 400,000 units by 2030</title>
-      <link>https://www.unite.ai/j-p-morgan-projects-u-s-humanoid-robot-output-of-up-to-400-000/</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-12-jpmorgan-us-humanoid-400k-2030</guid>
-      <pubDate>Thu, 12 Nov 2026 10:10:29 GMT</pubDate>
-      <enclosure url="https://www.unite.ai/wp-content/uploads/2026/11/jp-morgan-projects-us-humanoid-robot-output-of-up-to-400000.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.unite.ai/wp-content/uploads/2026/11/jp-morgan-projects-us-humanoid-robot-output-of-up-to-400000.jpg" alt="" /></p>
-<p>J.P. Morgan expects U.S. humanoid robot production to reach 300,000-400,000 units by 2030 and about 1.5 million by 2035, as the industry shifts from demos to commercial deployment, Reuters reported Nov. 12. Labor shortages, nearing cost parity with labor and rising capacity are driving adoption.</p><p>The bank says near-term progress is still supply constrained - hands, actuators, AI and factory capacity - and most U.S. makers outside Tesla target 10,000-30,000 units a year. It sees component suppliers as the biggest near-term opportunity, with the parts market nearing $30B by 2035.</p>]]></description>
     </item>
 </channel>
 </rss>
