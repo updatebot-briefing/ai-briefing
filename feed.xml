@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 21:01:28 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:02:00 GMT</lastBuildDate>
             
     
     
@@ -124,7 +124,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI's matrix preprint hides a 1970s circuit bound nobody flagged, researchers say</title>
+      <link>https://aiweekly.co/alerts/zamir-and-williams-find-openai-proof-hides-1970s-circuit-bound</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-06-openai-matrix-circuit-bound</guid>
+      <pubDate>Sat, 05 Dec 2026 05:07:29 GMT</pubDate>
+      <enclosure url="https://aiweekly.co/sites/default/files/og-cards/alert-26266-ef21bffce8.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://aiweekly.co/sites/default/files/og-cards/alert-26266-ef21bffce8.png" alt=""/></p>
+<p>Two mathematicians reading OpenAI's AI-written preprint on matrix multiplication found a result nobody flagged: a superlinear Boolean-circuit lower bound for element distinctness, the first for a nontrivial problem, open since the early 1970s.</p><p>Or Zamir of Tel Aviv University and Ryan Williams of MIT say the bound falls out of the paper's proof, which OpenAI never highlighted. The preprint is unreviewed, so treat the claim as unverified for now.</p>]]></description>
+    </item>
+<item>
       <title>MI6 chief warns of 'potentially catastrophic' AI risks, urges crisis hotlines with China</title>
       <link>https://wtbx.com/2026/12/05/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-06-mi6-chief-ai-warning-doha</guid>
@@ -642,15 +652,6 @@
       <enclosure url="https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/20261123-173242.jpeg?w=1280&amp;h=720&amp;fit=fill" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/20261123-173242.jpeg?w=1280&amp;h=720&amp;fit=fill" alt=""/></p>
 <p>Z.ai released GLM-5.4, its first flagship built on a Loop Transformer: 28 layers of the roughly 750B-parameter GLM-5 base run twice per forward pass, so the network gets deeper without adding parameters. It adds vision for visual coding and a 1M-token context window.</p><p>It is live now for GLM Coding Plan subscribers in ZCode and Z.ai Chat. Z.ai claims intelligence comparable to 2T-3T parameter models, but has published no benchmark table yet, and the API and open weights come after safety checks. <a href="https://z.ai/blog/glm-5.4">Z.ai</a></p>]]></description>
-    </item>
-<item>
-      <title>OpenAI's chief scientist proposes shared perplexity limits for frontier labs</title>
-      <link>https://openai.com/index/perplexity-and-intelligence/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-23-openai-pachocki-perplexity-limits</guid>
-      <pubDate>Sun, 22 Nov 2026 17:03:00 GMT</pubDate>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
-<p>OpenAI chief scientist Jakub Pachocki published the lab's internal pretraining curve, showing log-perplexity falling from about 0.99 for GPT-3.5 to about 0.76 for the model that began producing new math results. He proposes frontier labs adopt perplexity as a shared yardstick and agree on common limits not to cross until AI monitoring catches up.</p><p>He flags the 0.68-0.70 band as the next window where unknown capabilities may emerge. Microsoft AI chief Mustafa Suleyman endorsed the idea and disclosed MAI-2 Base at 0.819 on OpenAI's holdout set. <a href="https://openai.com/index/perplexity-and-intelligence/">OpenAI</a></p>]]></description>
     </item>
 </channel>
 </rss>
