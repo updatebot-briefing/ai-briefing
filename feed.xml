@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 21:03:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:00:21 GMT</lastBuildDate>
             
     
     
@@ -121,7 +121,17 @@
     
     
     
+    
     <item>
+      <title>Sao Paulo court fines Google R$2M over AI fake doctors on YouTube</title>
+      <link>https://i10x.ai/news/brazil-court-google-youtube-ai-fake-doctors-r2-million-labels</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-06-brazil-google-fake-ai-doctors</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://i10x.ai/news/wp-content/uploads/2026/12/brazil-youtube-ai-fake-doctors-title.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://i10x.ai/news/wp-content/uploads/2026/12/brazil-youtube-ai-fake-doctors-title.webp" alt=""/></p>
+<p>A Sao Paulo court has ordered Google to pay R$2 million (about $350,000) in collective damages because YouTube kept 14 channels online in which AI-generated "doctors" promoted miracle cures to older viewers, even after Brazil's government flagged them.</p><p>The judgment, signed Nov 25 and made public this week, says AI labels and demonetization were not enough — the 108 flagged URLs must stay down and clones must be suspended on notice. Google can appeal; the court refused to order platform-wide AI detection.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI and Anthropic confirm AI found weaknesses in internet cryptography</title>
       <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-05-openai-anthropic-crypto-weaknesses</guid>
@@ -639,15 +649,6 @@
       <enclosure url="https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024" alt=""/></p>
 <p>Nvidia's board voted unanimously to reinstate Jensen Huang as president and CEO, effective immediately, just 11 days after he resigned. The board said it was satisfied with his candor and leadership, and consulted senior U.S. government officials before concluding his return poses no national security risk.</p><p>Shares jumped about 30% in early trading, reversing a selloff that had erased a third of Nvidia's value. Interim CEO Colette Kress returns to her CFO role, and the board's independent investigation continues. <a href="https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/">TechCrunch</a></p>]]></description>
-    </item>
-<item>
-      <title>DeepMind's Gemini 4 agents design Lean-verified quantum algorithms</title>
-      <link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-23-deepmind-gemini-quantum-algorithms</guid>
-      <pubDate>Mon, 23 Nov 2026 17:12:00 GMT</pubDate>
-      <enclosure url="https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w1200-h630-n-nu-rw" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w1200-h630-n-nu-rw" alt=""/></p>
-<p>Google DeepMind and Google Quantum AI used teams of Gemini 4 agents to improve well-known quantum algorithms, with every result proved correct in Lean, a formal theorem prover. A fusion-energy simulation got 11.8x cheaper, an arcsin routine 290x, and Grover's algorithm 2.57x faster.</p><p>Agent teams shared ideas at a virtual conference every four hours, and only Lean-verified results entered the shared notebook. DeepMind open-sourced its Lean library, problem specs and verified solutions. <a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/">Google DeepMind</a></p>]]></description>
     </item>
 </channel>
 </rss>
