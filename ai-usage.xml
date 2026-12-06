@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 05 Dec 2026 21:13:56 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 21:06:21 GMT</lastBuildDate>
+    
     
     
     
@@ -24,6 +25,14 @@
     
     
     <item>
+<title>Claude Pro vs Codex Plus: 60x vs 16x API value per dollar</title>
+<link>https://www.benchleader.com/coding-plans/claude-pro-vs-codex-plus</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-06-claude-pro-vs-codex-plus</guid>
+<pubDate>Sat, 05 Dec 2026 20:00:00 GMT</pubDate>
+<enclosure url="https://www.benchleader.com/opengraph-image" type="image/jpeg" length="0"/>
+<description><![CDATA[<img src="https://www.benchleader.com/opengraph-image" alt=""/><p>BenchLeader's new $20-a-month head-to-head prices Claude Pro at about 60x its fee in API usage at full use — roughly $1,200 a month of Claude Opus 5.5 work — against about 16x, or $323, for Codex Plus on GPT-6 Sol. Both plans cost $20 a month.</p><p>Codex Plus has the stronger best model, GPT-6 Astra (82.9 on BenchLeader's index vs 79.1 for Opus 5.5), and seven models to Claude's three. The figures are estimates that assume the whole allowance is used. Read the <a href="https://www.benchleader.com/coding-plans/claude-pro-vs-codex-plus">full comparison</a>.</p>]]></description>
+    </item>
+<item>
 <title>SemiAnalysis limit tests: Claude Ultra worth ~59x its $200 fee on Opus 5.5</title>
 <link>https://aiaffer.com/2026/12/claude-ultra-worth-200-month-2026/</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-05-claude-ultra-semi-analysis</guid>
