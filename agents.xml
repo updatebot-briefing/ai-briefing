@@ -7,7 +7,14 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 21:06:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:06:47 GMT</lastBuildDate>
+<item>
+<title>Meta launches Muse AI agent in the EU</title>
+<link>https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-07-muse-eu-launch</guid>
+<pubDate>Mon, 07 Dec 2026 14:29:41 GMT</pubDate>
+<description><![CDATA[<p>Meta launched its Muse personal AI agent in the European Union on Monday, Dec 7, <a href="https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/">Reuters reported</a>. Muse is free for users 18 and over on iOS, Android and muse.ai, with paid plans for extra usage.</p><p>Muse handles tasks like booking travel and sending emails, and Meta says its conversations and virtual-machine data are not shared with its advertising systems. AI glasses support in the EU is promised in the months ahead; the $299 Muse Charm stays US-only.</p><p>Trivago is a launch partner, letting Muse users compare live prices across 7 million-plus hotels. Muse launched in the US in September and reached the UK on Nov 24.</p>]]></description>
+</item>
 <item>
 <title>Grok Build Cloud Agents go multiplayer across Slack, Teams, Jira, Linear and GitHub</title>
 <link>https://cryptobriefing.com/grok-build-agents-multiplayer-collaboration/</link>
@@ -528,13 +535,6 @@
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Claude-Meetings.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://www.zdnet.com/wp-content/uploads/sites/3/Claude-Meetings.png" alt=""/></p>
 <p>Anthropic announced <a href="https://thetechstreetnow.com/claude-can-collaborate-in-your-team-meetings-soon-like-an-intern/">Claude Meetings</a>: soon you will be able to add Claude to a call to take notes and update the documents your team is working on during the conversation, and start on the tasks being discussed live.</p><p>It goes beyond transcription tools that only list action items, because Claude would act on them in the meeting. The feature is planned for Team and Enterprise plans; Anthropic gave no launch date yet, so this is an announcement, not a shipped feature.</p>]]></description>
-</item>
-<item>
-<title>Gopuff launches fully integrated delivery inside Grok Bot</title>
-<link>https://www.gopuff.com/newsroom/company-news/gopuff-launches-first-fully-integrated-delivery-experience-on-spacexsi%E2%80%99s-grok-bot</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-11-gopuff-grok-bot-delivery</guid>
-<pubDate>Wed, 11 Nov 2026 08:00:00 GMT</pubDate>
-<description><![CDATA[<p><a href="https://www.gopuff.com/newsroom/company-news/gopuff-launches-first-fully-integrated-delivery-experience-on-spacexsi%E2%80%99s-grok-bot">Gopuff</a> is the first company to offer a fully integrated delivery experience inside SpaceXAI’s Grok Bot: browse thousands of everyday essentials, build an order, pick a payment method and check out without ever leaving the chat. Orders come from local micro-fulfillment centers and arrive in as fast as 15 minutes.</p><p>Connect it from Grok Bot’s Connect Apps button or by saying “Connect to Gopuff”, then ask for a weekly grocery order or a last-minute snack run. Gopuff cites a 99.5% order accuracy rate. It extends the pair’s earlier collaboration on Go, Gopuff’s AI shopping helper.</p>]]></description>
 </item>
 </channel>
 </rss>
