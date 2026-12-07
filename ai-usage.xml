@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 06 Dec 2026 21:06:21 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 21:05:40 GMT</lastBuildDate>
+    
     
     
     
@@ -25,6 +26,13 @@
     
     
     <item>
+<title>$20-30 AI plans compared: ChatGPT Plus vs Claude Pro vs Grok Premium vs Google AI Pro</title>
+<link>https://cityuderek.com/fa-docs/ai/ai-subscription-plans-2026</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-07-20-dollar-plans-compared</guid>
+<pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+<description><![CDATA[<p>A fresh comparison of the $20-30 AI plans, updated Dec 7, rates Google AI Pro ($19.99) best overall value, with ChatGPT Plus and Claude Pro close behind and Grok Premium ($30) third, <a href="https://cityuderek.com/fa-docs/ai/ai-subscription-plans-2026">FA Dev Tools reports</a>.</p><p>For coding it picks Claude Pro, with ChatGPT Plus (Codex) close and more work per dollar; Google AI Pro has the most generous raw quota. Grok Premium is the only tier with an always-on cloud agent — Grok Bot, each bot on its own cloud computer.</p><p>The figures are the author’s own rough estimates, mostly low confidence: ~1,500-3,000 2K images a month on ChatGPT, Grok or Google, and Grok Premium at 0 minutes of 1080p video (that needs $100 Super).</p>]]></description>
+    </item>
+<item>
 <title>Claude Pro vs Codex Plus: 60x vs 16x API value per dollar</title>
 <link>https://www.benchleader.com/coding-plans/claude-pro-vs-codex-plus</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-06-claude-pro-vs-codex-plus</guid>
