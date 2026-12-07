@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 21:06:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:31:28 GMT</lastBuildDate>
+<item>
+<title>Grok Build Cloud Agents go multiplayer across Slack, Teams, Linear, GitHub and Jira</title>
+<link>https://cursor.com/changelog</link>
+<guid isPermaLink="false">updatebot-muse-breaking-2026-12-07-grok-build-multiplayer-agents</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
+<enclosure url="https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/uploads/changelog-og.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/uploads/changelog-og.png" alt=""/></p>
+<p>SpaceXAI's Grok Build has made its Cloud Agents multiplayer by default. Teammates can now mention @Build in Slack, Microsoft Teams, Linear, GitHub or Jira and steer a running agent together, adding context or redirecting it mid-task instead of starting over.</p><p>Agents on shared surfaces now run under team-owned service accounts, using each steering teammate's own auth, approvals and billing — commits and PRs land under their name, and personal secrets, files and skills no longer load onto the agent VM. Read the <a href="https://cursor.com/changelog">official changelog</a>.</p>]]></description>
+</item>
 <item>
 <title>Meta launches Muse AI agent in the EU</title>
 <link>https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/</link>
@@ -526,15 +535,6 @@
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600" type="image/webp" length="0"/>
 <description><![CDATA[<p><img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600" alt=""/></p>
 <p>SpaceXAI's Grok Bot on Mac can now work directly with Apple's built-in apps. The official @bot account announced it can use Messages, Mail, Notes, Reminders, Calendar, Location and Contacts.</p><p>Once you grant access per app, the Bot can read and send messages, search and draft emails, read and write notes, and check reminders, pulling context from your own records instead of relying on prompts alone.</p><p>The rollout is gradual, so some users may see only some apps at first. It lands a day after Grok Bot 1.0 left beta on Nov 11.</p>]]></description>
-</item>
-<item>
-<title>Claude will soon join your team meetings and work on tasks live</title>
-<link>https://thetechstreetnow.com/claude-can-collaborate-in-your-team-meetings-soon-like-an-intern/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-11-claude-meetings</guid>
-<pubDate>Wed, 11 Nov 2026 17:15:20 GMT</pubDate>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Claude-Meetings.png" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://www.zdnet.com/wp-content/uploads/sites/3/Claude-Meetings.png" alt=""/></p>
-<p>Anthropic announced <a href="https://thetechstreetnow.com/claude-can-collaborate-in-your-team-meetings-soon-like-an-intern/">Claude Meetings</a>: soon you will be able to add Claude to a call to take notes and update the documents your team is working on during the conversation, and start on the tasks being discussed live.</p><p>It goes beyond transcription tools that only list action items, because Claude would act on them in the meeting. The feature is planned for Team and Enterprise plans; Anthropic gave no launch date yet, so this is an announcement, not a shipped feature.</p>]]></description>
 </item>
 </channel>
 </rss>
