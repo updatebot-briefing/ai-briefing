@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 21:12:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:10:18 GMT</lastBuildDate>
+    
     
     
     
@@ -35,6 +36,13 @@
     
     
     <item>
+      <title>Hacker News top 10 — Mon, Dec 7</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 21:09:50 GMT</pubDate>
+      <description><![CDATA[<p>The top 10 stories on the Hacker News front page on Monday, Dec 7, 2026, in front-page order.</p><ol><li><p><strong><a href="https://news.ycombinator.com/item?id=50798828">Thank You HN: Six Years of Mathematics</a></strong></p><p>Six years of mathematics — a reflective thank-you post to HN</p><p><a href="https://news.ycombinator.com/item?id=50798828">254 points · 38 comments</a></p></li><li><p><strong><a href="https://cohere.com/blog/transcribe-2">Cohere Transcribe 2: Open-Weight Speech Recognition</a></strong> · cohere.com</p><p>Cohere Transcribe 2: open-weight speech recognition model</p><p><a href="https://news.ycombinator.com/item?id=50799662">76 points · 26 comments</a></p></li><li><p><strong><a href="https://fig.blue/posts/they-are-vibecoding-in-the-field/">They are vibecoding in the field</a></strong> · fig.blue</p><p>Vibe coding has reached the field — an on-the-ground report</p><p><a href="https://news.ycombinator.com/item?id=50797510">268 points · 174 comments</a></p></li><li><p><strong><a href="https://www.githubstatus.com/incidents/53t083fsgv4t">Disruption with GitHub Actions</a></strong> · githubstatus.com</p><p>Disruption with GitHub Actions, per the GitHub status page</p><p><a href="https://news.ycombinator.com/item?id=50799396">60 points · 22 comments</a></p></li><li><p><strong><a href="https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap">Small acts of kindness matter more than you think (2023)</a></strong> · vox.com</p><p>Small acts of kindness matter more than you think (2023)</p><p><a href="https://news.ycombinator.com/item?id=50797321">157 points · 100 comments</a></p></li><li><p><strong><a href="https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives">GitHub needs collective moderation primitives</a></strong> · blog.yossarian.net</p><p>GitHub needs collective moderation primitives, argues Yossarian</p><p><a href="https://news.ycombinator.com/item?id=50797440">146 points · 69 comments</a></p></li><li><p><strong><a href="https://github.com/xbox/cli/blob/main/docs/README.md">Xbox CLI</a></strong> · github.com</p><p>Xbox CLI — Microsoft's new command-line tool for Xbox</p><p><a href="https://news.ycombinator.com/item?id=50744488">89 points · 29 comments</a></p></li><li><p><strong><a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/">Critical Vulnerability Chain in TeamViewer Clients</a></strong> · teamviewer.com</p><p>Critical vulnerability chain found in TeamViewer clients</p><p><a href="https://news.ycombinator.com/item?id=50793983">486 points · 128 comments</a></p></li><li><p><strong><a href="https://arxiv.org/abs/2612.07426">Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies</a></strong> · arxiv.org</p><p>Deep dive into the backhaul of residential proxy networks</p><p><a href="https://news.ycombinator.com/item?id=50797112">136 points · 65 comments</a></p></li><li><p><strong><a href="https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/">Lawmakers Probe Data Security at ID Verification Firms</a></strong> · krebsonsecurity.com</p><p>Lawmakers probe data security at ID verification firms</p><p><a href="https://news.ycombinator.com/item?id=50796259">132 points · 53 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Sun, Dec 6</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-06</guid>
