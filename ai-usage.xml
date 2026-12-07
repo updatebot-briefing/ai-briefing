@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 21:05:40 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 21:07:20 GMT</lastBuildDate>
+    
     
     
     
@@ -26,6 +27,14 @@
     
     
     <item>
+<title>Grok for Builders: free Ultra vs Claude and Codex open-source programs</title>
+<link>https://i10x.ai/news/grok-for-builders-free-ultra-vs-claude-codex-open-source-programs</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-07-grok-for-builders</guid>
+<pubDate>Sun, 06 Dec 2026 12:30:00 GMT</pubDate>
+<enclosure url="https://i10x.ai/news/wp-content/uploads/2026/12/grok-for-builders-title.webp" type="image/webp" length="0"/>
+<description><![CDATA[<img src="https://i10x.ai/news/wp-content/uploads/2026/12/grok-for-builders-title.webp" alt=""/><p>SpaceXAI opened Grok for Builders, a program giving accepted developers and open-source maintainers its top Ultra plan ($200 a month), early model access and a direct line to the team, <a href="https://i10x.ai/news/grok-for-builders-free-ultra-vs-claude-codex-open-source-programs">i10x reported Dec 6</a>.</p><p>By i10x’s math, Ultra carries 50x the usage of the $8 Plus plan, so a Plus unit costs $4 on Ultra versus $8 on Plus — the grant is worth $2,400 a year at list price if it ran that long. But the page names no duration, acceptance criteria or end terms.</p><p>Anthropic’s rival grant is a fixed six months of Claude Ultra; OpenAI’s Codex grant varies by applicant. Third-party models in Grok Build are billed separately, so heavy Claude or GPT use still costs extra.</p>]]></description>
+    </item>
+<item>
 <title>$20-30 AI plans compared: ChatGPT Plus vs Claude Pro vs Grok Premium vs Google AI Pro</title>
 <link>https://cityuderek.com/fa-docs/ai/ai-subscription-plans-2026</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-07-20-dollar-plans-compared</guid>
