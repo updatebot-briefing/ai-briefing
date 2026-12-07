@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 21:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:58:53 GMT</lastBuildDate>
             
     
     
@@ -125,7 +125,15 @@
     
     
     
+    
     <item>
+      <title>NSA asked Google, OpenAI and Anthropic to freeze AI encryption research</title>
+      <link>https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-07-nsa-encryption-research-freeze</guid>
+      <pubDate>Mon, 07 Dec 2026 04:54:00 GMT</pubDate>
+      <description><![CDATA[<p>The NSA asked Google, OpenAI and Anthropic to stop using AI to hunt for weaknesses in encryption, and all three complied, <a href="https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request">Reuters reported</a> on Dec 6.</p><p>Anthropic had already paused the work in October and Google in November; OpenAI's pause was first reported Nov 30. The agency is weighing curbs including security clearances for AI staff and a first look at major code-breaking discoveries.</p><p>The freeze follows the NSA's Dec 2 warning that frontier AI models found weaknesses in widely used cryptography, and the labs' Dec 5 joint statement backing faster post-quantum migration.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI's matrix preprint hides a 1970s circuit bound nobody flagged, researchers say</title>
       <link>https://aiweekly.co/alerts/zamir-and-williams-find-openai-proof-hides-1970s-circuit-bound</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-06-openai-matrix-circuit-bound</guid>
@@ -643,15 +651,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-24-va-oregon-sue-spacex-grok-deepfakes</guid>
       <pubDate>Mon, 23 Nov 2026 22:16:00 GMT</pubDate>
       <description><![CDATA[<p>Virginia Attorney General Jay Jones and Oregon Attorney General Dan Rayfield filed the first state lawsuits against SpaceX over its Grok chatbot, alleging it let users create non-consensual sexualized images — including of children — while marketing Grok and X as safe. The states seek injunctions, civil penalties and disgorgement under consumer-protection laws.</p><p>The complaints cite a Center for Countering Digital Hate estimate that Grok generated about three million sexualized images on X in early January. SpaceX has not yet publicly responded, and no court has ruled on the claims.</p>]]></description>
-    </item>
-<item>
-      <title>Z.ai ships GLM-5.4, a 750B-parameter Loop Transformer flagship</title>
-      <link>https://z.ai/blog/glm-5.4</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-23-zai-glm-5-4-loop-transformer</guid>
-      <pubDate>Mon, 23 Nov 2026 06:51:00 GMT</pubDate>
-      <enclosure url="https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/20261123-173242.jpeg?w=1280&amp;h=720&amp;fit=fill" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/20261123-173242.jpeg?w=1280&amp;h=720&amp;fit=fill" alt=""/></p>
-<p>Z.ai released GLM-5.4, its first flagship built on a Loop Transformer: 28 layers of the roughly 750B-parameter GLM-5 base run twice per forward pass, so the network gets deeper without adding parameters. It adds vision for visual coding and a 1M-token context window.</p><p>It is live now for GLM Coding Plan subscribers in ZCode and Z.ai Chat. Z.ai claims intelligence comparable to 2T-3T parameter models, but has published no benchmark table yet, and the API and open weights come after safety checks. <a href="https://z.ai/blog/glm-5.4">Z.ai</a></p>]]></description>
     </item>
 </channel>
 </rss>
