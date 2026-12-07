@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 21:12:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:06:15 GMT</lastBuildDate>
+<item>
+<title>Grok Build Cloud Agents go multiplayer across Slack, Teams, Jira, Linear and GitHub</title>
+<link>https://cryptobriefing.com/grok-build-agents-multiplayer-collaboration/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-07-grok-build-multiplayer</guid>
+<pubDate>Mon, 07 Dec 2026 19:22:40 GMT</pubDate>
+<enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/07142234/library-grok-build-agents-now-let-whole-teams-steer-the-same-ai-.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/07142234/library-grok-build-agents-now-let-whole-teams-steer-the-same-ai-.jpg" alt=""/></p>
+<p>Grok Build shipped multiplayer Cloud Agents on Dec 7, per its changelog entry “Multiplayer Agents Everywhere you Work”: Cloud Agents are now built for multiplayer teamwork and steering by default, <a href="https://cryptobriefing.com/grok-build-agents-multiplayer-collaboration/">Crypto Briefing reported</a>.</p><p>Teammates can tag @Build in Slack, Microsoft Teams, Linear, GitHub or Jira and steer a running agent in real time, without restarting the session. Agents run under team-owned service accounts, and each steering action is credited and billed to the teammate doing it.</p><p>Team admins must switch the settings on before shared steering works. It is the first major feature under the Grok Build name since Cursor was renamed on Nov 30.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot adds Apple Health, calls from your own number</title>
 <link>https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/</link>
@@ -526,15 +535,6 @@
 <guid isPermaLink="false">updatebot-muse-agents-2026-11-11-gopuff-grok-bot-delivery</guid>
 <pubDate>Wed, 11 Nov 2026 08:00:00 GMT</pubDate>
 <description><![CDATA[<p><a href="https://www.gopuff.com/newsroom/company-news/gopuff-launches-first-fully-integrated-delivery-experience-on-spacexsi%E2%80%99s-grok-bot">Gopuff</a> is the first company to offer a fully integrated delivery experience inside SpaceXAI’s Grok Bot: browse thousands of everyday essentials, build an order, pick a payment method and check out without ever leaving the chat. Orders come from local micro-fulfillment centers and arrive in as fast as 15 minutes.</p><p>Connect it from Grok Bot’s Connect Apps button or by saying “Connect to Gopuff”, then ask for a weekly grocery order or a last-minute snack run. Gopuff cites a 99.5% order accuracy rate. It extends the pair’s earlier collaboration on Go, Gopuff’s AI shopping helper.</p>]]></description>
-</item>
-<item>
-<title>SpaceXAI launches Grok Bot 1.0: Team Bots join Slack, Teams and video calls</title>
-<link>https://x.ai/news/grok-bot-1-0</link>
-<guid isPermaLink="false">updatebot-muse-breaking-2026-11-11-grok-bot-1-0</guid>
-<pubDate>Wed, 11 Nov 2026 08:00:00 GMT</pubDate>
-<enclosure url="https://x.ai/images/news/grok-bot-1-0-og-2.png" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://x.ai/images/news/grok-bot-1-0-og-2.png" alt=""/></p>
-<p>SpaceXAI has launched <a href="https://x.ai/news/grok-bot-1-0">Grok Bot 1.0</a>, a major update that makes its AI teammates multiplayer: Team Bots can be shared with specific people or groups and brought into Slack, Microsoft Teams and video calls, where they follow discussions and offer to pick up work.</p><p>Bots can join Google Meet, Zoom and Microsoft Teams calls from a link, answer in the meeting chat and send a summary afterward. Owners can also share app logins as shared connectors. Meetings are on Team, Enterprise and Ultra plans.</p><p>Bots now act more proactively too, spotting unfinished work and following up, with safeguards that respect each person's permissions in shared spaces.</p>]]></description>
 </item>
 </channel>
 </rss>
