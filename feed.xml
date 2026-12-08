@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 20:57:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:58:23 GMT</lastBuildDate>
             
     
     
@@ -129,7 +129,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI, Nvidia, Microsoft and Notion form Interoperable Context group</title>
+      <link>https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-08-interoperable-context-consortium</guid>
+      <pubDate>Tue, 08 Dec 2026 01:49:28 GMT</pubDate>
+      <enclosure url="https://images.siliconangle.com/blogs.dir/1/files/2026/12/AI-agent.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://images.siliconangle.com/blogs.dir/1/files/2026/12/AI-agent.png" alt=""/></p>
+<p>OpenAI, Nvidia, Microsoft and Notion formed the <a href="https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/">Interoperable Context working group</a> on Dec 7 PT, aiming to make agent context portable across products: files, instructions, skills, plugins and AI-generated output.</p><p>The group plans common file formats and will adopt and extend existing standards such as MCP where they exist, developing new ones where they do not. Anthropic, which created MCP, is notably absent. No finished specification or timeline was announced.</p>]]></description>
+    </item>
+<item>
       <title>Google launches Nano Banana 3, its most precise image model yet</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-08-google-nano-banana-3</guid>
@@ -647,15 +657,6 @@
       <enclosure url="https://techcrunch.com/wp-content/uploads/2022/10/AP22166762816752.jpg?w=1200" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2022/10/AP22166762816752.jpg?w=1200" alt=""/></p>
 <p>Bret Taylor's enterprise AI company Sierra raised $1.75 billion in a Series F at a $30 billion valuation, led by Greenoaks and Lightspeed Venture Partners, doubling its valuation in about six months. Run-rate revenue also doubled to $400 million in five months, per TechCrunch.</p><p>Sierra builds AI agents that handle customer conversations and transactions for nearly half the Fortune 50, including JPMorgan and Wells Fargo. The raise underlines how fast the enterprise agent market is scaling.</p>]]></description>
-    </item>
-<item>
-      <title>Google brings Wallet, Drive and Gemini to AI Mode Personal Intelligence</title>
-      <link>https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-24-google-ai-mode-personal-intelligence</guid>
-      <pubDate>Mon, 23 Nov 2026 22:09:00 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.width-1300.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.width-1300.png" alt=""/></p>
-<p>Google is expanding Personal Intelligence in Search AI Mode: Wallet connections roll out now, with Drive and the Gemini app following in the coming weeks. AI Mode can draw on spending, documents and past chats for more tailored answers, joining existing Gmail, Calendar and Photos links.</p><p>Connecting apps is opt-in, and Wallet access is read-only — AI Mode cannot move, manage or invest money. Google says responses in AI Mode and AI Overviews will also get more personally relevant based on recent search context.</p>]]></description>
     </item>
 </channel>
 </rss>
