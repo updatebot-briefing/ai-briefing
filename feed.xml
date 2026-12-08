@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 20:58:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:58:56 GMT</lastBuildDate>
             
     
     
@@ -130,7 +130,17 @@
     
     
     
+    
     <item>
+      <title>Meta releases Muse Ember 1.1 at 30% lower prices, free through Dec 15</title>
+      <link>https://research.meta.ai/blog/muse-ember-1-1</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-08-meta-muse-ember-1-1</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg" alt=""/></p>
+<p>Meta released <a href="https://research.meta.ai/blog/muse-ember-1-1">Muse Ember 1.1</a> on Dec 8, saying its smallest Muse model is smarter across agents, coding and multimodal work at about half the cost per task. Meta cites an Artificial Analysis Index score of 41, up from 36 for Ember 1.0 and ahead of Claude Haiku 5.5 (37) and GPT-6 Luna (28) in its table.</p><p>It is free through Dec 15 on Muse Code and the Meta Model API, then $0.07 per million input tokens and $0.35 per million output, 30% below Ember 1.0, with no long-prompt premium. It is also on Google Cloud, Cloudflare, Oracle, OpenRouter and others.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI, Nvidia, Microsoft and Notion form Interoperable Context group</title>
       <link>https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-08-interoperable-context-consortium</guid>
@@ -648,15 +658,6 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKBknwzOcmsT5P3Gnyn8-WGRNbttWLAtmWlHkVuS900lrH1Q7Wj_kBCJiASbBvhNUKWEsO8Xt5VKKokGA-M17y8Pj4EtH6564yafSWGebOVgMuTwxUUB5fV4oProNTbg8MeEhcaiy95WbMi6og3q0uSM4SxLCyzVwV3FbCfiSXrVoJtQUrYpJfyeW1AUFm/s1700-nu-rw-lo-l85-e365/openai-linux.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKBknwzOcmsT5P3Gnyn8-WGRNbttWLAtmWlHkVuS900lrH1Q7Wj_kBCJiASbBvhNUKWEsO8Xt5VKKokGA-M17y8Pj4EtH6564yafSWGebOVgMuTwxUUB5fV4oProNTbg8MeEhcaiy95WbMi6og3q0uSM4SxLCyzVwV3FbCfiSXrVoJtQUrYpJfyeW1AUFm/s1700-nu-rw-lo-l85-e365/openai-linux.jpg" alt=""/></p>
 <p>OpenAI and Cisco launched Shirudo, an open-source project that lets AI agents write and test temporary eBPF shields for vulnerable Linux systems — blocking exploit paths without a restart while teams prepare a permanent patch.</p><p>Shields are cryptographically signed, delivered as packages via an OCI registry and verified with TPM hardware. In a demo, a Codex-generated shield blocked a Java4Shell attempt against a running Elasticsearch service.</p>]]></description>
-    </item>
-<item>
-      <title>Sierra raises $1.75B at a $30B valuation</title>
-      <link>https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-24-sierra-1-75b-30b-valuation</guid>
-      <pubDate>Mon, 23 Nov 2026 18:59:23 GMT</pubDate>
-      <enclosure url="https://techcrunch.com/wp-content/uploads/2022/10/AP22166762816752.jpg?w=1200" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2022/10/AP22166762816752.jpg?w=1200" alt=""/></p>
-<p>Bret Taylor's enterprise AI company Sierra raised $1.75 billion in a Series F at a $30 billion valuation, led by Greenoaks and Lightspeed Venture Partners, doubling its valuation in about six months. Run-rate revenue also doubled to $400 million in five months, per TechCrunch.</p><p>Sierra builds AI agents that handle customer conversations and transactions for nearly half the Fortune 50, including JPMorgan and Wells Fargo. The raise underlines how fast the enterprise agent market is scaling.</p>]]></description>
     </item>
 </channel>
 </rss>
