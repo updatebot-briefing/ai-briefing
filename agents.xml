@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 21:05:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:06:26 GMT</lastBuildDate>
+<item>
+<title>Grok Bot 1.9.0: in-chat cart, flight bag and change rules, cleaner Connect apps</title>
+<link>https://grok.com/product/bot/changelog</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-08-grok-bot-1-9-0</guid>
+<pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=c9492ce8026552458c9397ec7a6f502285896039" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=c9492ce8026552458c9397ec7a6f502285896039" alt=""/></p>
+<p>SpaceXAI shipped Grok Bot 1.9.0 on Dec 8 (including 1.8.0). Products now offer Add to cart, with a Cart button in the chat header listing items by store and checkout handled by the Bot.</p><p>Flight details now spell out bag and change rules, Connect apps shows clearer connection states, and Settings gains Trusted CA certificates for the Bot's computer. Read the <a href="https://grok.com/product/bot/changelog">official changelog</a>.</p>]]></description>
+</item>
 <item>
 <title>Meta brings Muse to CarPlay</title>
 <link>https://www.macrumors.com/2026/12/07/meta-muse-carplay/</link>
@@ -528,13 +537,6 @@
 <enclosure url="https://www.unite.ai/wp-content/uploads/2026/11/tuya-connects-metas-muse-to-smart-home-devices-through-cloud-apis.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://www.unite.ai/wp-content/uploads/2026/11/tuya-connects-metas-muse-to-smart-home-devices-through-cloud-apis.jpg" alt=""/></p>
 <p>Tuya Smart announced on Nov 12 an open-source skill, gadget-tuya-cloud-devices, that lets Meta's Muse query and control devices in a user's Tuya account through cloud APIs, <a href="https://www.unite.ai/tuya-connects-metas-muse-to-smart-home-devices-through-cloud-apis/">Unite.AI reports</a>. No local device keys, shared network or firmware changes are needed.</p><p>Tuya says its platform covers more than 3,000 device categories, though the skill's API endpoints are still trial-phase with rate limits, and its submission to Meta's Muse Gadgets project (PR #61) is still in review.</p>]]></description>
-</item>
-<item>
-<title>CopilotKit releases OpenBot 1.0, a self-hostable agent workspace where each Bot gets its own computer</title>
-<link>https://www.marktechpost.com/2026/11/12/copilotkit-openbot-1-0-open-source-ai-coworker/?amp=1</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-12-openbot-1-0</guid>
-<pubDate>Thu, 12 Nov 2026 21:45:36 GMT</pubDate>
-<description><![CDATA[<p>CopilotKit released OpenBot 1.0 on Nov 9, an MIT-licensed, self-hostable agent workspace, <a href="https://www.marktechpost.com/2026/11/12/copilotkit-openbot-1-0-open-source-ai-coworker/?amp=1">MarkTechPost reports</a>. Each Bot gets its own computer — a container with its own Chromium browser, logins and files — and any agent that speaks the AG-UI protocol can plug in.</p><p>Personal use is free and runs locally; OpenBot for Business costs up to $29 per active user a month. It supports OpenAI, Claude, Gemini, Grok and open models via subscriptions or API keys.</p>]]></description>
 </item>
 </channel>
 </rss>
