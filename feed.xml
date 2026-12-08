@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 20:57:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:57:36 GMT</lastBuildDate>
             
     
     
@@ -128,7 +128,17 @@
     
     
     
+    
     <item>
+      <title>Google launches Nano Banana 3, its most precise image model yet</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-08-google-nano-banana-3</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-brand.width-200.format-webp.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-brand.width-200.format-webp.webp" alt=""/></p>
+<p>Google introduced <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nano Banana 3</a> on Dec 8, calling it its best and most precise image model yet. It can isolate individual objects for editing, split a flat image into layers, recolor with exact hex codes, restyle text by named font, and create transparent backgrounds.</p><p>Google says character and product consistency and multi-turn edits improved, with native 1K/2K output and upscaling to 4K/8K. It is rolling out globally in the Gemini app, Google Search and Gemini Notebook, plus Flow, Pics and the Gemini API paid tier. Every output carries SynthID and C2PA credentials.</p>]]></description>
+    </item>
+<item>
       <title>Anthropic trial: Claude Code started more projects, finished no more papers</title>
       <link>https://www.anthropic.com/research/working-papers/2026-03</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-08-anthropic-claude-code-rct</guid>
@@ -646,15 +656,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.width-1300.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.width-1300.png" alt=""/></p>
 <p>Google is expanding Personal Intelligence in Search AI Mode: Wallet connections roll out now, with Drive and the Gemini app following in the coming weeks. AI Mode can draw on spending, documents and past chats for more tailored answers, joining existing Gmail, Calendar and Photos links.</p><p>Connecting apps is opt-in, and Wallet access is read-only — AI Mode cannot move, manage or invest money. Google says responses in AI Mode and AI Overviews will also get more personally relevant based on recent search context.</p>]]></description>
-    </item>
-<item>
-      <title>Anthropic opens Enterprise Frontier Safeguards in public beta</title>
-      <link>https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-expands-availability-of-ai-safety-monitoring-with-zero-data-retention/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-24-anthropic-enterprise-frontier-safeguards</guid>
-      <pubDate>Mon, 23 Nov 2026 18:15:52 GMT</pubDate>
-      <enclosure url="https://www.pymnts.com/wp-content/uploads/2026/05/Anthropic-SMBs-1.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.pymnts.com/wp-content/uploads/2026/05/Anthropic-SMBs-1.jpg" alt=""/></p>
-<p>Anthropic opened Enterprise Frontier Safeguards in public beta, letting eligible businesses use Claude with zero data retention while automated monitoring still scans for misuse across many requests. Prompts, responses and reasoning stay encrypted in the customer's own cloud storage.</p><p>Developed with more than 100 customers including Bridgewater, Salesforce and Stripe, it is available on Claude Platform, Amazon Bedrock and Claude on Google Cloud, with no Anthropic surcharge.</p>]]></description>
     </item>
 </channel>
 </rss>
