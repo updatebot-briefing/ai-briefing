@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:08:01 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:08:35 GMT</lastBuildDate>
 
     
     
@@ -83,7 +83,17 @@
     
     
     
+    
     <item>
+      <title>VinDynamics moves Dyno humanoid into trial assembly in Hai Phong</title>
+      <link>https://stockbiz.vn/en/news/vic-vingroup-moves-closer-to-mass-production-of-humanoid-robots/43068274</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-08-vindynamics-dyno-trial-assembly</guid>
+      <pubDate>Tue, 08 Dec 2026 05:07:00 GMT</pubDate>
+      <enclosure url="https://static.fireant.vn/Upload/20261208/images/b0851264ff024b21b69581081dad8ff920261208120717.jpg?width=1200" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://static.fireant.vn/Upload/20261208/images/b0851264ff024b21b69581081dad8ff920261208120717.jpg?width=1200" alt="" /></p>
+<p>VinDynamics, Vingroup's robotics company, announced December 7 that the first Dyno humanoid robots had entered trial assembly on a production line in Hai Phong, <a href="https://stockbiz.vn/en/news/vic-vingroup-moves-closer-to-mass-production-of-humanoid-robots/43068274">Stockbiz reports</a>.</p><p>The company will assess mobility, balance and movement before mass production, targeting security, visitor-guidance and household-assistant uses. It gave no mass-production date, line capacity or price.</p>]]></description>
+    </item>
+<item>
       <title>Bigwave to supply humanoid robots to Samsung Heavy for shipyard trials</title>
       <link>https://eastasiabrief.com/robotics/samsung-heavy-adopts-bigwave-humanoid-robots-yard-tests-2130</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-08-bigwave-samsung-heavy-shipyard</guid>
@@ -605,15 +615,6 @@
       <enclosure url="https://bostondynamics.com/wp-content/uploads/2026/11/spot-globalfoundries-1024x683.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://bostondynamics.com/wp-content/uploads/2026/11/spot-globalfoundries-1024x683.jpg" alt="" /></p>
 <p>Boston Dynamics and GlobalFoundries said Nov. 17 they will expand their robotics collaboration across GF's semiconductor fabs, with Spot quadrupeds rolling out for autonomous inspection in Malta, New York; Burlington, Vermont; Dresden, Germany; and Singapore.</p><p>GF will also become the first customer outside the auto industry to test the Atlas humanoid under Boston Dynamics' early adopter program, with on-site trials starting in early 2027.</p><p>GF says two Spot robots in Singapore have run nearly 900 km and completed 90,000+ inspections since April at a 99% mission success rate — company figures.</p>]]></description>
-    </item>
-<item>
-      <title>ROBOTERA humanoids now sort parcels at 11 China Post hubs across Guangdong</title>
-      <link>https://www.prnewswire.co.uk/news-releases/robotera-expands-humanoid-robot-deployment-across-china-posts-guangdong-network-reaching-eight-cities-province-wide-302941879.html</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-17-robotera-china-post-guangdong</guid>
-      <pubDate>Tue, 17 Nov 2026 09:19:00 GMT</pubDate>
-      <enclosure url="https://mmx.prnewswire.com/media/MS2037603/20261117031625EST_image_1.jpg?id=OA3084478&amp;p=medium" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://mmx.prnewswire.com/media/MS2037603/20261117031625EST_image_1.jpg?id=OA3084478&amp;p=medium" alt="" /></p>
-<p>ROBOTERA said Nov. 17 its humanoid robots now work across China Post's Guangdong network — 11 postal hubs in eight cities including Guangzhou, Shenzhen and Dongguan — up from a single pilot that began in March.</p><p>The company says its robots average more than 1,500 parcel inductions per hour, comparable to experienced human workers — a company figure, not independently verified — and calls it the largest embodied-AI deployment in logistics to date.</p><p>The rollout uses ROBOTERA's five-finger dexterous hand, and the company says it will expand into East China next.</p>]]></description>
     </item>
 </channel>
 </rss>
