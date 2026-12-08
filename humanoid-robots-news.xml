@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:07:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:07:29 GMT</lastBuildDate>
 
     
     
@@ -81,7 +81,17 @@
     
     
     
+    
     <item>
+      <title>UBTech signs humanoid sales contract worth over 500 million yuan</title>
+      <link>https://robottoday.com/industry-briefing/ubtech-signs-humanoid-robot-sales-contract-worth-more-than-500-million-yuan/19954</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-08-ubtech-500m-yuan-contract</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://robottoday.com/assets/images/default_feed_30.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://robottoday.com/assets/images/default_feed_30.jpg" alt="" /></p>
+<p>UBTech signed a humanoid robot sales contract worth more than 500 million yuan on December 7, <a href="https://robottoday.com/industry-briefing/ubtech-signs-humanoid-robot-sales-contract-worth-more-than-500-million-yuan/19954">RobotToday reports</a>, describing it as among the largest recent single commercial orders for a humanoid maker. The buyer was not named in the report.</p><p>The new-generation industrial and service robot is said to swap batteries autonomously within three minutes, carry 15 kg, and work from 0 to 1.8 meters. UBTech says its 10,000-unit-class factory is in production and monthly capacity exceeded 300 units — company claims, not independently verified.</p>]]></description>
+    </item>
+<item>
       <title>Chengdu unveils Honghu II, a 2.05 m industrial humanoid built to carry 50+ kg</title>
       <link>https://www.gsmdome.com/honghu-2-is-a-2-05-meter-humanoid-robot-built-to-handle-50kg-industrial-loads</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-07-honghu-ii</guid>
@@ -603,15 +613,6 @@
       <enclosure url="https://www.pymnts.com/wp-content/uploads/2026/11/Genesis-robots.png?quality=82" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://www.pymnts.com/wp-content/uploads/2026/11/Genesis-robots.png?quality=82" alt="" /></p>
 <p>Genesis AI raised $500 million in a Series A round at a $3.5 billion post-money valuation, the company said Nov. 17. The round was co-led by Premji Invest, Khosla Ventures and Eclipse.</p><p>The Paris- and San Carlos-based company builds Eno, a wheeled general-purpose robot with two arms and dexterous hands. It says it has built 30-40 units now in pilots with unnamed customers, with mass production targeted for 2027.</p><p>The money will fund data collection, large-scale training and hiring as Genesis pushes Eno into manufacturing, logistics and lab work first.</p>]]></description>
-    </item>
-<item>
-      <title>Tesla's 2027 Optimus plan: first customers get robots for repetitive, hazardous factory jobs</title>
-      <link>https://interestingengineering.com/ai-robotics/what-could-teslas-optimus-humanoid-robot-actually-do-in-2027</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-14-tesla-optimus-2027-plan</guid>
-      <pubDate>Sat, 14 Nov 2026 13:39:17 GMT</pubDate>
-      <enclosure url="https://cms.interestingengineering.com/wp-content/uploads/2026/11/tesla_robot_1920x1080.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://cms.interestingengineering.com/wp-content/uploads/2026/11/tesla_robot_1920x1080.jpg" alt="" /></p>
-<p>At a robotics conference in Austin this month, Tesla's Optimus handed out snack packets to attendees — grasping each packet and holding it out — though a human was operating it remotely. Tesla has begun early production of the humanoid in Fremont, California.</p><p>CEO Elon Musk said in October that deliveries to companies outside Tesla could begin around the end of 2027, starting with repetitive or hazardous industrial jobs. A robot that can handle a range of chores at home is a longer-term goal.</p><p>Musk also said in October that Tesla hoped to show Optimus performing unscripted tasks within a month or two. The hands, durability and AI still need work, Tesla says.</p>]]></description>
     </item>
 </channel>
 </rss>
