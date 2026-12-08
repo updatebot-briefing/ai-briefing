@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 21:31:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:04:36 GMT</lastBuildDate>
+<item>
+<title>Hermes Agent v1.0.0: redesigned Desktop, remote agents can work on your computer</title>
+<link>https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-08-hermes-v1-0-0</guid>
+<pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://opengraph.githubassets.com/4d113b68a24faf9f5b9e42d78ff85c1b373789915abcc6a546b347a742e8dfd3/NousResearch/hermes-agent/releases/tag/v1.0.0" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://opengraph.githubassets.com/4d113b68a24faf9f5b9e42d78ff85c1b373789915abcc6a546b347a742e8dfd3/NousResearch/hermes-agent/releases/tag/v1.0.0" alt=""/></p>
+<p>Nous Research shipped Hermes Agent v1.0.0, the Olympus Release, on Dec 8, rolling up about 5,345 merged PRs since v0.23.0. The headline is a redesigned Desktop and Webapp, on by default, with Hermes Cloud machines appearing automatically after sign-in.</p><p>A remote or Cloud agent can now run commands and edit files on the computer where Desktop is open, only if you turn that on. New installs start Hermes at login, and the plugin catalog nearly tripled to 2,918 entries. See the <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0">official release notes</a>.</p>]]></description>
+</item>
 <item>
 <title>Grok Build Cloud Agents go multiplayer across Slack, Teams, Linear, GitHub and Jira</title>
 <link>https://cursor.com/changelog</link>
@@ -526,15 +535,6 @@
 <enclosure url="https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104" alt=""/></p>
 <p>Meta's Muse can now place phone calls to US businesses on behalf of paid subscribers, <a href="https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/">TechCrunch reports</a>. Chief AI officer Alexandr Wang announced the rollout on X on Nov 12, after a limited test that began in September.</p><p>Muse can handle reservations, scheduling and hold times — the calls people least want to make, like the cable company or the DMV. Calling is paid-only, from $20 a month; Wang also said Muse's dedicated email address will reach free users within the week.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot on Mac can now use Messages, Mail, Notes, Reminders, Calendar, Location and Contacts</title>
-<link>https://9to5mac.com/2026/11/12/grok-bot-for-mac-adds-integration-with-apple-mail-messages-notes-and-more/</link>
-<guid isPermaLink="false">updatebot-muse-breaking-2026-11-12-grok-bot-mac-apple-apps</guid>
-<pubDate>Thu, 12 Nov 2026 18:40:00 GMT</pubDate>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600" type="image/webp" length="0"/>
-<description><![CDATA[<p><img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600" alt=""/></p>
-<p>SpaceXAI's Grok Bot on Mac can now work directly with Apple's built-in apps. The official @bot account announced it can use Messages, Mail, Notes, Reminders, Calendar, Location and Contacts.</p><p>Once you grant access per app, the Bot can read and send messages, search and draft emails, read and write notes, and check reminders, pulling context from your own records instead of relying on prompts alone.</p><p>The rollout is gradual, so some users may see only some apps at first. It lands a day after Grok Bot 1.0 left beta on Nov 11.</p>]]></description>
 </item>
 </channel>
 </rss>
