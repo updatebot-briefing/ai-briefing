@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 21:10:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:11:42 GMT</lastBuildDate>
+    
     
     
     
@@ -36,6 +37,14 @@
     
     
     <item>
+      <title>Hacker News top 10 — Tue, Dec 8</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 21:09:43 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png" type="image/png" length="0"/>
+      <description><![CDATA[<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png" alt="Top story preview"/><p>The top 10 stories on the Hacker News front page on Tuesday, Dec 8, 2026, in front-page order.</p><ol><li><p><strong><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nano Banana 3</a></strong> · blog.google</p><p>Nano Banana 3: Google's precise image model, transparent backgrounds</p><p><a href="https://news.ycombinator.com/item?id=50810966">620 points · 318 comments</a></p></li><li><p><strong><a href="https://www.nianticspatial.com/blog/vega">Vega</a></strong> · nianticspatial.com</p><p>Vega: Niantic Spatial's foundation model for physical AI</p><p><a href="https://news.ycombinator.com/item?id=50813095">108 points · 22 comments</a></p></li><li><p><strong><a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</a></strong> · lesswrong.com</p><p>On Donald Knuth's lecture 'Claude and The Art of Computer Programming'</p><p><a href="https://news.ycombinator.com/item?id=50809071">495 points · 368 comments</a></p></li><li><p><strong><a href="https://openrouter.ai/state-of-ai/2026">State of AI, 2026</a></strong> · openrouter.ai</p><p>State of AI, 2026 — OpenRouter's report</p><p><a href="https://news.ycombinator.com/item?id=50810899">187 points · 68 comments</a></p></li><li><p><strong><a href="https://www.science.org/content/blog-post/after-lead-detonation-iowa">After the Lead Detonation in Iowa</a></strong> · science.org</p><p>After the Lead Detonation in Iowa — Science blog post</p><p><a href="https://news.ycombinator.com/item?id=50814491">12 points · 0 comments</a></p></li><li><p><strong><a href="https://yalereview.org/article/charlie-tyson-new-autodidacts">The New Autodidacts</a></strong> · yalereview.org</p><p>The New Autodidacts — Yale Review essay</p><p><a href="https://news.ycombinator.com/item?id=50804628">27 points · 8 comments</a></p></li><li><p><strong><a href="https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can">Life has seven secrets but I can only remember one at a time</a></strong> · experimental-history.com</p><p>Life has seven secrets but I can only remember one at a time</p><p><a href="https://news.ycombinator.com/item?id=50810573">111 points · 24 comments</a></p></li><li><p><strong><a href="https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies">Why did big pharmaceutical companies abandon antibiotics?</a></strong> · construction-physics.com</p><p>Why did big pharmaceutical companies abandon antibiotics?</p><p><a href="https://news.ycombinator.com/item?id=50773150">19 points · 1 comments</a></p></li><li><p><strong><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">Copilot Fusion</a></strong> · blog.github.com</p><p>Copilot Fusion: top coding agent at one-third the cost, GitHub says</p><p><a href="https://news.ycombinator.com/item?id=50811663">101 points · 60 comments</a></p></li><li><p><strong><a href="https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/">Every infra tool eventually hosts a Minecraft server</a></strong> · zydra.sh</p><p>Every infra tool eventually hosts a Minecraft server</p><p><a href="https://news.ycombinator.com/item?id=50808399">45 points · 5 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Mon, Dec 7</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-07</guid>
