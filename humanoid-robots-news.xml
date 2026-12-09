@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:09:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:07:33 GMT</lastBuildDate>
 
     
     
@@ -85,7 +85,17 @@
     
     
     
+    
     <item>
+      <title>AGIBOT G2 robots join live chip-testing line in Nanjing</title>
+      <link>https://robotbelt.com/agibot-genie-g2-enters-a-chip-packaging-line-in-nanjing-3/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-09-agibot-g2-huatian-chip-line</guid>
+      <pubDate>Tue, 08 Dec 2026 04:00:00 GMT</pubDate>
+      <enclosure url="https://robotbelt.com/wp-content/uploads/2026/12/3_0-7.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://robotbelt.com/wp-content/uploads/2026/12/3_0-7.jpg" alt="" /></p>
+<p>AGIBOT's Genie G2 robots began work December 8 on a live chip-testing line at Huatian Technology's Nanjing plant, <a href="https://robotbelt.com/agibot-genie-g2-enters-a-chip-packaging-line-in-nanjing-3/">RobotBelt reports</a> from OFweek. They load full chip trays, return empty trays and sort tested trays across 72 ports.</p><p>AGIBOT reports up to 25 seconds per stack and under 0.7 mm placement tolerance; the 99.9% to 99.999% success figures are targets, not demonstrated long-run results. Unit count was not disclosed.</p>]]></description>
+    </item>
+<item>
       <title>Pudu debuts upgraded D9 humanoid at GITEX Global in Dubai</title>
       <link>https://news.nakoda.ai/article/pudu-robotics-d9-humanoid-gitex-2026-khidmah</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-08-pudu-d9-gitex-debut</guid>
@@ -607,15 +617,6 @@
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-18-humanoids-summit-silicon-valley</guid>
       <pubDate>Wed, 18 Nov 2026 16:00:00 GMT</pubDate>
       <description><![CDATA[<p>The <a href="https://www.businesswire.com/news/home/20261118185525/en/">Humanoids Summit</a> returns to Silicon Valley on December 1-2, 2026, moving to the larger San Mateo County Event Center for its sixth global edition and third in Silicon Valley.</p><p>The event expects 3,000 attendees from 50 countries, with more than 75 speakers and nearly 100 exhibitors. Tesla is partnering to bring Optimus and complimentary Full Self-Driving demo drives for all attendees.</p><p>Speakers include executives and researchers from Apptronik, Google DeepMind, 1X Technologies, Unitree, Honda R&amp;D and NASA, with two tracks on commercialization, foundation models, dexterity and safety.</p>]]></description>
-    </item>
-<item>
-      <title>Hyundai takes full ownership of Boston Dynamics</title>
-      <link>https://www.theinvestor.co.kr/article/10940058</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-17-hyundai-boston-dynamics-full-ownership</guid>
-      <pubDate>Tue, 17 Nov 2026 06:40:49 GMT</pubDate>
-      <enclosure url="https://wimg.heraldcorp.com/news/cms/2026/11/17/news-p.v1.20261117.ae490d294bcf4aaa824a71b763413a3d_P1.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://wimg.heraldcorp.com/news/cms/2026/11/17/news-p.v1.20261117.ae490d294bcf4aaa824a71b763413a3d_P1.jpg" alt="" /></p>
-<p>Hyundai Motor Group has taken full ownership of Boston Dynamics, according to a third-quarter filing by Hyundai Glovis cited Nov. 17, completing the buyout of SoftBank's remaining 9.65% stake after SoftBank triggered a put option in July.</p><p>Hyundai says the consolidation speeds up its push to commercialize Atlas, targeting annual production capacity of 30,000 units by 2028, with the first robots going to its Metaplant America EV factory in Georgia.</p><p>Boston Dynamics' revenue rose 29% year on year in the first nine months, though its net loss widened to 626.6 billion won on heavy R&amp;D spending.</p>]]></description>
     </item>
 </channel>
 </rss>
