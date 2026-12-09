@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 21:07:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:08:06 GMT</lastBuildDate>
 
     
     
@@ -86,7 +86,17 @@
     
     
     
+    
     <item>
+      <title>Mecka raises $126M at $1.4B to supply humanoid training data</title>
+      <link>https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-09-mecka-126m-series-c</guid>
+      <pubDate>Tue, 08 Dec 2026 22:54:00 GMT</pubDate>
+      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?w=1024" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?w=1024" alt="" /></p>
+<p>AI robotics data startup Mecka raised a $126 million Series C valuing it at $1.4 billion, led by Lightspeed Ventures, <a href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/">TechCrunch reports</a>. The round came about two months after a $60 million Series B led by Sequoia.</p><p>Mecka sells egocentric video of humans doing physical tasks to major AI labs to train humanoid and industrial robot models. Founded in April 2025, it says annualized run-rate revenue recently passed $100 million — a company claim.</p>]]></description>
+    </item>
+<item>
       <title>AGIBOT G2 robots join live chip-testing line in Nanjing</title>
       <link>https://robotbelt.com/agibot-genie-g2-enters-a-chip-packaging-line-in-nanjing-3/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-09-agibot-g2-huatian-chip-line</guid>
@@ -610,13 +620,6 @@
       <enclosure url="https://i0.wp.com/businessnews.com.my/wp-content/uploads/2025/09/pexels-photo-8438874.jpeg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://i0.wp.com/businessnews.com.my/wp-content/uploads/2025/09/pexels-photo-8438874.jpeg" alt="" /></p>
 <p>Chinese start-ups are putting humanoids to work in cafes, parcel hubs and factories as Shenzhen hosts the APEC summit, <a href="https://businessnews.com.my/china-humanoid-robots-shenzhen-apec/">AFP reported Nov. 18</a>.</p><p>AI² Robotics says 200 of its humanoid servers are deployed across China, selling up to 300 coffees a day at a Shenzhen park stand. X Square Robot arms sort parcels on a moving belt, and Spirit AI humanoids plug in high-voltage connectors at battery maker CATL.</p><p>The jobs are still narrow, repetitive tasks - company figures, not independently verified - but industrial spending on embodied-AI robots in China jumped 230% year on year in Jan-May 2026, per tax authorities cited by AFP.</p>]]></description>
-    </item>
-<item>
-      <title>Humanoids Summit returns to Silicon Valley Dec 1-2 with Tesla Optimus demos</title>
-      <link>https://www.businesswire.com/news/home/20261118185525/en/</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-18-humanoids-summit-silicon-valley</guid>
-      <pubDate>Wed, 18 Nov 2026 16:00:00 GMT</pubDate>
-      <description><![CDATA[<p>The <a href="https://www.businesswire.com/news/home/20261118185525/en/">Humanoids Summit</a> returns to Silicon Valley on December 1-2, 2026, moving to the larger San Mateo County Event Center for its sixth global edition and third in Silicon Valley.</p><p>The event expects 3,000 attendees from 50 countries, with more than 75 speakers and nearly 100 exhibitors. Tesla is partnering to bring Optimus and complimentary Full Self-Driving demo drives for all attendees.</p><p>Speakers include executives and researchers from Apptronik, Google DeepMind, 1X Technologies, Unitree, Honda R&amp;D and NASA, with two tracks on commercialization, foundation models, dexterity and safety.</p>]]></description>
     </item>
 </channel>
 </rss>
