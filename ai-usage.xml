@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 21:07:20 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 21:05:59 GMT</lastBuildDate>
+    
     
     
     
@@ -27,6 +28,14 @@
     
     
     <item>
+<title>Copilot Max vs Google AI Ultra 5x: 2x vs 28x API value per dollar</title>
+<link>https://www.benchleader.com/coding-plans/copilot-max-vs-google-ai-ultra-5x</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-09-copilot-max-vs-google-ultra-5x</guid>
+<pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://www.benchleader.com/opengraph-image" type="image/jpeg" length="0"/>
+<description><![CDATA[<img src="https://www.benchleader.com/opengraph-image" alt=""/><p>BenchLeader's Dec 9 head-to-head of the two $100-a-month plans puts Google AI Ultra 5x at about $2,786 a month in API usage at full use on Gemini 4 Neon — 28x its price — against $200 of published credits, or 2.0x, for GitHub Copilot Max.</p><p>One figure is published and the other estimated; both assume the whole allowance is used. Read the <a href="https://www.benchleader.com/coding-plans/copilot-max-vs-google-ai-ultra-5x">full comparison</a>.</p>]]></description>
+    </item>
+<item>
 <title>Grok for Builders: free Ultra vs Claude and Codex open-source programs</title>
 <link>https://i10x.ai/news/grok-for-builders-free-ultra-vs-claude-codex-open-source-programs</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-07-grok-for-builders</guid>
