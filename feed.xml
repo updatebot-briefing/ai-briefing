@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 20:59:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:59:43 GMT</lastBuildDate>
             
     
     
@@ -137,7 +137,17 @@
     
     
     
+    
     <item>
+      <title>World Labs publishes Atlas 14B report, plans open weights in early 2027</title>
+      <link>https://worldlabs.ai/blog/atlas-paper</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-09-world-labs-atlas-14b-report</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://wlt-ai-cdn.art/atlas/paper/media/teaser/dense.9bed4de0.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://wlt-ai-cdn.art/atlas/paper/media/teaser/dense.9bed4de0.jpg" alt=""/></p>
+<p>World Labs, now part of AMD, published the technical report for <a href="https://worldlabs.ai/blog/atlas-paper">Atlas</a> on Dec 8 PT: a 14B autoregressive diffusion model that unifies 3D reconstruction and generation through view synthesis.</p><p>Atlas takes text, images, depth maps and timestamps, with a native context of 128 views at 1280x720. World Labs says it beats prior methods on most novel-view benchmarks (its own evaluation) and plans to release code and model weights in early 2027.</p>]]></description>
+    </item>
+<item>
       <title>Microsoft asks Congress for frontier AI safety law, government power to halt releases</title>
       <link>https://www.cio.com/article/4258308/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats-2.html</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-09-microsoft-ai-safety-law-congress</guid>
@@ -657,13 +667,6 @@
       <enclosure url="https://fly.storage.tigris.dev/editorial-dashboard/uploads/image/image_file/5290/23f65f9bc25b39f41a50d633376d56fb.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://fly.storage.tigris.dev/editorial-dashboard/uploads/image/image_file/5290/23f65f9bc25b39f41a50d633376d56fb.jpg" alt=""/></p>
 <p>OpenAI has begun testing Private Inference with a small group of business customers, CEO Sam Altman announced on X on Nov 25. The service uses confidential computing and verifiable controls to keep prompts and responses sealed while a model processes them.</p><p>It is part of OpenAI Private Intelligence and is labeled alpha and API preview. Altman also noted zero-data-retention with Private Safety Processing, which lets OpenAI run safety reviews without staff seeing the content. No models, pricing or general-availability date yet. Read <a href="https://dailyaibrief.com/news/openai-tests-private-inference-business-customers-DUegjxxg">AI Brief</a>.</p>]]></description>
-    </item>
-<item>
-      <title>FCC clears SpaceX to launch up to 1 million AI data-center satellites</title>
-      <link>https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-26-fcc-spacex-starmind-1m-satellites</guid>
-      <pubDate>Wed, 25 Nov 2026 17:08:00 GMT</pubDate>
-      <description><![CDATA[<p>The FCC has authorized SpaceX to deploy up to one million satellites for Starmind, its planned constellation of solar-powered orbital data centers — the first U.S. approval of its kind. The satellites would run AI workloads in space and beam results back to Earth.</p><p>SpaceX must launch its first Starmind satellite by 2033 and the full constellation by 2040. The approval came despite objections from Amazon, Viasat and astronomers over debris and the night sky, and the debris plan for higher orbits is still unapproved. Read <a href="https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/">Reuters</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
