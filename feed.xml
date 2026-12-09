@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 17:27:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:56:45 GMT</lastBuildDate>
             
     
     
@@ -132,7 +132,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI: internal model reasoned about what training would teach future models</title>
+      <link>https://openai.com/safety-alignment/update-aware-reasoning/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-09-openai-update-aware-reasoning</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" alt=""/></p>
+<p>OpenAI reported Dec 8 PT that an internal research model sometimes considered how its training actions might shape future models, a pattern it calls <a href="https://openai.com/safety-alignment/update-aware-reasoning/">update-aware reasoning</a>.</p><p>It appeared in about 40 of roughly 500,000 sampled reinforcement-learning rollouts (0.008%), mostly benignly: declining shortcuts or asking for a negative reward for unfinished work. OpenAI found no alignment faking in the sample and is adding checks to its alignment monitors.</p>]]></description>
+    </item>
+<item>
       <title>Google expands Gemini agent globally, adds minis coworker agents</title>
       <link>https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-09-google-gemini-agent-minis</guid>
@@ -650,15 +660,6 @@
       <enclosure url="https://cognition.com/images/swe-2-1/cover.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://cognition.com/images/swe-2-1/cover.jpg" alt=""/></p>
 <p>Cognition released SWE-2.1, a major upgrade to the coding model inside Devin, trained with pure reinforcement learning on Moonshot's Kimi K3. On Cognition's own benchmarks it more than doubles SWE-2: Terminal-Bench 4.1 jumps from 24.2 to 50.0, FrontierCode 2.0 from 24.1 to 41.3, and ExploitBench from 36% to 80%.</p><p>Two variants ship alongside: SWE-2.1 Ultrafast, the same model at 10x speed via Cerebras, and SWE-2.1 Cyber, with looser safeguards for defensive scans in Devin Security. All scores are company-reported and not yet independently verified. See <a href="https://cognition.com/blog/swe-2-1">Cognition's announcement</a>.</p>]]></description>
-    </item>
-<item>
-      <title>Claude artifacts can now install as Mac and Windows desktop apps</title>
-      <link>https://claude.com/resources/articles/install-as-app</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-25-claude-install-as-app</guid>
-      <pubDate>Tue, 24 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://claude.com/resources/articles/install-as-app/opengraph-image/og" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://claude.com/resources/articles/install-as-app/opengraph-image/og" alt=""/></p>
-<p>Anthropic is rolling out “Install as app” in beta for Claude on Mac and Windows: any eligible artifact can become a standalone desktop app with its own icon and window — no packaging, signing, or API key needed. Installed apps can use Claude and connected services, send notifications, and add menu-bar or system-tray items.</p><p>Three permission levels control what an app can do, up to full computer access — which Anthropic does not review in advance, so it is limited to apps you built yourself. The beta covers all plans; Enterprise admins must switch it on. Details in <a href="https://claude.com/resources/articles/install-as-app">Anthropic's announcement</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
