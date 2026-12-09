@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 20:58:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:59:10 GMT</lastBuildDate>
             
     
     
@@ -136,7 +136,17 @@
     
     
     
+    
     <item>
+      <title>Microsoft asks Congress for frontier AI safety law, government power to halt releases</title>
+      <link>https://www.cio.com/article/4258308/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats-2.html</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-09-microsoft-ai-safety-law-congress</guid>
+      <pubDate>Wed, 09 Dec 2026 08:11:57 GMT</pubDate>
+      <enclosure url="https://www.cio.com/wp-content/uploads/2026/07/4202668-0-68710300-1785312881-shutterstock_editorial_370707185.jpg?quality=50&amp;strip=all&amp;w=1024" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.cio.com/wp-content/uploads/2026/07/4202668-0-68710300-1785312881-shutterstock_editorial_370707185.jpg?quality=50&amp;strip=all&amp;w=1024" alt=""/></p>
+<p>Microsoft President Brad Smith on Dec 8 PT asked Congress to pass comprehensive AI safety legislation in the first half of 2027, backed by a 65-page framework, <a href="https://www.cio.com/article/4258308/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats-2.html">CIO reported</a>.</p><p>The five steps include legal limits on the most dangerous capabilities, government evaluation of frontier models before release with explicit authority to halt or delay them, cloud know-your-customer rules, incident response, and international collaboration. It is a proposal, not law; no bill was announced.</p>]]></description>
+    </item>
+<item>
       <title>Claude found a dwarf planet candidate in public telescope data in under five hours</title>
       <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-09-claude-dwarf-planet-candidate</guid>
@@ -654,15 +664,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-26-fcc-spacex-starmind-1m-satellites</guid>
       <pubDate>Wed, 25 Nov 2026 17:08:00 GMT</pubDate>
       <description><![CDATA[<p>The FCC has authorized SpaceX to deploy up to one million satellites for Starmind, its planned constellation of solar-powered orbital data centers — the first U.S. approval of its kind. The satellites would run AI workloads in space and beam results back to Earth.</p><p>SpaceX must launch its first Starmind satellite by 2033 and the full constellation by 2040. The approval came despite objections from Amazon, Viasat and astronomers over debris and the night sky, and the debris plan for higher orbits is still unapproved. Read <a href="https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/">Reuters</a>.</p>]]></description>
-    </item>
-<item>
-      <title>Ant open-sources Ling-3.2-air, a 124B multimodal model for agentic office work</title>
-      <link>https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-26-ant-ling-3-2-air</guid>
-      <pubDate>Wed, 25 Nov 2026 05:11:07 GMT</pubDate>
-      <enclosure url="https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&amp;ssl=1" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&amp;ssl=1" alt=""/></p>
-<p>Ant Group has released the weights for Ling-3.2-air under the MIT license. The multimodal model handles text, images and video and is aimed at agentic office work — producing documents and driving browser workflows through tools.</p><p>Its language component totals 124 billion parameters with 5.5 billion active per token. Ant reports task completion on its AutomationBench-AA rising from 15.7% to 61% versus its prior model, though those figures are company-reported. Read <a href="https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/">TechNode</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
