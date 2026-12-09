@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 21:08:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:08:38 GMT</lastBuildDate>
 
     
     
@@ -87,7 +87,17 @@
     
     
     
+    
     <item>
+      <title>Xingji Dynamics launches first commercial reception humanoid</title>
+      <link>https://robottoday.com/industry-briefing/xingji-dynamics-launches-its-first-commercial-reception-humanoid-robot-for-public-venues/20055</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-09-xingji-reception-humanoid</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://robottoday.com/uploads/2026/12/7319879188386769.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://robottoday.com/uploads/2026/12/7319879188386769.jpg" alt="" /></p>
+<p>Ningbo Xingji Dynamics launched its first commercial reception humanoid on December 9 for theme parks, exhibition halls, hotel front desks and service lobbies, <a href="https://robottoday.com/industry-briefing/xingji-dynamics-launches-its-first-commercial-reception-humanoid-robot-for-public-venues/20055">RobotToday reports</a>. Functions include welcome interaction, guided tours, dialogue and story performance.</p><p>The company named no customers and disclosed no price, delivery date, deployment quantity or technical specifications, so commercial traction is unproven.</p>]]></description>
+    </item>
+<item>
       <title>Mecka raises $126M at $1.4B to supply humanoid training data</title>
       <link>https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-09-mecka-126m-series-c</guid>
@@ -611,15 +621,6 @@
       <enclosure url="https://ai123.com/og-image-en.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://ai123.com/og-image-en.png" alt="" /></p>
 <p>Tesla CEO Elon Musk said in a video interview on Nov. 19 that Optimus could handle household chores - taking out trash, washing dishes and putting them away - within 12 to 18 months, roughly by mid-2028. Heavy industry comes first, he said.</p><p>He promised a new, realistic demo in the next one to two months, showing the robot in everyday interaction rather than staged routines. Optimus Gen 3 is also set for a live demo at the Humanoids Summit in San Mateo on Dec. 1-2. Timelines are Musk's own projections, not verified results.</p>]]></description>
-    </item>
-<item>
-      <title>China's humanoids clock in: coffee, parcels and factory work as Shenzhen hosts APEC</title>
-      <link>https://businessnews.com.my/china-humanoid-robots-shenzhen-apec/</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-19-china-humanoids-apec-shenzhen</guid>
-      <pubDate>Thu, 19 Nov 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://i0.wp.com/businessnews.com.my/wp-content/uploads/2025/09/pexels-photo-8438874.jpeg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://i0.wp.com/businessnews.com.my/wp-content/uploads/2025/09/pexels-photo-8438874.jpeg" alt="" /></p>
-<p>Chinese start-ups are putting humanoids to work in cafes, parcel hubs and factories as Shenzhen hosts the APEC summit, <a href="https://businessnews.com.my/china-humanoid-robots-shenzhen-apec/">AFP reported Nov. 18</a>.</p><p>AI² Robotics says 200 of its humanoid servers are deployed across China, selling up to 300 coffees a day at a Shenzhen park stand. X Square Robot arms sort parcels on a moving belt, and Spirit AI humanoids plug in high-voltage connectors at battery maker CATL.</p><p>The jobs are still narrow, repetitive tasks - company figures, not independently verified - but industrial spending on embodied-AI robots in China jumped 230% year on year in Jan-May 2026, per tax authorities cited by AFP.</p>]]></description>
     </item>
 </channel>
 </rss>
