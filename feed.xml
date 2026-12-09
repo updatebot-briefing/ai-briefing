@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 20:58:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:27:15 GMT</lastBuildDate>
             
     
     
@@ -131,7 +131,17 @@
     
     
     
+    
     <item>
+      <title>Google expands Gemini agent globally, adds minis coworker agents</title>
+      <link>https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-09-google-gemini-agent-minis</guid>
+      <pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png" alt=""/></p>
+<p>Google expanded its <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Gemini agent for business</a> globally on Dec 9 PT, bringing it into Workspace apps including Gmail's AI Inbox for multi-step work like drafting replies, pulling data into Sheets, and coordinating schedules.</p><p>It also introduced minis in preview: personal minis act as private extensions of a user's workflow, while team minis handle shared coordination and get their own Workspace accounts. Admins can opt in Anthropic Claude Opus 5.5 and Sonnet 5.5 today, with OpenAI models in preview next week.</p>]]></description>
+    </item>
+<item>
       <title>Meta releases Muse Ember 1.1 at 30% lower prices, free through Dec 15</title>
       <link>https://research.meta.ai/blog/muse-ember-1-1</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-08-meta-muse-ember-1-1</guid>
@@ -649,15 +659,6 @@
       <enclosure url="https://claude.com/resources/articles/install-as-app/opengraph-image/og" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://claude.com/resources/articles/install-as-app/opengraph-image/og" alt=""/></p>
 <p>Anthropic is rolling out “Install as app” in beta for Claude on Mac and Windows: any eligible artifact can become a standalone desktop app with its own icon and window — no packaging, signing, or API key needed. Installed apps can use Claude and connected services, send notifications, and add menu-bar or system-tray items.</p><p>Three permission levels control what an app can do, up to full computer access — which Anthropic does not review in advance, so it is limited to apps you built yourself. The beta covers all plans; Enterprise admins must switch it on. Details in <a href="https://claude.com/resources/articles/install-as-app">Anthropic's announcement</a>.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI and Cisco launch Shirudo to shield live Linux systems</title>
-      <link>https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-24-openai-cisco-shirudo</guid>
-      <pubDate>Mon, 23 Nov 2026 21:20:00 GMT</pubDate>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKBknwzOcmsT5P3Gnyn8-WGRNbttWLAtmWlHkVuS900lrH1Q7Wj_kBCJiASbBvhNUKWEsO8Xt5VKKokGA-M17y8Pj4EtH6564yafSWGebOVgMuTwxUUB5fV4oProNTbg8MeEhcaiy95WbMi6og3q0uSM4SxLCyzVwV3FbCfiSXrVoJtQUrYpJfyeW1AUFm/s1700-nu-rw-lo-l85-e365/openai-linux.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKBknwzOcmsT5P3Gnyn8-WGRNbttWLAtmWlHkVuS900lrH1Q7Wj_kBCJiASbBvhNUKWEsO8Xt5VKKokGA-M17y8Pj4EtH6564yafSWGebOVgMuTwxUUB5fV4oProNTbg8MeEhcaiy95WbMi6og3q0uSM4SxLCyzVwV3FbCfiSXrVoJtQUrYpJfyeW1AUFm/s1700-nu-rw-lo-l85-e365/openai-linux.jpg" alt=""/></p>
-<p>OpenAI and Cisco launched Shirudo, an open-source project that lets AI agents write and test temporary eBPF shields for vulnerable Linux systems — blocking exploit paths without a restart while teams prepare a permanent patch.</p><p>Shields are cryptographically signed, delivered as packages via an OCI registry and verified with TPM hardware. In a demo, a Codex-generated shield blocked a Java4Shell attempt against a running Elasticsearch service.</p>]]></description>
     </item>
 </channel>
 </rss>
