@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 09 Dec 2026 21:05:59 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 21:07:00 GMT</lastBuildDate>
+    
     
     
     
@@ -28,6 +29,13 @@
     
     
     <item>
+<title>Always-on agents compared: prices, limits and access checked Dec 9</title>
+<link>https://medium.com/@roy_8927/ai-agent-platforms-compared-prices-access-verdicts-6891040b8ad6</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-10-agent-platforms-prices-limits</guid>
+<pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+<description><![CDATA[<p>A comparison re-checked against vendor pages on Dec 9 lines up the always-on agents by price and limits, <a href="https://medium.com/@roy_8927/ai-agent-platforms-compared-prices-access-verdicts-6891040b8ad6">Medium reported</a>: Muse is free with a usage limit (Power $20), ChatGPT dots and Claude Duet start at $20 a month, and Grok Bot starts at $30.</p><p>Gemini Tasks is free in about 190 countries but not Europe, and Grok Bot's tiers give 4x, 15x and 50x Plus usage from one shared weekly pool. Usage limits apply to every paid plan.</p>]]></description>
+    </item>
+<item>
 <title>Copilot Max vs Google AI Ultra 5x: 2x vs 28x API value per dollar</title>
 <link>https://www.benchleader.com/coding-plans/copilot-max-vs-google-ai-ultra-5x</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-09-copilot-max-vs-google-ultra-5x</guid>
