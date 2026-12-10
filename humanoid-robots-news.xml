@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 21:08:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:07:33 GMT</lastBuildDate>
 
     
     
@@ -88,7 +88,17 @@
     
     
     
+    
     <item>
+      <title>FF Robotics delivers first Futurist Ultra humanoid to an industrial buyer in Georgia</title>
+      <link>https://therobotdaily.com/ffr-futurist-ultra-hodge-delivery</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-10-ff-robotics-futurist-ultra-hodge</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://therobotdaily.com/og-ffr-futurist-ultra-hodge-delivery.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://therobotdaily.com/og-ffr-futurist-ultra-hodge-delivery.jpg" alt="" /></p>
+<p>FF EAI Robotics Ecosystem said December 10 that Hodge Industrial Technologies in Georgia bought an All New Futurist Ultra, its first industrial order and delivery, <a href="https://therobotdaily.com/ffr-futurist-ultra-hodge-delivery">The Robot Daily reports</a>. The companies also signed a partner agreement to explore manufacturing uses and design customer solutions.</p><p>This is a single-robot, company-announced delivery for research and proof-of-concept work. No price, specifications, named factory deployment or timeline was disclosed.</p>]]></description>
+    </item>
+<item>
       <title>Xingji Dynamics launches first commercial reception humanoid</title>
       <link>https://robottoday.com/industry-briefing/xingji-dynamics-launches-its-first-commercial-reception-humanoid-robot-for-public-venues/20055</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-09-xingji-reception-humanoid</guid>
@@ -612,15 +622,6 @@
       <enclosure url="https://theroboticsmedia.com/storage/articles/covers/2026/11/Lnk4Fzz3vHUiM6YasqCVol0p.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://theroboticsmedia.com/storage/articles/covers/2026/11/Lnk4Fzz3vHUiM6YasqCVol0p.png" alt="" /></p>
 <p>French startup Bleu Robotics taught a Unitree G1-D humanoid to pick and pack automotive parts at Novares' plant in Spain after just 12 human demonstrations in 11 minutes, using its Bleu_0.1 few-shot imitation-learning model.</p><p>Novares reported a 100% detection rate and 99.5% pick success over 200 cycles - trial figures, and the company calls it a proof of concept, not a production deployment. Bleu sells hardware-agnostic software rather than building its own robot.</p>]]></description>
-    </item>
-<item>
-      <title>Musk: Optimus may do household chores within 12-18 months</title>
-      <link>https://ai123.com/newshub/18703</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-19-musk-optimus-household-chores</guid>
-      <pubDate>Thu, 19 Nov 2026 18:30:50 GMT</pubDate>
-      <enclosure url="https://ai123.com/og-image-en.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://ai123.com/og-image-en.png" alt="" /></p>
-<p>Tesla CEO Elon Musk said in a video interview on Nov. 19 that Optimus could handle household chores - taking out trash, washing dishes and putting them away - within 12 to 18 months, roughly by mid-2028. Heavy industry comes first, he said.</p><p>He promised a new, realistic demo in the next one to two months, showing the robot in everyday interaction rather than staged routines. Optimus Gen 3 is also set for a live demo at the Humanoids Summit in San Mateo on Dec. 1-2. Timelines are Musk's own projections, not verified results.</p>]]></description>
     </item>
 </channel>
 </rss>
