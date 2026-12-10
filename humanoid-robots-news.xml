@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:07:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:08:07 GMT</lastBuildDate>
 
     
     
@@ -89,7 +89,17 @@
     
     
     
+    
     <item>
+      <title>Noble Machines opens Moby humanoid preorders, adds Panasonic backing</title>
+      <link>https://news.panasonic.com/global/press/en261209-2</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-10-noble-machines-moby-panasonic</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://news.panasonic.com/asset/image/default_common.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://news.panasonic.com/asset/image/default_common.jpg" alt="" /></p>
+<p>Sunnyvale startup Noble Machines unveiled the next generation of its Moby industrial humanoid on December 9 and opened early-access preorders, with customer shipments expected in Q2 2027. <a href="https://news.panasonic.com/global/press/en261209-2">Panasonic announced</a> an undisclosed investment through its Kurashi Visionary Fund.</p><p>Ricoh, Shimizu and others also joined the undisclosed round, <a href="https://aisamosa.com/news/noble-machines-opens-moby-humanoid-preorders-adds-panasonic-backing/">AI Samosa reports</a>. Moby is pitched as an open platform for construction, logistics and manufacturing; no price or new specifications were disclosed. Public debut is planned at CES 2027.</p>]]></description>
+    </item>
+<item>
       <title>FF Robotics delivers first Futurist Ultra humanoid to an industrial buyer in Georgia</title>
       <link>https://therobotdaily.com/ffr-futurist-ultra-hodge-delivery</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-10-ff-robotics-futurist-ultra-hodge</guid>
@@ -613,15 +623,6 @@
       <enclosure url="https://theroboticsmedia.com/logo.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://theroboticsmedia.com/logo.png" alt="" /></p>
 <p>Engineers and researchers at Chinese humanoid makers Xpeng and Engine AI have had US visa applications denied weeks before CES 2027, Nikkei Asia reported, amid tighter US scrutiny of technology transfers on national-security grounds.</p><p>The denials hit the technical staff who demo and troubleshoot hardware on the show floor, and analysts call the scale of CES-specific rejections unprecedented. It is unclear whether the denials will be reversed before the show opens in January.</p>]]></description>
-    </item>
-<item>
-      <title>Bleu Robotics teaches a Unitree humanoid a factory task in 11 minutes</title>
-      <link>https://theroboticsmedia.com/article/bleu-robotics-unitree-humanoid-novares-11-minutes</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-19-bleu-unitree-11-minutes</guid>
-      <pubDate>Thu, 19 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://theroboticsmedia.com/storage/articles/covers/2026/11/Lnk4Fzz3vHUiM6YasqCVol0p.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://theroboticsmedia.com/storage/articles/covers/2026/11/Lnk4Fzz3vHUiM6YasqCVol0p.png" alt="" /></p>
-<p>French startup Bleu Robotics taught a Unitree G1-D humanoid to pick and pack automotive parts at Novares' plant in Spain after just 12 human demonstrations in 11 minutes, using its Bleu_0.1 few-shot imitation-learning model.</p><p>Novares reported a 100% detection rate and 99.5% pick success over 200 cycles - trial figures, and the company calls it a proof of concept, not a production deployment. Bleu sells hardware-agnostic software rather than building its own robot.</p>]]></description>
     </item>
 </channel>
 </rss>
