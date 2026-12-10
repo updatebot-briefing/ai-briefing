@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:08:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:08:41 GMT</lastBuildDate>
 
     
     
@@ -90,7 +90,17 @@
     
     
     
+    
     <item>
+      <title>Horizon Robotics releases HWM-0 robot world model trained mostly on human video</title>
+      <link>https://eastfrontier.com/2026/12/10/horizon-robotics-robot-lab-builds-a-world-model-from-98-000-hours-of-human-video/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-10-horizon-hwm-0</guid>
+      <pubDate>Thu, 10 Dec 2026 07:04:17 GMT</pubDate>
+      <enclosure url="https://eastfrontier.com/og-image.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://eastfrontier.com/og-image.png" alt="" /></p>
+<p>Horizon Robotics' lab released HWM-0 on December 9, a robot foundation world model that predicts scene changes and robot motion in one network, <a href="https://eastfrontier.com/2026/12/10/horizon-robotics-robot-lab-builds-a-world-model-from-98-000-hours-of-human-video/">EastFrontier reports</a>. Training used about 107,200 hours, including roughly 98,000 hours of first-person human video and 7,000 hours of real-robot data across 15 bodies.</p><p>Horizon claims leading results on eight simulation benchmarks and 75.75% average task progress on real robots, with a 35% success rate on the same test. Those are company-reported figures; the technical report is still pending and results are unreplicated.</p>]]></description>
+    </item>
+<item>
       <title>Noble Machines opens Moby humanoid preorders, adds Panasonic backing</title>
       <link>https://news.panasonic.com/global/press/en261209-2</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-10-noble-machines-moby-panasonic</guid>
@@ -614,15 +624,6 @@
       <enclosure url="https://theroboticsmedia.com/storage/articles/covers/2026/11/eJ3wVO7sz9pRDgszCWaWVOHQ.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://theroboticsmedia.com/storage/articles/covers/2026/11/eJ3wVO7sz9pRDgszCWaWVOHQ.jpg" alt="" /></p>
 <p>Rheinmetall CEO Armin Papperger said Nov. 19 the German defense giant will show its first humanoid combat robot prototypes within 15 to 18 months, pointing to a reveal in the first half of 2028. Engineers are already building the machine's upper body.</p><p>Papperger named AI - battlefield judgment and communication with soldiers - as the main bottleneck, not hardware, and gave no cost, unit count or specific role. The move puts a major defense prime on a parallel track to the commercial humanoid race.</p>]]></description>
-    </item>
-<item>
-      <title>US visa denials hit Xpeng and Engine AI engineers weeks before CES 2027</title>
-      <link>https://theroboticsmedia.com/article/us-visa-denials-xpeng-engine-ai-robot-engineers-ces-2027</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-19-us-visa-denials-ces-2027</guid>
-      <pubDate>Thu, 19 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://theroboticsmedia.com/logo.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://theroboticsmedia.com/logo.png" alt="" /></p>
-<p>Engineers and researchers at Chinese humanoid makers Xpeng and Engine AI have had US visa applications denied weeks before CES 2027, Nikkei Asia reported, amid tighter US scrutiny of technology transfers on national-security grounds.</p><p>The denials hit the technical staff who demo and troubleshoot hardware on the show floor, and analysts call the scale of CES-specific rejections unprecedented. It is unclear whether the denials will be reversed before the show opens in January.</p>]]></description>
     </item>
 </channel>
 </rss>
