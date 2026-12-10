@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 20:57:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:57:53 GMT</lastBuildDate>
             
     
     
@@ -140,7 +140,17 @@
     
     
     
+    
     <item>
+      <title>Exa raises $500M Series D at $7B valuation for AI agent search</title>
+      <link>https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-10-exa-500m-series-d-7b</guid>
+      <pubDate>Wed, 09 Dec 2026 19:11:00 GMT</pubDate>
+      <enclosure url="https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?w=1024" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?w=1024" alt=""/></p>
+<p>Exa Labs raised a $500 million Series D</a> at a $7 billion valuation on Dec 9 PT, led by Menlo Ventures, TechCrunch reported. That is more than triple its $2.2 billion valuation seven months earlier.</p><p>Exa builds search for AI agents and says it has passed $100 million in annual recurring revenue, with a million developers and 8,000 companies. It is expanding beyond web search into data such as flights, filings and transit.</p>]]></description>
+    </item>
+<item>
       <title>Broadcom raises fiscal 2027 AI chip forecast to $125B as quarterly AI revenue hits $22.3B</title>
       <link>https://cpanel.mwcradio.com/news/articles/2026/dec/09/broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand/1561835/?refer-section=technology</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-10-broadcom-ai-revenue-125b-forecast</guid>
@@ -660,15 +670,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-11-27-deepl-aure-v2</guid>
       <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
       <description><![CDATA[<p>DeepL launched Aure v2 at its Unmute Summit in Tokyo on Nov 26, a new end-to-end model that <a href="https://www.prnewswire.com/apac/news-releases/deepl-introduces-aure-v2-its-fastest-voice-ai-translation-model-302950696.html">translates speech directly into speech</a>, skipping the usual transcribe-translate-synthesize relay. DeepL says median translation delay is 50% lower than the original Aure.</p><p>It is live now for DeepL Voice customers in six languages. All performance figures are DeepL's own internal benchmarks, not independently verified.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI fixes GPT-6.2 billing error; users hit limits up to 40% faster</title>
-      <link>https://betanews.com/article/gpt-6-2-billing-fix-astra-sol/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-27-openai-gpt62-billing-fix</guid>
-      <pubDate>Thu, 26 Nov 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://media.betanews.com/uploads/2026/11/openai-fixes-gpt-6-2-billing-error-so-astra-and-sol-users-hi-2f29b4c004d04100.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://media.betanews.com/uploads/2026/11/openai-fixes-gpt-6-2-billing-error-so-astra-and-sol-users-hi-2f29b4c004d04100.webp" alt=""/></p>
-<p>OpenAI has fixed a launch-day billing error that undercounted GPT-6.2 Astra and Sol usage, <a href="https://betanews.com/article/gpt-6-2-billing-fix-astra-sol/">disclosed Nov 26 by OpenAI's Thibault Sottiaux on X</a>. Users now reach plan limits 40% faster on Astra and 25% faster on Sol than last week.</p><p>No one will be charged retroactively, and every Go, Plus, Pro and Business subscriber gets one banked reset as an apology. Sottiaux says both models should still stretch further than their GPT-6 and GPT-6.1 predecessors.</p>]]></description>
     </item>
 </channel>
 </rss>
