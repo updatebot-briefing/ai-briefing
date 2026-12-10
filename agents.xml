@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 21:05:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:06:27 GMT</lastBuildDate>
+<item>
+<title>Perplexity Teammates go multiplayer in shared Projects</title>
+<link>https://cryptobriefing.com/perplexity-teammates-multiplayer-mode/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-10-perplexity-teammates-multiplayer</guid>
+<pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/09122604/library-perplexity-adds-multiplayer-mode-to-its-teammates-ai-age.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/09122604/library-perplexity-adds-multiplayer-mode-to-its-teammates-ai-age.jpg" alt=""/></p>
+<p>Perplexity added a multiplayer mode to its Teammates agents on Dec 9: several agents and invited colleagues can work in the same chat or Project, share context, hand off tasks and review each other's work, <a href="https://cryptobriefing.com/perplexity-teammates-multiplayer-mode/">Crypto Briefing reported</a>.</p><p>Each shared Project keeps one human owner with final sign-off. Access is live on the web for Perplexity Max subscribers ($200 a month) and Enterprise Pro and Max teams whose admins enable it.</p>]]></description>
+</item>
 <item>
 <title>Meta launches Muse AI agent in South Korea</title>
 <link>https://www.koreajoongangdaily.com/business/meta-brings-muse-ai-agent-to-korea/13017637</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://storage.ghost.io/c/33/cf/33cf5dc6-7a57-4fd0-8b82-4a8235e5247b/content/images/2026/11/baaf15021be29355f2a2797893a9a148.webp" type="image/webp" length="0"/>
 <description><![CDATA[<p><img src="https://storage.ghost.io/c/33/cf/33cf5dc6-7a57-4fd0-8b82-4a8235e5247b/content/images/2026/11/baaf15021be29355f2a2797893a9a148.webp" alt=""/></p>
 <p>SpaceXAI's AI group has cut about 60 roles from the team behind Grok Imagine, its image and video generator, <a href="https://www.bottlerocketcontent.com/spacex-grok-imagine-layoffs-60-staff-video-team-ai-focus-shift/">The Information reported</a> on Nov 13, leaving only a small crew to maintain it while management shifts focus to AI coding tools and its Grok Bot agent.</p><p><strong>Unconfirmed:</strong> SpaceX has not confirmed the cuts or any change to Imagine's roadmap, and the product is still available. All five press reports trace back to The Information's single paywalled report.</p>]]></description>
-</item>
-<item>
-<title>Sierra ships Poppy 1.0, a shared protocol for personal agents; Muse checks it first</title>
-<link>https://aiagentupdate.com/post/sierra-poppy-1-0-2026-11-16</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-16-sierra-poppy-1-0</guid>
-<pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
-<enclosure url="https://aiagentupdate.com/assets/memes/sierra-poppy-1-0-2026-11-16.webp" type="image/webp" length="0"/>
-<description><![CDATA[<p><img src="https://aiagentupdate.com/assets/memes/sierra-poppy-1-0-2026-11-16.webp" alt=""/></p>
-<p>Sierra released version 1.0 of the Personal Agent Protocol — <a href="https://aiagentupdate.com/post/sierra-poppy-1-0-2026-11-16">Poppy</a> — on Nov 13: a shared standard for how a person's AI assistant deals with a company. Shopify has switched it on for every merchant, so each store now publishes a poppy.json file describing what it sells and how to work with it.</p><p>Meta's Muse now looks for Poppy first on every site it visits, before trying any other way of getting information. One caveat: the spec is still labelled draft 1.0, and Shopify's files declare protocol version 0.4, so details could still change.</p>]]></description>
 </item>
 </channel>
 </rss>
