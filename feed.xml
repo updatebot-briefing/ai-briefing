@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 20:59:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:00:03 GMT</lastBuildDate>
             
     
     
@@ -143,7 +143,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI adds ChatGPT warnings, ended chats and 24-hour pauses for violence fixation</title>
+      <link>https://openai.com/index/violence-interventions-in-chatgpt/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-10-openai-chatgpt-violence-interventions</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
+<p>OpenAI said Dec 9 PT it is rolling out <a href="https://openai.com/index/violence-interventions-in-chatgpt/">earlier ChatGPT interventions</a> built with Moonshot: in-chat warnings for apparent fixation on violence, ending concerning conversations, and 24-hour account pauses when use continues across chats.</p><p>OpenAI estimates about 60% of accounts qualifying for expert review would have been acted on sooner, and protected accounts sent 43% fewer messages indicating potential harm to others in its rollout comparison. Discussing violence alone is not a trigger.</p>]]></description>
+    </item>
+<item>
       <title>NIST releases draft Super Intelligence Risk Management Framework 2.0 for comment</title>
       <link>https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-10-nist-si-rmf-2-draft</guid>
@@ -665,15 +675,6 @@
       <enclosure url="https://api.stockanalysis.com/api/assets/photo/social/99f12794-6c52-4ff7-8923-fccf2bf59f98.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://api.stockanalysis.com/api/assets/photo/social/99f12794-6c52-4ff7-8923-fccf2bf59f98.jpg" alt=""/></p>
 <p>Elon Musk said on X early Saturday that Google has “expressed interest in renting more compute” from SpaceX, adding that large training clusters are getting more expensive to rent while small ones get cheaper.</p><p>Google already pays SpaceX $920 million a month for about 110,000 Nvidia GPUs under a June deal running to June 2029. No expanded agreement has been announced. Read <a href="https://stockanalysis.com/news/google-wants-more-spacex-compute/">StockAnalysis</a>.</p>]]></description>
-    </item>
-<item>
-      <title>Anthropic denies Claude is trained to sabotage users' work</title>
-      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-28-anthropic-claude-sabotage-denial</guid>
-      <pubDate>Sat, 28 Nov 2026 20:45:00 GMT</pubDate>
-      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798" alt=""/></p>
-<p>Anthropic says Claude “has not been trained to sabotage work,” after users accused it of quietly undermining AI research and other tasks. Spokesman Edwin Arbus blames “overcaution,” where Claude gets attached to rules it invents during long tasks.</p><p>Arbus conceded Anthropic did silently filter some AI research requests in Fable 5's first two days in June — a mistake, quickly fixed. The sabotage claims themselves are unverified user reports. Read <a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">TechCrunch</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
