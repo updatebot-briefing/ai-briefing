@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 21:05:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:04:45 GMT</lastBuildDate>
+<item>
+<title>Grok Bot 1.10.0: hidden Bots, animated pictures, Do Not Call checks</title>
+<link>https://grok.com/product/bot/changelog</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-10-grok-bot-1-10-0</guid>
+<pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=a3069cce34bd0c2a354647181e7f8c43d243508f" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=a3069cce34bd0c2a354647181e7f8c43d243508f" alt=""/></p>
+<p>SpaceXAI shipped Grok Bot 1.10.0 on Dec 9. You can drag a Bot onto Hidden Bots to hide it and drag it back to show it, and a Bot with a custom picture now animates that picture while it works, thinks and listens, per the <a href="https://grok.com/product/bot/changelog">official changelog</a>.</p><p>The Bot also will not call a number on the Do Not Call list, team admins can transfer a Team Bot to a new owner, and locked Private Inference now applies to every team member. Inbox cleanup now puts every suggested sender on one card.</p>]]></description>
+</item>
 <item>
 <title>Meta brings Muse to Messenger and Facebook chats</title>
 <link>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://opengraph.githubassets.com/9ad296a9d59f2f0ec6cda5717b2e430fa9e313de7d0632eda3f1342a0ab99ce7/NousResearch/hermes-agent/releases/tag/v0.23.2" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://opengraph.githubassets.com/9ad296a9d59f2f0ec6cda5717b2e430fa9e313de7d0632eda3f1342a0ab99ce7/NousResearch/hermes-agent/releases/tag/v0.23.2" alt=""/></p>
 <p>Nous Research <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.2">shipped Hermes Agent v0.23.2</a> on Nov 16, a patch rolling up about 1,989 merged PRs since v0.23.1. The headline change: subagents are now durable, surviving a gateway restart or crash and continuing on their own conversation.</p><p>Also in the window: one prompt-cache clock per session, a <code>hermes fallback check</code> command, <code>hermes update --force</code>, the Gemini Interactions API by default for Gemini 3 and later plus Gemini 4 Carbon, fast mode for Claude Mythos 5.2, and per-job cron options. Full curated notes ship with v0.24.0. Update with <code>hermes update</code>; the desktop app is unchanged in this release.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot's builders say their agents merge their own pull requests, with little human code review</title>
-<link>https://www.at-pulse.com/stories/7773/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-15-grok-bot-builders-yc-light-cone</guid>
-<pubDate>Sun, 15 Nov 2026 17:00:00 GMT</pubDate>
-<enclosure url="https://www.at-pulse.com/assets/story-images/75a8071cffcb0bda.webp" type="image/webp" length="0"/>
-<description><![CDATA[<p><img src="https://www.at-pulse.com/assets/story-images/75a8071cffcb0bda.webp" alt=""/></p>
-<p>On YC's Light Cone, Grok Bot's builders described agents that merge their own code: engineer Lauren Tan says she merges 4,000+ pull requests a month, with agents merging their own without her reading the code — a self-reported figure from a team with unlimited tokens.</p><p>The episode also flags trust gaps: bots can't tell who in a thread holds authority, and a CEO's report of a read-only bot posting his bank balances to an executive Slack channel remains <a href="https://www.at-pulse.com/stories/7773/">unconfirmed</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
