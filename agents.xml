@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 21:06:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:08:36 GMT</lastBuildDate>
+<item>
+<title>Grok Bot 1.10.2: Settings redesign, check-ins, and Team Bots</title>
+<link>https://grok.com/product/bot/changelog</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-11-grok-bot-1-10-2</guid>
+<pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=6cb98f33651b237fe819de639af018159c2d9ab3" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=6cb98f33651b237fe819de639af018159c2d9ab3" alt=""/></p>
+<p>SpaceXAI shipped Grok Bot 1.10.2 on Dec 10. Team Bots can now be shared with another team in your organization or with the whole organization, and you can give a Bot standing instructions for the messages it starts on its own — what to raise, what to skip, how often, and the tone.</p><p>Settings opens in a larger window with fewer pages, background helpers send short progress updates instead of staying quiet, and a Bot checks whether you already have an account before signing in somewhere new. Read the <a href="https://grok.com/product/bot/changelog">official changelog</a>.</p>]]></description>
+</item>
 <item>
 <title>Perplexity Teammates go multiplayer in shared Projects</title>
 <link>https://cryptobriefing.com/perplexity-teammates-multiplayer-mode/</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/google-tasks-social-1-1.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/google-tasks-social-1-1.png" alt=""/></p>
 <p>Google has begun rolling out <a href="https://inc42.com/buzz/google-begins-rolling-out-personal-ai-assistant-tasks-in-india/">Tasks</a>, its agentic personal assistant formerly known as Gemini Spark, to users in India. It takes on delegated work including making calls, booking appointments, comparing products, making payments and completing purchases.</p><p>The rollout is free with Google's new Gemini 4 Hydrogen model, reaching hundreds of millions of people across the US, Japan, Korea, Canada, Australia and India, per Google Labs VP Josh Woodward. Tasks was first tested with select users in May as Gemini Spark.</p>]]></description>
-</item>
-<item>
-<title>SpaceXAI reportedly cuts ~60 from Grok Imagine team to focus on coding tools and Grok Bot</title>
-<link>https://www.bottlerocketcontent.com/spacex-grok-imagine-layoffs-60-staff-video-team-ai-focus-shift/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-16-grok-imagine-team-cuts</guid>
-<pubDate>Mon, 16 Nov 2026 20:12:59 GMT</pubDate>
-<enclosure url="https://storage.ghost.io/c/33/cf/33cf5dc6-7a57-4fd0-8b82-4a8235e5247b/content/images/2026/11/baaf15021be29355f2a2797893a9a148.webp" type="image/webp" length="0"/>
-<description><![CDATA[<p><img src="https://storage.ghost.io/c/33/cf/33cf5dc6-7a57-4fd0-8b82-4a8235e5247b/content/images/2026/11/baaf15021be29355f2a2797893a9a148.webp" alt=""/></p>
-<p>SpaceXAI's AI group has cut about 60 roles from the team behind Grok Imagine, its image and video generator, <a href="https://www.bottlerocketcontent.com/spacex-grok-imagine-layoffs-60-staff-video-team-ai-focus-shift/">The Information reported</a> on Nov 13, leaving only a small crew to maintain it while management shifts focus to AI coding tools and its Grok Bot agent.</p><p><strong>Unconfirmed:</strong> SpaceX has not confirmed the cuts or any change to Imagine's roadmap, and the product is still available. All five press reports trace back to The Information's single paywalled report.</p>]]></description>
 </item>
 </channel>
 </rss>
