@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 21:00:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:26:36 GMT</lastBuildDate>
             
     
     
@@ -144,7 +144,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI releases GPT-6.3 Astra, its new flagship model</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-11-gpt-6-3-astra</guid>
+      <pubDate>Fri, 11 Dec 2026 18:58:34 GMT</pubDate>
+      <enclosure url="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg" alt=""/></p>
+<p>OpenAI <a href="https://openai.com/index/introducing-gpt-6-3-astra/">released GPT-6.3 Astra</a> on Dec 11 PT, its new flagship model, rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API as gpt-6.3-astra at unchanged prices ($8 input / $40 output per million tokens).</p><p>It is the first Astra that perceives audio and video directly, adds persistent mode in Codex and the Responses API that can work for hours, sometimes more than a day, and triples usage vs GPT-6.2 Astra for Plus, Pro and Business. OpenAI rates it Critical for cybersecurity and High for biological/chemical and AI self-improvement.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI adds ChatGPT warnings, ended chats and 24-hour pauses for violence fixation</title>
       <link>https://openai.com/index/violence-interventions-in-chatgpt/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-10-openai-chatgpt-violence-interventions</guid>
@@ -666,15 +676,6 @@
       <enclosure url="https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png" alt=""/></p>
 <p>The UK Parliament has asked Anthropic for the full, unredacted version of METR's report on how fast AI is accelerating the company's own research, after Anthropic cut much of the evidence METR called “most informative” before publishing it on Nov 5.</p><p>Committee chair Liam Byrne wants the material and an explanation of the redactions by Dec 4. METR found AI speeding Anthropic's work about 1.9x faster, with a risk of further acceleration. Read <a href="https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/">The Decoder</a>.</p>]]></description>
-    </item>
-<item>
-      <title>Musk: Google wants to rent more SpaceX compute</title>
-      <link>https://stockanalysis.com/news/google-wants-more-spacex-compute/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-28-google-spacex-compute-rental</guid>
-      <pubDate>Sat, 28 Nov 2026 07:48:00 GMT</pubDate>
-      <enclosure url="https://api.stockanalysis.com/api/assets/photo/social/99f12794-6c52-4ff7-8923-fccf2bf59f98.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://api.stockanalysis.com/api/assets/photo/social/99f12794-6c52-4ff7-8923-fccf2bf59f98.jpg" alt=""/></p>
-<p>Elon Musk said on X early Saturday that Google has “expressed interest in renting more compute” from SpaceX, adding that large training clusters are getting more expensive to rent while small ones get cheaper.</p><p>Google already pays SpaceX $920 million a month for about 110,000 Nvidia GPUs under a June deal running to June 2029. No expanded agreement has been announced. Read <a href="https://stockanalysis.com/news/google-wants-more-spacex-compute/">StockAnalysis</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
