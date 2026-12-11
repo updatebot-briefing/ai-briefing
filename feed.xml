@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 21:02:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:03:07 GMT</lastBuildDate>
             
     
     
@@ -149,7 +149,17 @@
     
     
     
+    
     <item>
+      <title>UK Court of Appeal: Stable Diffusion weights are not infringing copies of Getty photos</title>
+      <link>https://ansons.law/ansons-insights/getty-images-stability-ai-appeal</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-getty-stability-appeal</guid>
+      <pubDate>Thu, 10 Dec 2026 10:30:00 GMT</pubDate>
+      <enclosure url="https://ansons.law/hubfs/ansons-insights/featured/royal-courts-of-justice-strand-london-robert-lamb-cc-by-sa.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://ansons.law/hubfs/ansons-insights/featured/royal-courts-of-justice-strand-london-robert-lamb-cc-by-sa.jpg" alt=""/></p>
+<p>The UK Court of Appeal <a href="https://ansons.law/ansons-insights/getty-images-stability-ai-appeal">unanimously dismissed Getty Images' appeal</a> against Stability AI on Dec 10, ruling that Stable Diffusion's weights are not infringing copies of Getty's photos ([2026] EWCA Civ 1599).</p><p>The court held a download is not a tangible “article” under UK copyright law, and a model that stores no copy of a work cannot be an infringing copy of it. Whether training in the UK needs a licence remains undecided.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI's GPT-6.2 Astra reconstructs molecular structures from raw cryo-EM data</title>
       <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-cryoanalysisbench</guid>
@@ -669,15 +679,6 @@
       <enclosure url="https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png" alt=""/></p>
 <p>SpaceXAI is bringing its and Cursor's coding products together under one name: <a href="https://grok.com/news/cursor-is-now-grok-build">Grok Build</a>. Cursor becomes the Grok Build desktop app, and the Grok Build TUI becomes its companion terminal product, now running Cursor's agent harness with third-party model support.</p><p>The release includes a completely rewritten Agents Window — 3x more responsive, built for managing dozens or hundreds of agents in parallel — now in open beta, plus multiplayer Projects, hosted Apps, an Agents SDK, and computer use locally and in the cloud.</p>]]></description>
-    </item>
-<item>
-      <title>Japan outlines AI law amendment with penalties for advanced AI providers</title>
-      <link>https://dailyaibrief.com/news/japan-drafts-ai-law-penalties-for-providers-WMHVzrkz</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-29-japan-ai-law-penalties</guid>
-      <pubDate>Sat, 28 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://dailyaibrief.com/og/ai-brief.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://dailyaibrief.com/og/ai-brief.png" alt=""/></p>
-<p>Japan's government AI strategy panel outlined a draft amendment to the country's AI law on Nov 27 that would add penalties — something the current promotion-focused law lacks. Providers of advanced AI services would have to guard against cyberattacks, and operators would have to report serious AI incidents.</p><p>Enforcement would run from recommendation to corrective order, with fines only for firms that disobey an order. The rules would cover foreign providers including OpenAI, Anthropic, Google and DeepSeek. The government aims to submit the bill to the Diet in 2027.</p>]]></description>
     </item>
 </channel>
 </rss>
