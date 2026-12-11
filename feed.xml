@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 21:01:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:01:58 GMT</lastBuildDate>
             
     
     
@@ -147,7 +147,17 @@
     
     
     
+    
     <item>
+      <title>Anthropic raises AI R&amp;amp;D risk rating to 'uncertain', delays next pretraining run to January</title>
+      <link>https://www.anthropic.com/news/risk-report-updates</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-anthropic-risk-report-update</guid>
+      <pubDate>Fri, 11 Dec 2026 00:24:00 GMT</pubDate>
+      <enclosure url="https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg" alt=""/></p>
+<p><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic</a> raised its catastrophic-risk rating for automated AI R&amp;D from “low” to “uncertain”, citing its newest internal model, “Model 7”, which has produced improvements good enough to ship to production on its own.</p><p>Anthropic delayed pretraining of its next frontier model until January 2027, added a trial 14-day wait before new models are used for capabilities research, and said no frontier lab can yet stop the best-resourced attackers from stealing model weights.</p>]]></description>
+    </item>
+<item>
       <title>DeepMind launches AlphaFold Kinome to map the cell's internal signaling networks</title>
       <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-alphafold-kinome</guid>
@@ -667,15 +677,6 @@
       <enclosure url="https://pic1.calcalist.co.il/picserver3/crop_images/2026/04/16/SJvaT7C2Zl/SJvaT7C2Zl_0_0_768_512_0_x-large.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://pic1.calcalist.co.il/picserver3/crop_images/2026/04/16/SJvaT7C2Zl/SJvaT7C2Zl_0_0_768_512_0_x-large.jpg" alt=""/></p>
 <p>A leaked 167-page investor letter from Leopold Aschenbrenner's Situational Awareness fund, dated Nov 24, predicts AI will automate half of frontier labs' research work by June 2027 and 95% by November, with superintelligence following in 2028 — compressing about three years of progress into one year.</p><p>The forecasts are Aschenbrenner's own, not established fact, and they land after his fund lost 65% in Q3. He also predicts Anthropic and OpenAI could top $1 trillion in combined annual revenue by end of 2027, and that superintelligence could erode the moats of incumbents including Nvidia.</p>]]></description>
-    </item>
-<item>
-      <title>Sber releases GigaChat 4, a 708B open-weight model under the MIT license</title>
-      <link>https://www.deai.org/news/sber-gigachat-4-open-weights</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-29-sber-gigachat-4-open-weights</guid>
-      <pubDate>Sat, 28 Nov 2026 22:36:00 GMT</pubDate>
-      <enclosure url="https://www.deai.org/images/sber-gigachat-4-open-weights.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://www.deai.org/images/sber-gigachat-4-open-weights.webp" alt=""/></p>
-<p>Sber has published the weights for GigaChat 4, a 708-billion-parameter mixture-of-experts model with 41B active per token and a one-million-token context window, under the MIT license. The flagship ships in FP8, BF16 and GGUF, with day-zero support in SGLang and vLLM.</p><p>Sber's own benchmarks put it at 80.89 on SWE-bench Verified, competitive with DeepSeek 4.1 and GLM-5.3 on coding — but those are company self-reports with seven-hour timeouts, not independently reproduced. One caution: Sber is a Russian state-controlled bank under US and EU sanctions, so US and EU users should check compliance before downloading.</p>]]></description>
     </item>
 </channel>
 </rss>
