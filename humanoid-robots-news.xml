@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:08:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:11:57 GMT</lastBuildDate>
 
     
     
@@ -92,7 +92,17 @@
     
     
     
+    
     <item>
+      <title>2027 and 2028 humanoid robot forecasts cut in half, still 1 million units by 2031</title>
+      <link>https://www.humanoidmegahub.com/news/2027-and-2028-humanoid-robot-forecasts</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-11-sag-forecast-cuts-2027-2028</guid>
+      <pubDate>Fri, 11 Dec 2026 05:02:42 GMT</pubDate>
+      <enclosure url="https://imagedelivery.net/RYrif9D5lPV8BgWmux8A9Q/a1e72c90-f273-4655-21d7-ad00e66a2100/public" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://imagedelivery.net/RYrif9D5lPV8BgWmux8A9Q/a1e72c90-f273-4655-21d7-ad00e66a2100/public" alt="" /></p>
+<p>Smart Analytics Global's December forecast still has 2026 humanoid shipments hitting 60,200 units, up 258% — but it cut 2027 by 32% to 88,300 units and 2028 by 52% to 115,400, citing slower commercialization, limits of today's AI models, regulatory uncertainty and China's new export controls.</p><p>The firm still expects shipments to pass 1 million a year in 2031, driven by better physical-AI foundation models and cost cuts — a steeper, later curve than its August forecast, which had 500,000 by 2030.</p><p><a href="https://www.humanoidmegahub.com/news/2027-and-2028-humanoid-robot-forecasts">HumanoidMegaHub</a> notes AgiBot leads 2026 with about 31% of shipments, followed by Unitree (26%) and UBTech (18%).</p>]]></description>
+    </item>
+<item>
       <title>US House panel demands chip export bans on Chinese robot makers</title>
       <link>https://eastasiabrief.com/robotics/us-house-panel-demands-chip-export-bans-chinese-robot-2215</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-11-house-panel-chip-export-bans</guid>
@@ -616,15 +626,6 @@
       <enclosure url="https://robottoday.com/uploads/2026/11/0770963495122577.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://robottoday.com/uploads/2026/11/0770963495122577.webp" alt="" /></p>
 <p>1X founder and CEO Bernt Børnich said NEO, its home humanoid, will begin shipping to developers and “some consumers” in December, in a talk at Modal's Runtime 2026 conference on Oct. 1, <a href="https://robottoday.com/industry-briefing/1x-to-ship-neo-to-developers-and-some-consumers-in-december-with-weekly-leaderboard-plans/18559">reported Nov. 20</a>. No exact date or quantities were given.</p><p>Børnich pitched NEO as both a household robot and an open developer platform, with sensor-matched data rigs, open APIs and a weekly leaderboard streamed on Twitch. He predicted 2027, not 2026, will be the big year for physical AI.</p>]]></description>
-    </item>
-<item>
-      <title>Realbotix launches Series 1 humanoid, caps full-body run at 25 units for $59,950</title>
-      <link>https://theroboticsmedia.com/article/realbotix-series-1-humanoid-robot-launch-25-units</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-20-realbotix-series-1</guid>
-      <pubDate>Thu, 19 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://theroboticsmedia.com/storage/articles/covers/2026/11/GXklYzWfa8BjG3u8xZYi9KL2.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://theroboticsmedia.com/storage/articles/covers/2026/11/GXklYzWfa8BjG3u8xZYi9KL2.jpg" alt="" /></p>
-<p>Realbotix launched its Series 1 humanoid on Nov. 19, capping the full-body version at 25 units priced at $59,950, with an $11,950 tabletop version limited to 225. First deliveries are set for the second half of 2027, reserved with a $199 deposit.</p><p>Both versions use silicone synthetic skin, support 100+ languages and plug into ChatGPT, Claude or Gemini. Realbotix is aiming at education, wellness and companionship - not factory floors.</p>]]></description>
     </item>
 </channel>
 </rss>
