@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 21:08:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:09:09 GMT</lastBuildDate>
+<item>
+<title>Grok Bot 1.11.1: Point and Chat, Pages maps, and auto-approve</title>
+<link>https://grok.com/product/bot/changelog</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-11-grok-bot-1-11-1</guid>
+<pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=6cb98f33651b237fe819de639af018159c2d9ab3" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=6cb98f33651b237fe819de639af018159c2d9ab3" alt=""/></p>
+<p>SpaceXAI shipped Grok Bot 1.11.1 on Dec 11. On macOS, Point and Chat opens from the menu bar or a keyboard shortcut, so you can point a Bot at anything on screen and ask or start work in context.</p><p>Pages can now include interactive street maps for places, spots and routes, and you can ask a Bot in chat to turn purchase auto-approve on or off — or say “pay now, auto approve” to approve an order on the spot. A Bot can also edit a named Google Slides deck in place.</p><p>The team audit log now records when a guardrail or hook blocks or pauses an agent’s action. Read the official changelog</a>.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot 1.10.2: Settings redesign, check-ins, and Team Bots</title>
 <link>https://grok.com/product/bot/changelog</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://about.fb.com/wp-content/uploads/2026/11/AU_Jolly_Surfer_Horizontal.png?w=1200" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/11/AU_Jolly_Surfer_Horizontal.png?w=1200" alt=""/></p>
 <p>Meta <a href="https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/amp/">launched Muse in Australia</a> today, Nov 17, on iOS, Android, muse.ai and a Mac app, with AI glasses support coming soon. Local connector experiences roll out progressively across creativity, shopping, property, fitness and entertainment.</p><p>Early Australian partners include Canva, Domain, Kogan, MECCA, Officeworks, realestate.com.au, SWEAT, ShopBack and Ticketek. Users can also connect Gmail, Google Calendar, Instagram and OpenTable. Real-time voice conversations and custom Spaces are included; most features are free, with subscriptions for heavier use.</p>]]></description>
-</item>
-<item>
-<title>Google begins rolling out Tasks, its personal AI assistant, in India</title>
-<link>https://inc42.com/buzz/google-begins-rolling-out-personal-ai-assistant-tasks-in-india/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-17-google-tasks-india</guid>
-<pubDate>Tue, 17 Nov 2026 23:31:37 GMT</pubDate>
-<enclosure url="https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/google-tasks-social-1-1.png" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/google-tasks-social-1-1.png" alt=""/></p>
-<p>Google has begun rolling out <a href="https://inc42.com/buzz/google-begins-rolling-out-personal-ai-assistant-tasks-in-india/">Tasks</a>, its agentic personal assistant formerly known as Gemini Spark, to users in India. It takes on delegated work including making calls, booking appointments, comparing products, making payments and completing purchases.</p><p>The rollout is free with Google's new Gemini 4 Hydrogen model, reaching hundreds of millions of people across the US, Japan, Korea, Canada, Australia and India, per Google Labs VP Josh Woodward. Tasks was first tested with select users in May as Gemini Spark.</p>]]></description>
 </item>
 </channel>
 </rss>
