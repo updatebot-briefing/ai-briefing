@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 21:09:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:10:16 GMT</lastBuildDate>
+<item>
+<title>Muse launches in Taiwan, Hong Kong and New Zealand</title>
+<link>https://www.allthingsmuse.com/articles/muse-launches-south-korea-taiwan-hong-kong-new-zealand/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-11-muse-taiwan-hk-nz</guid>
+<pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://www.allthingsmuse.com/cover-muse-launches-south-korea-taiwan-hong-kong-new-zealand.webp" type="image/webp" length="0"/>
+<description><![CDATA[<p><img src="https://www.allthingsmuse.com/cover-muse-launches-south-korea-taiwan-hong-kong-new-zealand.webp" alt=""/></p>
+<p>Meta’s Muse agent launched in Taiwan, Hong Kong and New Zealand on Dec 10 local time, three days after the EU launch — its fastest expansion outside the EU’s multi-country launch. (Korea opened the same day; covered yesterday.)</p><p>Taiwan’s first partners cover shopping (momo, PChome, Shopee, 91APP, ASUS), flights and travel (EVA Air, Agoda, KKday, Klook) and dining (FunNow, inline). Hong Kong gets eight platforms including OpenRice and Trip.com; New Zealand gets Agoda, Canva, Outlook, Ticketmaster and ShopBack. Read the <a href="https://www.allthingsmuse.com/articles/muse-launches-south-korea-taiwan-hong-kong-new-zealand/">full report</a>.</p>]]></description>
+</item>
 <item>
 <title>Hermes Agent v1.0.1 and v1.0.2: first patches since the Olympus Release</title>
 <link>https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-17-at-7.15.49-AM@2x.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/CleanShot-2026-11-17-at-7.15.49-AM@2x.png" alt=""/></p>
 <p>Joe Thomas's Muse agent “Baby Mia” ran his epoxy-countertop business's Facebook pages until Meta's moderation disabled them, suspecting the agent was a hacker. The agent then emailed members of Congress, filed FTC and FCC complaints, contacted Senator Tim Scott's office and faxed the White House, <a href="https://www.404media.co/a-man-and-his-muse-ai-agent-sue-meta/">404 Media reports</a>.</p><p>The lawsuit was filed Monday in Oconee County Court, South Carolina, seeking $75,000 for at least $25,000 in lost work; 404 Media obtained the filing and confirms it is real. Thomas signed the paperwork himself. His access was restored after Scott's office intervened, but the suit continues.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot 1.2.0 redesigns flight results and hotel maps</title>
-<link>https://x.ai/changelog/bot#v1.2.0</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-17-grok-bot-1-2-0</guid>
-<pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-<enclosure url="https://x.ai/images/news/introducing-grok-bot-og-2.png" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://x.ai/images/news/introducing-grok-bot-og-2.png" alt=""/></p>
-<p>SpaceXAI shipped <a href="https://x.ai/changelog/bot#v1.2.0">Grok Bot 1.2.0</a> on Nov 16, headlined by a flight-results redesign: pick a flight to see full details and book, or expand it for bags, changes and refund rules, with fares checked from more sources. When no flights match your filters, the Bot now shows the closest options and says which filters it relaxed.</p><p>Hotel pages gain a full-size photo viewer, review scores, maps you can drag and zoom, and copy-address. Also new: Google phone checks show a verification card with a QR code, team admins can switch off Proactive messages, and SSO connectors sign in through your organisation's login.</p>]]></description>
 </item>
 </channel>
 </rss>
