@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 19:26:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:00:52 GMT</lastBuildDate>
             
     
     
@@ -145,7 +145,17 @@
     
     
     
+    
     <item>
+      <title>Google ships Gemini Transcribe 1 and Transcribe Live 1 speech-to-text models</title>
+      <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-gemini-transcribe-1</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg" alt=""/></p>
+<p><a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">Google</a> shipped Gemini Transcribe 1 and Transcribe Live 1, its first speech-to-text models under the new Gemini Audio naming, available now in the Gemini API, AI Studio and the Gemini app.</p><p>Transcribe 1 handles up to 8 hours of audio with word-level timestamps and 8-speaker diarization; Live 1 targets real-time voice agents on noisy 8 kHz phone lines. Both take up to 1,000 custom vocabulary terms per request.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI releases GPT-6.3 Astra, its new flagship model</title>
       <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-11-gpt-6-3-astra</guid>
@@ -667,15 +677,6 @@
       <enclosure url="https://secure-media.collegeboard.org/social-media/CB_og-image_v1.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://secure-media.collegeboard.org/social-media/CB_og-image_v1.png" alt=""/></p>
 <p>College Board says attackers used sophisticated AI tools to find and exploit a flaw in the signup page for professional accounts, reaching the systems students use to create accounts and submit CSS Profile financial-aid applications. Some users' names and emails were exposed and password resets were triggered.</p><p>New account creation and the CSS Profile form are offline days before Dec 1 aid deadlines. A spokesperson said the attack has the markings of ARTEX, an open-source AI pentesting framework the FBI warned about — that attribution is preliminary and unconfirmed. No test scores were accessed, College Board says.</p>]]></description>
-    </item>
-<item>
-      <title>UK Parliament demands Anthropic's unredacted METR safety report</title>
-      <link>https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-28-uk-parliament-metr-report</guid>
-      <pubDate>Sat, 28 Nov 2026 13:42:00 GMT</pubDate>
-      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png" alt=""/></p>
-<p>The UK Parliament has asked Anthropic for the full, unredacted version of METR's report on how fast AI is accelerating the company's own research, after Anthropic cut much of the evidence METR called “most informative” before publishing it on Nov 5.</p><p>Committee chair Liam Byrne wants the material and an explanation of the redactions by Dec 4. METR found AI speeding Anthropic's work about 1.9x faster, with a risk of further acceleration. Read <a href="https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/">The Decoder</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
