@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 10 Dec 2026 21:07:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 21:11:24 GMT</lastBuildDate>
+    
     
     
     
@@ -29,6 +30,14 @@
     
     
     <item>
+<title>Gemini Minis vs ChatGPT Dots: what a proactive agent really costs per seat over 3 years</title>
+<link>https://dev.to/priceory/gemini-minis-vs-chatgpt-dots-what-a-proactive-ai-agent-really-costs-per-seat-over-3-years-1a3h</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-11-gemini-minis-vs-dots-3yr-cost</guid>
+<pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faajowj60z14tm9z885d1.png" type="image/png" length="0"/>
+<description><![CDATA[<img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faajowj60z14tm9z885d1.png" alt=""/><p>Priceory priced the always-on agents per seat over 1 and 3 years, using list prices checked Dec 10. Google Workspace Business Standard ($14 a user a month on annual) is $168 per seat per year; ChatGPT Plus with Dots is $240; Grok Bot is $300 a year.</p><p>The cliffs: Minis need Business Standard or above, ChatGPT Business Premium seats jump to $100 from $20, and Dots’ extended usage is limited-time — budget year 2 on base limits. A self-hosted stack is about $84 a year for one user. Read the <a href="https://dev.to/priceory/gemini-minis-vs-chatgpt-dots-what-a-proactive-ai-agent-really-costs-per-seat-over-3-years-1a3h">full comparison</a>.</p>]]></description>
+    </item>
+<item>
 <title>Always-on agents compared: prices, limits and access checked Dec 9</title>
 <link>https://medium.com/@roy_8927/ai-agent-platforms-compared-prices-access-verdicts-6891040b8ad6</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-10-agent-platforms-prices-limits</guid>
