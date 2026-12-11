@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 21:00:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:01:25 GMT</lastBuildDate>
             
     
     
@@ -146,7 +146,15 @@
     
     
     
+    
     <item>
+      <title>DeepMind launches AlphaFold Kinome to map the cell's internal signaling networks</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-alphafold-kinome</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[<p><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/">Google DeepMind</a> introduced AlphaFold Kinome, an AlphaFold 3-based model that predicts which kinase enzymes switch proteins on and off, mapping the cell's internal signaling networks.</p><p>With EMBL-EBI it released over 150 million predictions across six species in the AlphaFold Database, free for non-commercial research. Model weights and code will follow peer review; the true kinase typically ranks in the top 12 of 372 candidates.</p>]]></description>
+    </item>
+<item>
       <title>Google ships Gemini Transcribe 1 and Transcribe Live 1 speech-to-text models</title>
       <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-gemini-transcribe-1</guid>
@@ -668,15 +676,6 @@
       <enclosure url="https://www.deai.org/images/sber-gigachat-4-open-weights.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://www.deai.org/images/sber-gigachat-4-open-weights.webp" alt=""/></p>
 <p>Sber has published the weights for GigaChat 4, a 708-billion-parameter mixture-of-experts model with 41B active per token and a one-million-token context window, under the MIT license. The flagship ships in FP8, BF16 and GGUF, with day-zero support in SGLang and vLLM.</p><p>Sber's own benchmarks put it at 80.89 on SWE-bench Verified, competitive with DeepSeek 4.1 and GLM-5.3 on coding — but those are company self-reports with seven-hour timeouts, not independently reproduced. One caution: Sber is a Russian state-controlled bank under US and EU sanctions, so US and EU users should check compliance before downloading.</p>]]></description>
-    </item>
-<item>
-      <title>College Board says AI-powered tools helped hackers breach student accounts and aid forms</title>
-      <link>https://newsroom.collegeboard.org/securityupdate</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-29-college-board-ai-breach</guid>
-      <pubDate>Sat, 28 Nov 2026 01:30:00 GMT</pubDate>
-      <enclosure url="https://secure-media.collegeboard.org/social-media/CB_og-image_v1.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://secure-media.collegeboard.org/social-media/CB_og-image_v1.png" alt=""/></p>
-<p>College Board says attackers used sophisticated AI tools to find and exploit a flaw in the signup page for professional accounts, reaching the systems students use to create accounts and submit CSS Profile financial-aid applications. Some users' names and emails were exposed and password resets were triggered.</p><p>New account creation and the CSS Profile form are offline days before Dec 1 aid deadlines. A spokesperson said the attack has the markings of ARTEX, an open-source AI pentesting framework the FBI warned about — that attribution is preliminary and unconfirmed. No test scores were accessed, College Board says.</p>]]></description>
     </item>
 </channel>
 </rss>
