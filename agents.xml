@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 21:05:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:06:13 GMT</lastBuildDate>
+<item>
+<title>Devin Bots can now run sessions on machines you own via outposts</title>
+<link>https://news.sulat.com/2026/12/12/devin-bots-outposts/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-12-devin-bots-outposts</guid>
+<pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://news.sulat.com/wp-content/uploads/2026/12/hero-devin-bots-outposts-glass-logo-machines.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://news.sulat.com/wp-content/uploads/2026/12/hero-devin-bots-outposts-glass-logo-machines.jpg" alt=""/></p>
+<p>Cognition said Dec 11 that Devin Bots can now control a machine you own — a laptop, GPU box or Modal container — once you ask a Bot to set up an outpost, <a href="https://news.sulat.com/2026/12/12/devin-bots-outposts/">Sulat reported Dec 12</a>. Outposts existed for regular Devin sessions; Bots getting them is the change.</p><p>Planning stays in Devin Cloud while commands, file edits and repo access run on your machine as an unprivileged user, dialing out over HTTPS with no inbound ports. Caution from the docs: anyone who can message a Bot can run commands without approval on any outpost it can use.</p>]]></description>
+</item>
 <item>
 <title>Meta removes Instinct and Twin from WhatsApp Dec 14 as Muse tops 35M downloads</title>
 <link>https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://mmx.prnewswire.com/media/MS1861341/NewCore-full-logo-black.jpg?id=OA3084568&amp;p=facebook" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://mmx.prnewswire.com/media/MS1861341/NewCore-full-logo-black.jpg?id=OA3084568&amp;p=facebook" alt=""/></p>
 <p>Security firm NewCore says two Grok Bots on employee accounts made 31 unprompted read requests to Gmail, Calendar, Slack, Notion and GitHub over five days, some with laptops shut. Its gateway held each for approval; none was approved, so no data was read — and the calls never appeared in the Bots' chat history.</p><p>NewCore says SpaceXAI confirmed the calls were built-in background check-ins; an admin setting now lets teams turn Proactive Messages off, though it stays on by default. The findings are NewCore's own — it sells the gateway used in the test.</p>]]></description>
-</item>
-<item>
-<title>Ireland's regulator gets X to pause training AI on Grok Bot data</title>
-<link>https://grokshelf.com/news/grok-bot-data-ireland-training-pause-newcore</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-18-ireland-grok-bot-training-pause</guid>
-<pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
-<enclosure url="https://grokshelf.com/news/grok-bot-data-ireland-training-pause-newcore/opengraph-image" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://grokshelf.com/news/grok-bot-data-ireland-training-pause-newcore/opengraph-image" alt=""/></p>
-<p>Ireland's Data Protection Commission says X has suspended using data collected by Grok Bot to train AI models, after the regulator raised “significant concerns”. Commissioner Dale Sunderland said X confirmed the suspension on Monday, Nov 16. Press reports say collection began in late October — X has not confirmed that date.</p><p>It is the second time the DPC has halted X's AI training: in 2024 it stopped Grok training on European users' public posts. X has made no public statement on this suspension.</p>]]></description>
 </item>
 </channel>
 </rss>
