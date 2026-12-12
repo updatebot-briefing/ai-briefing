@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 20:58:35 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:59:09 GMT</lastBuildDate>
             
     
     
@@ -154,7 +154,17 @@
     
     
     
+    
     <item>
+      <title>WSJ: OpenAI missed most November revenue targets, enterprise 42% behind goal</title>
+      <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-12-openai-revenue-slowdown-wsj</guid>
+      <pubDate>Sat, 12 Dec 2026 17:27:00 GMT</pubDate>
+      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024" alt=""/></p>
+<p>OpenAI missed most of its November revenue targets and growth slowed sharply from summer and early fall, <a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">TechCrunch reported Dec 12 PT</a>, citing the Wall Street Journal. Enterprise sales reportedly missed target by 42%; consumer subscriptions and large-advertiser spending also fell short. Unconfirmed by OpenAI.</p><p>Corporate sales grew a reported 1% month over month and consumer 6%, with spending down sharply at GitHub, Jane Street and OpenRouter. Annualized revenue reportedly hovered near $50 billion in late November. TechCrunch links the slowdown to price cuts and a weak GPT-6.2 launch; GPT-6.3 Astra is now the hoped-for turnaround.</p>]]></description>
+    </item>
+<item>
       <title>Midjourney moves all users to V9 with Thinking mode and 4K upscaler</title>
       <link>https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-12-midjourney-v9-default</guid>
@@ -674,15 +684,6 @@
       <enclosure url="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_1dca3b34-ef04-401b-9c1d-1c06b4f4ae50-prv.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_1dca3b34-ef04-401b-9c1d-1c06b4f4ae50-prv.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50" alt=""/></p>
 <p>NVIDIA announced the <a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries">Nemotron 4 family of open, frontier multimodal models</a> at GTC Washington, D.C. on Dec 1, built for long-running coding and enterprise knowledge-work agents. Nemotron 4 Super debuts first, in early 2027, with NVIDIA claiming up to 5x higher token throughput at frontier accuracy.</p><p>Ultra and Lightning tiers follow Super, and an 8B Nemotron 3.5 Decision model for routing inside multi-agent workflows arrives later this month. NVIDIA also launched Model Risk Bench, a model-safety evaluation framework built with Microsoft and others. The 5x figure is NVIDIA's own claim for an unreleased model — no weights or benchmarks are public yet.</p>]]></description>
-    </item>
-<item>
-      <title>DeepMind chief credits recursive self-improvement for Gemini 4's rapid run</title>
-      <link>https://temperature2.com/p/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-30-deepmind-rsi-gemini-4</guid>
-      <pubDate>Sun, 29 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://temperature2.com/figures/16x9/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://temperature2.com/figures/16x9/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap.webp" alt=""/></p>
-<p>Google DeepMind chief Koray Kavukcuoglu told the <a href="https://temperature2.com/p/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap/">Financial Times</a> on Nov 29 that recursive self-improvement, AI systems helping upgrade themselves, drove the lab's recent capability jump and its run of four Gemini 4 models in five weeks: Argon, Carbon, Hydrogen and Neon.</p><p>He said Google will never fully give up human oversight, and Neon has set daily usage records in Antigravity and the Gemini app since its Nov 18 launch. Caveat: DeepMind has published no measurement of how much of the loop the models run, and its Argon safety report found no significant end-to-end acceleration of AI R&amp;D.</p>]]></description>
     </item>
 </channel>
 </rss>
