@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 21:03:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:56:55 GMT</lastBuildDate>
             
     
     
@@ -150,7 +150,17 @@
     
     
     
+    
     <item>
+      <title>California orders agencies to prepare AI emergency shutoff and RSI caps</title>
+      <link>https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-12-california-newsom-ai-shutoff-rsi-order</guid>
+      <pubDate>Fri, 11 Dec 2026 20:35:00 GMT</pubDate>
+      <enclosure url="https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png" alt=""/></p>
+<p>Governor Gavin Newsom on Dec 11 PT <a href="https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/">ordered California agencies</a> to prepare for pending AI safety laws: emergency shutdown guidance for dangerous models, disclosure metrics for recursive self-improvement (RSI), and encryption robust to AI and quantum attacks.</p><p>The order creates no new shutdown or RSI-cap power itself; that would need legislation. Agencies must define what developers could be required to disclose, draft risk-containment protocols, and retire weak state encryption, so new laws could take effect quickly.</p>]]></description>
+    </item>
+<item>
       <title>UK Court of Appeal: Stable Diffusion weights are not infringing copies of Getty photos</title>
       <link>https://ansons.law/ansons-insights/getty-images-stability-ai-appeal</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-getty-stability-appeal</guid>
@@ -670,15 +680,6 @@
       <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/11/29110540/library-alibaba-s-qwen-overtakes-meta-s-llama-as-developers-go-t-800x450.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/11/29110540/library-alibaba-s-qwen-overtakes-meta-s-llama-as-developers-go-t-800x450.jpg" alt=""/></p>
 <p>Alibaba's Qwen has overtaken Meta's Llama as the most-downloaded open model family, <a href="https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/">Hugging Face data shows</a>: Qwen logged more than 3 billion downloads in the six months ending around August 2026, against about 227 million for Llama and 418 million for Google's models.</p><p>Alibaba has open-sourced 460+ Qwen models, spawning 151,000 derivatives on Hugging Face, and by late November Qwen made up over 54% of sampled downloads. Downloads measure developer activity, not revenue or closed-model usage, and most Qwen downloads came from its smaller models.</p>]]></description>
-    </item>
-<item>
-      <title>Cursor is now Grok Build</title>
-      <link>https://grok.com/news/cursor-is-now-grok-build</link>
-      <guid isPermaLink="false">updatebot-muse-breaking-2026-11-30-grok-build-cursor</guid>
-      <pubDate>Mon, 30 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png" alt=""/></p>
-<p>SpaceXAI is bringing its and Cursor's coding products together under one name: <a href="https://grok.com/news/cursor-is-now-grok-build">Grok Build</a>. Cursor becomes the Grok Build desktop app, and the Grok Build TUI becomes its companion terminal product, now running Cursor's agent harness with third-party model support.</p><p>The release includes a completely rewritten Agents Window — 3x more responsive, built for managing dozens or hundreds of agents in parallel — now in open beta, plus multiplayer Projects, hosted Apps, an Agents SDK, and computer use locally and in the cloud.</p>]]></description>
     </item>
 </channel>
 </rss>
