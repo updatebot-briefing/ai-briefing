@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 20:57:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:58:02 GMT</lastBuildDate>
             
     
     
@@ -152,7 +152,17 @@
     
     
     
+    
     <item>
+      <title>Google reportedly pauses work with data-labeling startup Mercor</title>
+      <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-12-google-pauses-mercor-reportedly</guid>
+      <pubDate>Sat, 12 Dec 2026 20:50:56 GMT</pubDate>
+      <enclosure url="https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800" alt=""/></p>
+<p>Google has reportedly suspended work with AI data-labeling startup Mercor, one of its biggest customers, <a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/">TechCrunch reported Dec 12 PT</a> citing Forbes. Sources said the decision was not related to Mercor's China business; Google declined to comment. Unconfirmed.</p><p>Mercor has denied accusations it helped Chinese AI firms distill U.S. models, says China is under 1% of revenue, and told The Economist it is winding down China business. Meta AI chief Alexandr Wang posted approvingly about the pause.</p>]]></description>
+    </item>
+<item>
       <title>Meta PSIVal: best personal agent passes only 27.6% of months-long scenarios</title>
       <link>https://research.meta.ai/blog/psival</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-12-meta-psival-personal-agent-benchmark</guid>
@@ -672,15 +682,6 @@
       <enclosure url="https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png" alt=""/></p>
 <p>AWS announced <a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work">Quick Docs, Quick Sheets and Quick Slides</a> on Nov 30, AI-native office apps built into its AWS Quick workspace, where AI agents work inside files alongside people, making tracked edits, replying to comments and showing their own cursor.</p><p>It is a direct challenge to Microsoft 365 and Google Workspace ahead of re:Invent. Quick Docs enters preview in December, Sheets and Slides in January 2027, and paid Quick plans start at $20 per user per month.</p>]]></description>
-    </item>
-<item>
-      <title>Amodei: Anthropic delays next model, proposes 'speed limits' on self-improving AI</title>
-      <link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-30-amodei-pace-frontier-part-2</guid>
-      <pubDate>Mon, 30 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab" alt=""/></p>
-<p>Anthropic CEO Dario Amodei published <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">"We Must Pace the Frontier, Part 2"</a> on Nov 30, laying out five principles for frontier AI law, including a 60-90 day waiting period before a new model can help build its successor. Anthropic itself will wait 14 days.</p><p>Anthropic also delayed pretraining of its next frontier model by at least six weeks, from November to January, to strengthen weight security and alignment, paused general releases of new frontier models, and is moving 100+ staff into safety work. No safety incident prompted the delay, Amodei said.</p>]]></description>
     </item>
 </channel>
 </rss>
