@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 20:58:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:58:35 GMT</lastBuildDate>
             
     
     
@@ -153,7 +153,17 @@
     
     
     
+    
     <item>
+      <title>Midjourney moves all users to V9 with Thinking mode and 4K upscaler</title>
+      <link>https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-12-midjourney-v9-default</guid>
+      <pubDate>Fri, 11 Dec 2026 19:43:33 GMT</pubDate>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/12/modjourney_v9_art-scaled-1.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://the-decoder.com/wp-content/uploads/2026/12/modjourney_v9_art-scaled-1.jpg" alt=""/></p>
+<p>Midjourney is moving all users to its <a href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/">V9 image model</a>, The Decoder reported Dec 11 PT. V9 handles much longer prompts, finer detail, typography, full paragraphs of text and simple diagrams, with a Thinking mode for demanding tasks.</p><p>A new editing model keeps faces and characters more consistent, and a 4K upscaler replaces the 2K version. A redesigned web interface adds live preview as you type; users can switch back to V8.2.</p>]]></description>
+    </item>
+<item>
       <title>Google reportedly pauses work with data-labeling startup Mercor</title>
       <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-12-google-pauses-mercor-reportedly</guid>
@@ -673,15 +683,6 @@
       <enclosure url="https://temperature2.com/figures/16x9/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://temperature2.com/figures/16x9/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap.webp" alt=""/></p>
 <p>Google DeepMind chief Koray Kavukcuoglu told the <a href="https://temperature2.com/p/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap/">Financial Times</a> on Nov 29 that recursive self-improvement, AI systems helping upgrade themselves, drove the lab's recent capability jump and its run of four Gemini 4 models in five weeks: Argon, Carbon, Hydrogen and Neon.</p><p>He said Google will never fully give up human oversight, and Neon has set daily usage records in Antigravity and the Gemini app since its Nov 18 launch. Caveat: DeepMind has published no measurement of how much of the loop the models run, and its Argon safety report found no significant end-to-end acceleration of AI R&amp;D.</p>]]></description>
-    </item>
-<item>
-      <title>AWS launches AI-native Docs, Sheets and Slides to take on Microsoft and Google</title>
-      <link>https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-30-aws-quick-docs-sheets-slides</guid>
-      <pubDate>Mon, 30 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png" alt=""/></p>
-<p>AWS announced <a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work">Quick Docs, Quick Sheets and Quick Slides</a> on Nov 30, AI-native office apps built into its AWS Quick workspace, where AI agents work inside files alongside people, making tracked edits, replying to comments and showing their own cursor.</p><p>It is a direct challenge to Microsoft 365 and Google Workspace ahead of re:Invent. Quick Docs enters preview in December, Sheets and Slides in January 2027, and paid Quick plans start at $20 per user per month.</p>]]></description>
     </item>
 </channel>
 </rss>
