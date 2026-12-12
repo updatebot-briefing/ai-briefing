@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 12 Dec 2026 21:07:22 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 21:07:56 GMT</lastBuildDate>
+    
     
     
     
@@ -31,6 +32,14 @@
     
     
     <item>
+<title>What every AI subscription buys: Google AI Pro 4.15x in perks, $200 plans rebate API credits</title>
+<link>https://teozeng.dev/blogs/2026/12/11/what-every-ai-subscription-actually-buys-you.html</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-12-twelve-plans-priced</guid>
+<pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://sir-teo.github.io/blogs/assets/social/what-every-ai-subscription-actually-buys-you.png" type="image/png" length="0"/>
+<description><![CDATA[<img src="https://sir-teo.github.io/blogs/assets/social/what-every-ai-subscription-actually-buys-you.png" alt=""/><p>A Dec 11 analysis prices all twelve paid consumer plans from Google, Anthropic and OpenAI, separating hard retail perks from token quotas, <a href="https://teozeng.dev/blogs/2026/12/11/what-every-ai-subscription-actually-buys-you.html">Teo Zeng reports</a>. Google AI Pro ($19.99) ships $82.95 in standalone perks — 4.15x its price before any prompt — while ChatGPT Go, Plus and Claude Pro have a $0 hard floor.</p><p>Claude Ultra and ChatGPT Pro 200 each hand back $200 in monthly API credits, but unused credits expire monthly; Google's smaller grants roll over 12 months. Ceilings shrink in practice: Claude Pro's $737 API ceiling compresses to about $174 at normal use with prompt caching.</p>]]></description>
+    </item>
+<item>
 <title>OpenCode Go vs alternatives: 20x usage per dollar on GLM-5.3, 3x Ollama, 2x Copilot Max</title>
 <link>https://replicas.dev/resources/opencode-go-alternatives</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-12-opencode-go-alternatives</guid>
