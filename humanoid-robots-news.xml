@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:09:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:09:37 GMT</lastBuildDate>
 
     
     
@@ -95,7 +95,17 @@
     
     
     
+    
     <item>
+      <title>Matic teases Droid, a child-sized two-armed housekeeping robot for CES</title>
+      <link>https://robottoday.com/industry-briefing/matic-teases-droid-an-autonomous-housekeeping-robot-with-arms/20337</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-12-matic-droid-housekeeper-teaser</guid>
+      <pubDate>Fri, 11 Dec 2026 15:46:00 GMT</pubDate>
+      <enclosure url="https://robottoday.com/uploads/2026/12/9858290798308397.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://robottoday.com/uploads/2026/12/9858290798308397.png" alt="" /></p>
+<p>Matic, the robot-vacuum maker, has teased Droid, a child-sized white robot with two long arms built to tidy homes rather than vacuum, <a href="https://robottoday.com/industry-briefing/matic-teases-droid-an-autonomous-housekeeping-robot-with-arms/20337">RobotToday reports</a> from The Verge's coverage. A teaser video shows it using a pincer hand to pick up a shoe and move it.</p><p>Co-founder Mehul Nariyawala says Droid adds manipulation to nine years of home-navigation work and does not replace Matic's vacuum. A CES debut is planned next month, with a full reveal and final name in spring 2027; specs and price are undisclosed.</p>]]></description>
+    </item>
+<item>
       <title>Bigwave says its bipedal humanoid worked a real Korean auto-parts production line</title>
       <link>https://bigtechandai.com/news/bigwave-humanoid-production-line/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-12-bigwave-production-line-korea</guid>
@@ -619,13 +629,6 @@
       <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/phd-hand-njit-og-landscape-hggMuIlFFDqw5M6snYHr64cT4zg6Fe.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/phd-hand-njit-og-landscape-hggMuIlFFDqw5M6snYHr64cT4zg6Fe.webp" alt="" /></p>
 <p>Researchers at the New Jersey Institute of Technology <a href="https://www.humanoidsdaily.com/news/njit-phd-hand-3d-printed-linkage-driven-humanoid-hand">unveiled PHD-Hand on Nov. 19</a>: a five-fingered humanoid hand driven entirely by rigid linkages instead of tendons, printable on a budget 3D printer for under $650 in parts.</p><p>The 570 g hand performed all 33 grasps in the standard human grasp taxonomy, and the team plans to open-source the design files and control software in about a month. The paper was accepted at IEEE Humanoids 2026 in Santa Clara, Dec. 6–9.</p>]]></description>
-    </item>
-<item>
-      <title>Foundation unveils Phantom MKII military humanoid with 91 kg carry capacity</title>
-      <link>https://root-nation.com/en/news-en/it-news-en/en-us-foundation-phantom-mkii-humanoid-robot/</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-21-foundation-phantom-mkii</guid>
-      <pubDate>Sat, 21 Nov 2026 09:52:32 GMT</pubDate>
-      <description><![CDATA[<p>Foundation Future Industries <a href="https://root-nation.com/en/news-en/it-news-en/en-us-foundation-phantom-mkii-humanoid-robot/">unveiled its Phantom MKII humanoid</a> on Nov. 21, a military-logistics robot the company says can carry up to 91 kg while walking, with a sealed body for rain, snow and dust and a Cortex II system that learns tasks from as few as 60 human demonstrations. All performance figures are the company's own claims, not independently verified.</p><p>The reveal follows a rocky year: reports questioned how actively its earlier robots were used in Ukraine, and CNBC and 36Kr reported cash-flow problems, including missed payroll in late October. Production is targeted for 2027.</p>]]></description>
     </item>
 </channel>
 </rss>
