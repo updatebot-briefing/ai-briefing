@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:09:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:10:25 GMT</lastBuildDate>
 
     
     
@@ -96,7 +96,17 @@
     
     
     
+    
     <item>
+      <title>Unitree open-sources RobotSkills so AI agents can drive its humanoids from written instructions</title>
+      <link>https://humanoidbeat.com/news/unitree-robotskills-open-source-r1-a7-d-ten-skills-chess-sandwich-painting-no-training</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-12-unitree-robotskills-open-source</guid>
+      <pubDate>Fri, 11 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://humanoidbeat.com/img/unitree-robotskills-open-source-r1-a7-d-ten-skills-chess-sandwich-painting-no-training.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://humanoidbeat.com/img/unitree-robotskills-open-source-r1-a7-d-ten-skills-chess-sandwich-painting-no-training.jpg" alt="" /></p>
+<p>Unitree has open-sourced RobotSkills, an Apache 2.0 framework that lets an AI agent such as Codex or Claude Code operate its R1 and G1 humanoids from written instructions, HumanoidBeat reports</a>. Each skill is a SKILL.md file plus code tools; Unitree says adding a task needs no data collection and no model training.</p><p>The repo launched with ten skills across eight task types, including navigation, painting, Chinese chess, sandwich making and shirt folding. Unitree says every skill has run on real robots, but its demo videos are sped up with model-reasoning wait time trimmed — a company caveat worth keeping in mind.</p>]]></description>
+    </item>
+<item>
       <title>Matic teases Droid, a child-sized two-armed housekeeping robot for CES</title>
       <link>https://robottoday.com/industry-briefing/matic-teases-droid-an-autonomous-housekeeping-robot-with-arms/20337</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-12-matic-droid-housekeeper-teaser</guid>
@@ -620,15 +630,6 @@
       <enclosure url="https://robottoday.com/uploads/2026/11/7263383577575403.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://robottoday.com/uploads/2026/11/7263383577575403.png" alt="" /></p>
 <p>Dozens of AgiBot G2 humanoids are reported to be operating on Lens Technology's smartphone test lines, loading devices and interacting with MMI, ANT and CAM test equipment.</p><p>The deployment is unconfirmed: neither AgiBot nor Lens Technology has confirmed it, and the reports give no performance data, deployment date or rollout plans. Lens also assembles AgiBot humanoids.</p>]]></description>
-    </item>
-<item>
-      <title>NJIT unveils PHD-Hand, a 3D-printable dexterous humanoid hand for under $650</title>
-      <link>https://www.humanoidsdaily.com/news/njit-phd-hand-3d-printed-linkage-driven-humanoid-hand</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-19-njit-phd-hand</guid>
-      <pubDate>Thu, 19 Nov 2026 07:55:32 GMT</pubDate>
-      <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/phd-hand-njit-og-landscape-hggMuIlFFDqw5M6snYHr64cT4zg6Fe.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/phd-hand-njit-og-landscape-hggMuIlFFDqw5M6snYHr64cT4zg6Fe.webp" alt="" /></p>
-<p>Researchers at the New Jersey Institute of Technology <a href="https://www.humanoidsdaily.com/news/njit-phd-hand-3d-printed-linkage-driven-humanoid-hand">unveiled PHD-Hand on Nov. 19</a>: a five-fingered humanoid hand driven entirely by rigid linkages instead of tendons, printable on a budget 3D printer for under $650 in parts.</p><p>The 570 g hand performed all 33 grasps in the standard human grasp taxonomy, and the team plans to open-source the design files and control software in about a month. The paper was accepted at IEEE Humanoids 2026 in Santa Clara, Dec. 6–9.</p>]]></description>
     </item>
 </channel>
 </rss>
