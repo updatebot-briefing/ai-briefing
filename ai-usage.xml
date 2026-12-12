@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 11 Dec 2026 21:11:24 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 21:07:22 GMT</lastBuildDate>
+    
     
     
     
@@ -30,6 +31,14 @@
     
     
     <item>
+<title>OpenCode Go vs alternatives: 20x usage per dollar on GLM-5.3, 3x Ollama, 2x Copilot Max</title>
+<link>https://replicas.dev/resources/opencode-go-alternatives</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-12-opencode-go-alternatives</guid>
+<pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://replicas.dev/opengraph-image.png" type="image/png" length="0"/>
+<description><![CDATA[<img src="https://replicas.dev/opengraph-image.png" alt=""/><p>A comparison published Dec 12, with prices checked that day, lines up OpenCode Go ($10 a month) against Synthetic, Ollama Cloud, GitHub Copilot, ChatGPT and Claude plans and pay-per-token options, <a href="https://replicas.dev/resources/opencode-go-alternatives">Replicas reports</a>.</p><p>Per dollar of plan, Go is most generous on discounted open models: $200 of GLM-5.3 usage on the $10 plan (20x), 10x on DeepSeek V4.1 Flash, but only 1.5x on Claude Haiku 5.5. Ollama Cloud gives 3x and Copilot Max 2x. Go caps any 5 hours at 20% of the monthly allowance and any week at 50%.</p>]]></description>
+    </item>
+<item>
 <title>Gemini Minis vs ChatGPT Dots: what a proactive agent really costs per seat over 3 years</title>
 <link>https://dev.to/priceory/gemini-minis-vs-chatgpt-dots-what-a-proactive-ai-agent-really-costs-per-seat-over-3-years-1a3h</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-11-gemini-minis-vs-dots-3yr-cost</guid>
