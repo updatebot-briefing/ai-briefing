@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 21:11:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:10:08 GMT</lastBuildDate>
+    
     
     
     
@@ -41,6 +42,13 @@
     
     
     <item>
+      <title>Hacker News top 10 — Sun, Dec 13</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 21:09:56 GMT</pubDate>
+      <description><![CDATA[<p>The top 10 stories on the Hacker News front page on Sunday, Dec 13, 2026, in front-page order.</p><ol><li><p><strong><a href="https://gravitylinux.org/blog/m4-release/">Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</a></strong> · gravitylinux.org</p><p>Gravity Linux: Linux for M4 Macs, Vulkan 1.4, M5 launch imminent</p><p><a href="https://news.ycombinator.com/item?id=50880229">97 points · 29 comments</a></p></li><li><p><strong><a href="https://news.ycombinator.com/item?id=50880426">Ask HN: What are you working on? (December 2026)</a></strong></p><p>Ask HN: What are you working on? December 2026, 118 comments</p><p><a href="https://news.ycombinator.com/item?id=50880426">47 points · 119 comments</a></p></li><li><p><strong><a href="https://www.sid.ai/research/llm-output-vs-human-text">AI is writing the equivalent of the public internet every 15 days</a></strong> · sid.ai</p><p>AI writes the equivalent of the public internet every 15 days</p><p><a href="https://news.ycombinator.com/item?id=50879862">171 points · 150 comments</a></p></li><li><p><strong><a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/">AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors</a></strong> · mlq.ai</p><p>AI agent cracks HDMI HDCP 2.x with keys from 303 monitors</p><p><a href="https://news.ycombinator.com/item?id=50869724">125 points · 24 comments</a></p></li><li><p><strong><a href="https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth">The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth</a></strong> · thedrive.com</p><p>SOPHIA Android app spots undercover cop cars via WiFi/Bluetooth</p><p><a href="https://news.ycombinator.com/item?id=50839932">125 points · 57 comments</a></p></li><li><p><strong><a href="https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/">Google Fi adds Verizon as a second 5G network</a></strong> · blog.google</p><p>Google Fi adds Verizon as a second 5G network</p><p><a href="https://news.ycombinator.com/item?id=50879762">82 points · 53 comments</a></p></li><li><p><strong><a href="https://www.columbia.edu/~col8/lobsterarticle.pdf">Consider the Lobster (2004) [pdf]</a></strong> · columbia.edu</p><p>Consider the Lobster (2004), David Foster Wallace [pdf]</p><p><a href="https://news.ycombinator.com/item?id=50879699">54 points · 12 comments</a></p></li><li><p><strong><a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/">First steps on a new server</a></strong> · david.alvarezrosa.com</p><p>First steps on a new server: a hardening walkthrough</p><p><a href="https://news.ycombinator.com/item?id=50876802">286 points · 145 comments</a></p></li><li><p><strong><a href="https://free.law/justice-initiatives/litigant-portal/">A guide through civil court for people who show up alone</a></strong> · free.law</p><p>A guide through civil court for people who show up alone</p><p><a href="https://news.ycombinator.com/item?id=50872748">38 points · 1 comments</a></p></li><li><p><strong><a href="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/">I turned my hometown into a 144 km² open world by talking to an old Echo Dot</a></strong> · quesma.com</p><p>Hometown turned into a 144 km2 open world via an old Echo Dot</p><p><a href="https://news.ycombinator.com/item?id=50876644">246 points · 119 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Sat, Dec 12</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-12</guid>
