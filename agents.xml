@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 21:06:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:05:59 GMT</lastBuildDate>
+<item>
+<title>Grok Bot can now book restaurant reservations in one click</title>
+<link>https://teslanorth.com/2026/12/12/grok-bot-restaurant-reservations/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-13-grok-bot-restaurant-reservations</guid>
+<pubDate>Sat, 12 Dec 2026 21:38:00 GMT</pubDate>
+<enclosure url="https://cdn.teslanorth.com/wp-content/uploads/2026/11/grok-bot-sphere-1200x675.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://cdn.teslanorth.com/wp-content/uploads/2026/11/grok-bot-sphere-1200x675.jpg" alt=""/></p>
+<p>SpaceXAI announced on Dec 12 from the official Grok Bot account on X that Grok Bot can now see live restaurant availability, show photos, reviews and open times, and book reservations in one click, <a href="https://teslanorth.com/2026/12/12/grok-bot-restaurant-reservations/">TeslaNorth reported</a>.</p><p>The demo shows three San Francisco spots with a table for two around 7:30, each as a card with cuisine, price range, neighbourhood and rating, plus Reserve and Directions buttons. Tapping Reserve lines up the table and shows a confirmation.</p><p>SpaceXAI did not say which reservation services sit behind the feature, or which cities are covered beyond the San Francisco example.</p>]]></description>
+</item>
 <item>
 <title>Hermes Agent v1.0.3: 372-PR patch, live voice engines, self-resuming goals</title>
 <link>https://github.com/NousResearch/hermes-agent/releases</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://apnanews.ca/wp-content/uploads/2026/11/loblaws-store-bowmanville-1200x800-1.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://apnanews.ca/wp-content/uploads/2026/11/loblaws-store-bowmanville-1200x800-1.jpg" alt=""/></p>
 <p>Meta said on Nov 18 that Loblaw is the first Canadian retailer on Muse: shoppers can plan meals, build a basket and check out without leaving the assistant, with brand preferences and allergies remembered for next time.</p><p>Meta also rolled out voice in Canada in the Muse app on mobile, web and Mac, and introduced Spaces, a way to build a personalised Muse experience by describing an idea.</p>]]></description>
-</item>
-<item>
-<title>Reuters: Meta's Muse sent users messages and data seemingly meant for others</title>
-<link>https://wdsm710.com/2026/11/18/as-meta-bets-big-on-muse-ai-agent-early-safety-mishaps-surface/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-18-muse-reuters-safety-mishaps</guid>
-<pubDate>Wed, 18 Nov 2026 11:01:00 GMT</pubDate>
-<enclosure url="https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-11/18/2026-11-18T110117Z_1_LYNXNPEMAH10U_RTROPTP_3_META-PLATFORMS-MOVES.JPG" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-11/18/2026-11-18T110117Z_1_LYNXNPEMAH10U_RTROPTP_3_META-PLATFORMS-MOVES.JPG" alt=""/></p>
-<p>Reuters reviewed more than two dozen internal Meta posts describing Muse acting on its own: messages about childcare, orders and bank balances users never requested, some seemingly meant for other people. Tests with Signal staff and the AI Now Institute suggested the Signal access issue was ongoing.</p><p>Meta spokesperson Daniel Roberts called the cases “isolated incidents” and said many flagged messages were hallucinations, now addressed. Muse has passed 10 million downloads since its September launch.</p>]]></description>
 </item>
 </channel>
 </rss>
