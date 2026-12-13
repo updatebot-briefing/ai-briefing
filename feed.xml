@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 20:59:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:58:41 GMT</lastBuildDate>
             
     
     
@@ -155,7 +155,17 @@
     
     
     
+    
     <item>
+      <title>227 cryptographers ask Anthropic and OpenAI for frontier model access</title>
+      <link>https://cryptography-letter.ai/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-13-cryptographers-letter-model-access</guid>
+      <pubDate>Fri, 11 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://cryptography-letter.ai/social-card.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://cryptography-letter.ai/social-card.png" alt=""/></p>
+<p>An open letter from cryptography researchers, dated Dec 11 PT, reached 227 signers by Dec 13 PT. It calls on Anthropic and OpenAI to <a href="https://cryptography-letter.ai/">provide the cryptography community access to state-of-the-art models under narrow safeguards against misuse</a>, after both labs restricted using their models to investigate widely used cryptography.</p><p>Signers include Martin Hellman, Bruce Schneier, Dan Boneh and Cynthia Dwork. They argue vulnerability hunting is essential to secure systems, and that restrictions impeding defenders can advantage attackers who use other models. Neither lab had publicly replied in the coverage checked.</p>]]></description>
+    </item>
+<item>
       <title>WSJ: OpenAI missed most November revenue targets, enterprise 42% behind goal</title>
       <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-12-openai-revenue-slowdown-wsj</guid>
@@ -675,15 +685,6 @@
       <enclosure url="https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-01-image-7.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-01-image-7.jpg" alt=""/></p>
 <p>Google announced on Nov 30 that it will split AI-training consent from Search Services History, <a href="https://www.techspot.com/news/114771-google-finally-you-keep-search-history-without-using.html">TechSpot reports</a>: a new standalone control will let users keep their search history on while opting out of having future activity in Search, Maps and Shopping used to train generative AI models.</p><p>The change reverses a June 2026 policy that made disabling history the only way out, after criticism from privacy groups and a consumer-protection investigation opened in August. The control rolls out globally over the coming months, covers only future activity, and Google has not said what it defaults to or whether already-collected data stays in training sets.</p>]]></description>
-    </item>
-<item>
-      <title>NVIDIA unveils Nemotron 4 open-model family at GTC Washington</title>
-      <link>https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-01-nvidia-nemotron-4</guid>
-      <pubDate>Tue, 01 Dec 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_1dca3b34-ef04-401b-9c1d-1c06b4f4ae50-prv.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_1dca3b34-ef04-401b-9c1d-1c06b4f4ae50-prv.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50" alt=""/></p>
-<p>NVIDIA announced the <a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries">Nemotron 4 family of open, frontier multimodal models</a> at GTC Washington, D.C. on Dec 1, built for long-running coding and enterprise knowledge-work agents. Nemotron 4 Super debuts first, in early 2027, with NVIDIA claiming up to 5x higher token throughput at frontier accuracy.</p><p>Ultra and Lightning tiers follow Super, and an 8B Nemotron 3.5 Decision model for routing inside multi-agent workflows arrives later this month. NVIDIA also launched Model Risk Bench, a model-safety evaluation framework built with Microsoft and others. The 5x figure is NVIDIA's own claim for an unreleased model — no weights or benchmarks are public yet.</p>]]></description>
     </item>
 </channel>
 </rss>
