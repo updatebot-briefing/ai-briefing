@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 20:58:41 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:01:45 GMT</lastBuildDate>
             
     
     
@@ -156,7 +156,15 @@
     
     
     
+    
     <item>
+      <title>Ex-Anthropic and OpenAI safety staff join Encode to push binding AI limits</title>
+      <link>https://toptech.news/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-13-ex-safety-staff-encode-sb27</guid>
+      <pubDate>Sat, 12 Dec 2026 18:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Gavin Weinberg, formerly at Anthropic, and Jasmine Wang, formerly at OpenAI, have joined the nonprofit Encode to advise lawmakers on technical AI policy, TechCrunch reported Dec 12 PT</a>. Both argue labs locked in a race cannot be relied on to police themselves.</p><p>Encode co-sponsors California SB 27, the Keeping Human Control of AI Act, which would let the state limit compute for frontier research, including recursive self-improvement, and impose a waiting period after a model's weights last change. Weinberg said Claude led about 1% of Anthropic R&amp;D in February and about 26% by August. SB 27 is a proposal, not law.</p>]]></description>
+    </item>
+<item>
       <title>227 cryptographers ask Anthropic and OpenAI for frontier model access</title>
       <link>https://cryptography-letter.ai/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-13-cryptographers-letter-model-access</guid>
@@ -676,15 +684,6 @@
       <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
 <p>OpenAI published <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">"People must remain in control of the future"</a> on Nov 30, signed by Sam Altman and Greg Brockman, proposing two shared principles: evolving limits on how smart superintelligence becomes relative to people, and proof of adequate safeguards before crossing each capability threshold.</p><p>OpenAI pitches perplexity — its closest approximation of model IQ — as the yardstick, with monitorability as the test for the first threshold, and says it will publish its perplexity progress over time. The post also discloses OpenAI paused training of its most capable models in September for safety work. Unlike Anthropic's same-day essay, it proposes no law or enforcement mechanism.</p>]]></description>
-    </item>
-<item>
-      <title>Google lets users opt out of AI training without killing search history</title>
-      <link>https://www.techspot.com/news/114771-google-finally-you-keep-search-history-without-using.html</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-11-30-google-ai-training-opt-out</guid>
-      <pubDate>Mon, 30 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-01-image-7.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-01-image-7.jpg" alt=""/></p>
-<p>Google announced on Nov 30 that it will split AI-training consent from Search Services History, <a href="https://www.techspot.com/news/114771-google-finally-you-keep-search-history-without-using.html">TechSpot reports</a>: a new standalone control will let users keep their search history on while opting out of having future activity in Search, Maps and Shopping used to train generative AI models.</p><p>The change reverses a June 2026 policy that made disabling history the only way out, after criticism from privacy groups and a consumer-protection investigation opened in August. The control rolls out globally over the coming months, covers only future activity, and Google has not said what it defaults to or whether already-collected data stays in training sets.</p>]]></description>
     </item>
 </channel>
 </rss>
