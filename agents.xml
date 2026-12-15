@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 21:01:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:06:03 GMT</lastBuildDate>
+<item>
+<title>Google launches free Gemini agent: one proactive thread, background errands in isolated VMs</title>
+<link>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-15-google-gemini-agent</guid>
+<pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png" alt=""/></p>
+<p>Google introduced the new Gemini agent on Dec 14, rolling out free in the US, Canada, Australia and South Korea across Android, iOS, web, macOS and Windows, <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">Google announced</a>. More countries follow early next year.</p><p>Quick questions, plans and background errands live in one continuous conversation in a new Agent tab, with a morning rundown and nudges only when something matters. Background web work runs in hardware-isolated virtual machines; sending messages or buying needs voice or one-tap approval.</p><p>Gemini Live also gained agentic hand-offs globally in 70+ languages, powered by Gemini 4 Live.</p>]]></description>
+</item>
 <item>
 <title>Meta launches Muse app for Windows through the Microsoft Store</title>
 <link>https://www.neowin.net/news/meta-brings-its-popular-muse-personal-ai-agent-to-windows/</link>
@@ -526,15 +535,6 @@
 <enclosure url="https://x.ai/images/news/introducing-grok-bot-og-2.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://x.ai/images/news/introducing-grok-bot-og-2.png" alt=""/></p>
 <p>SpaceXAI shipped Grok Bot 1.2.3 on Nov 18. Connector pages now let you set each tool to Always allow, Auto-review, Needs approval or Blocked, and team admins can limit which tools the built-in GitHub connector offers.</p><p>Routines that lose a connector sign-in now skip scheduled runs until you sign back in, and the reconnect card arrives as a notification and a Slack or Teams message. Signing up now requires you to be 18 or older.</p>]]></description>
-</item>
-<item>
-<title>Google renames Spark to Tasks and makes it free in six countries</title>
-<link>https://www.siliconreport.com/google-rebrands-spark-agent-as-tasks-and-makes-it-free</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-19-google-tasks-free-six-countries</guid>
-<pubDate>Thu, 19 Nov 2026 01:11:00 GMT</pubDate>
-<enclosure url="https://www.siliconreport.com/og/google-rebrands-spark-agent-as-tasks-and-makes-it-free" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://www.siliconreport.com/og/google-rebrands-spark-agent-as-tasks-and-makes-it-free" alt=""/></p>
-<p>Google renamed its Spark personal agent to Tasks and made it free in the US, Japan, Korea, Canada, Australia and India, running on the new Gemini 4 Hydrogen model. It was previously limited to paid Google AI Pro and Ultra subscribers.</p><p>Tasks runs multi-step work in the background - calls, bookings, payments and research - reached by flipping the Gemini home-screen toggle from Chat to Task. Calling, Google Pay checkout and texting start in the US only, and Google has published no daily task cap.</p>]]></description>
 </item>
 </channel>
 </rss>
