@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 21:00:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:02:12 GMT</lastBuildDate>
             
     
     
@@ -165,7 +165,17 @@
     
     
     
+    
     <item>
+      <title>Google launches Lyria 4, its newest music model with song-plan and stem editing</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-15-google-lyria-4</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png" alt=""/></p>
+<p>Google <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">introduced Lyria 4</a> on Dec 15, its newest music model, rolling out today in Google Flow Music, the Gemini API and Google AI Studio, and as an early preview in the Gemini app for eligible Google AI Ultra subscribers.</p><p>Lyria 4 plans a timestamped song outline before generating 45-second to five-minute tracks at 48kHz, builds around your own recordings or a hummed melody, and lets you rework a single section, stem or genre without regenerating the rest. It also translates lyrics across languages while keeping the singer's timbre and melody.</p><p>Every generated or edited track carries a SynthID audio watermark. Lyria 4 is also rolling out in YouTube Dream Track for Shorts, with Studio to follow.</p>]]></description>
+    </item>
+<item>
       <title>UK CMA orders Meta to allow rival AI agents on WhatsApp</title>
       <link>https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-uk-cma-meta-whatsapp-agents</guid>
@@ -683,15 +693,6 @@
       <enclosure url="https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/20yZQiIRVIrL4Y5mvQlsTe/3c8935388762292ca142432e205b9b9f/Vercel_x_MiniMax.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/20yZQiIRVIrL4Y5mvQlsTe/3c8935388762292ca142432e205b9b9f/Vercel_x_MiniMax.png" alt=""/></p>
 <p>MiniMax has launched M4, its new flagship multimodal reasoning model, built for long-horizon coding and computer-use agents. The mixture-of-experts model has 2.74 trillion total parameters with 66 billion active per token, and a 1-million-token context window.</p><p>M4 is available now through the <a href="https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway">MiniMax API, M Plan and paid MiniMax Code plans</a>, priced at $0.80 per million input tokens. The open weights are promised but not yet released — MiniMax says they will follow after safety evaluations.</p>]]></description>
-    </item>
-<item>
-      <title>Google launches Gemini 4 Live and Gemini 4 Live Translate</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
-      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-02-gemini-4-live</guid>
-      <pubDate>Wed, 02 Dec 2026 18:15:14 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__li.width-200.format-webp.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__li.width-200.format-webp.webp" alt=""/></p>
-<p>Google has launched <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Gemini 4 Live and Gemini 4 Live Translate</a>, its new real-time audio models, rolling out starting today in the Gemini app, Google Translate, Google Meet, AI Studio and the Gemini Live API.</p><p>Gemini 4 Live answers in 0.39 seconds, over 3x faster than Gemini 3.8 Live, with adjustable thinking levels, a 79.6% Tau Voice v2 score, custom voice replication and proactive video that speaks up when a live camera feed changes.</p><p>Live Translate starts translating in under two seconds across 70+ languages, with higher accuracy and echo reduction; both models also power Google's intelligent eyewear launching December 10.</p>]]></description>
     </item>
 </channel>
 </rss>
