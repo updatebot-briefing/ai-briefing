@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 21:05:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:57:16 GMT</lastBuildDate>
             
     
     
@@ -159,7 +159,17 @@
     
     
     
+    
     <item>
+      <title>Google launches free proactive Gemini agent</title>
+      <link>https://www.macrumors.com/2026/12/14/gemini-ios-agent/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-google-gemini-agent</guid>
+      <pubDate>Mon, 14 Dec 2026 21:55:00 GMT</pubDate>
+      <enclosure url="https://images.macrumors.com/t/EjJbcRqin3N06CStdPnI70uRFfU=/1920x/article-new/2024/03/google-gemini.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://images.macrumors.com/t/EjJbcRqin3N06CStdPnI70uRFfU=/1920x/article-new/2024/03/google-gemini.jpg" alt=""/></p>
+<p>Google introduced a free Gemini agent</a> on Dec 14 PT in the US, Canada, Australia and South Korea, working through one continuous conversation in an Agent tab and completing background tasks on an isolated virtual machine.</p><p>It gives a morning Gmail and Calendar briefing, flags urgent items, can sign in with permission, shop with Google Pay in the US and call businesses. Gemini Live also gained background multitasking, rolling out worldwide except the UK and EEA.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI posts 12 manuscripts claiming extended Riemann, abc and Schanuel proofs</title>
       <link>https://github.com/openai/math</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-13-openai-math-riemann-abc-schanuel</guid>
@@ -677,15 +687,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png" alt=""/></p>
 <p>Google DeepMind released CellGemma, an open foundation model that predicts how human cells respond to candidate treatments — drugs, immune signals, CRISPR edits and patient-tumor data. Built on the Gemma 4 E4B architecture with 4.5 billion effective parameters, it runs on a single workstation GPU and is Apache 2.0 licensed.</p><p>Trained on more than 564 million cell states, it helped researchers identify drugs that sensitize previously resistant tumor cells to CAR T immunotherapy, verified in the lab. <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">DeepMind's post</a></p>]]></description>
-    </item>
-<item>
-      <title>Amazon launches Ergo, a 1.1T open-weights frontier model</title>
-      <link>https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates</link>
-      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-01-amazon-ergo</guid>
-      <pubDate>Tue, 01 Dec 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://assets.aboutamazon.com/dims4/default/138589f/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fff%2Fe4%2Fa764b4c24022888c2e3b38d1c0ed%2Fawsnewsbrief-amazonnews-hero-ck103026.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://assets.aboutamazon.com/dims4/default/138589f/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fff%2Fe4%2Fa764b4c24022888c2e3b38d1c0ed%2Fawsnewsbrief-amazonnews-hero-ck103026.jpg" alt=""/></p>
-<p>Amazon <a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates">unveiled Ergo at AWS re:Invent</a>, a 1.1-trillion-parameter mixture-of-experts model built for agentic coding and long-running enterprise work, with 55 billion parameters active per token. Amazon calls it a frontier model and says it leads U.S. open-weights models on the seven coding benchmarks it reported.</p><p>The weights are available now on Hugging Face, and the model is live on Bedrock at $1 per million input tokens and $3 per million output tokens, running at over 400 output tokens per second on Trainium3 — up to 2,200 with the new Trainium3SR system.</p>]]></description>
     </item>
 </channel>
 </rss>
