@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 20:59:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:00:03 GMT</lastBuildDate>
             
     
     
@@ -164,7 +164,17 @@
     
     
     
+    
     <item>
+      <title>UK CMA orders Meta to allow rival AI agents on WhatsApp</title>
+      <link>https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-uk-cma-meta-whatsapp-agents</guid>
+      <pubDate>Tue, 15 Dec 2026 12:41:58 GMT</pubDate>
+      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800" alt=""/></p>
+<p>The UK Competition and Markets Authority told Meta to allow third-party AI agents on WhatsApp while its anti-competition probe continues, <a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/">TechCrunch reported Dec 15 PT</a>, after Instinct said it had to stop serving users after Dec 14.</p><p>The CMA said Meta may be preventing consumers accessing competing agents, including against its own Muse. Meta said there is no reason to intervene and that many AI options remain available outside WhatsApp's Business API.</p>]]></description>
+    </item>
+<item>
       <title>Nvidia reportedly pauses permitted AI chip shipments to China</title>
       <link>https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-nvidia-pauses-china-chips</guid>
@@ -682,15 +692,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__li.width-200.format-webp.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__li.width-200.format-webp.webp" alt=""/></p>
 <p>Google has launched <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Gemini 4 Live and Gemini 4 Live Translate</a>, its new real-time audio models, rolling out starting today in the Gemini app, Google Translate, Google Meet, AI Studio and the Gemini Live API.</p><p>Gemini 4 Live answers in 0.39 seconds, over 3x faster than Gemini 3.8 Live, with adjustable thinking levels, a 79.6% Tau Voice v2 score, custom voice replication and proactive video that speaks up when a live camera feed changes.</p><p>Live Translate starts translating in under two seconds across 70+ languages, with higher accuracy and echo reduction; both models also power Google's intelligent eyewear launching December 10.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI's GPT-6.2 Cyber heads to AWS Bedrock with $25M in security credits</title>
-      <link>https://openai.com/business/partners/aws/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-02-openai-aws-daybreak-bedrock</guid>
-      <pubDate>Tue, 01 Dec 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/1QTfj2rBUDDTz1RmBs5qvy/9ca291aa2743ddd78cdff10d524e16b6/aws-seo-1200x630.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/1QTfj2rBUDDTz1RmBs5qvy/9ca291aa2743ddd78cdff10d524e16b6/aws-seo-1200x630.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
-<p>At AWS re:Invent, OpenAI and AWS expanded their partnership: eligible customers can now use GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue on Amazon Bedrock, to find exploitable flaws and test defenses. GPT-6.2 Cyber is coming soon to Bedrock, the API and Codex.</p><p>OpenAI is funding up to $25 million in AWS credits — $50,000 per eligible customer in essential-services sectors — expiring March 31, 2027. AWS is also wiring its Continuum vulnerability service into Daybreak, and the two companies are launching a joint forward-deployed engineering program. <a href="https://openai.com/business/partners/aws/">OpenAI's announcement</a></p>]]></description>
     </item>
 </channel>
 </rss>
