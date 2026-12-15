@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 13 Dec 2026 21:07:09 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 21:09:39 GMT</lastBuildDate>
+    
     
     
     
@@ -33,6 +34,14 @@
     
     
     <item>
+<title>Vercel compares coding subscriptions Dec 15: metering, pools and a $30-for-$150 Token Pass</title>
+<link>https://vercel.com/i/ai-coding-subscriptions-compared</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-15-vercel-coding-subscriptions</guid>
+<pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://images.ctfassets.net/e5382hct74si/2aKpObmi4384opUeYN74Mn/b5dbf220381f1a4f54813417a5fcacb7/image.png" type="image/png" length="0"/>
+<description><![CDATA[<img src="https://images.ctfassets.net/e5382hct74si/2aKpObmi4384opUeYN74Mn/b5dbf220381f1a4f54813417a5fcacb7/image.png" alt=""/><p>Vercel's comparison, with plan details checked Dec 15, lines up Claude, ChatGPT with Codex, GitHub Copilot, Grok Build and its own Token Pass by price, metering, sharing and what happens at the limit, <a href="https://vercel.com/i/ai-coding-subscriptions-compared">Vercel reports</a>.</p><p>Claude Pro/Max use five-hour and weekly limits (verified Ultra weekly only, 10x Pro); ChatGPT Plus/Business Standard have five-hour plus possible weekly limits, Pro weekly only; Copilot meters $0.01 credits; Grok Premium/Super/Ultra give 4x/15x/50x Plus from one weekly pool.</p><p>Token Pass is $30 per Pro team for $150 of credit per full billing period, shared across the team, with no rollover.</p>]]></description>
+    </item>
+<item>
 <title>AI Subscription Index: Google AI Ultra gives most quality-adjusted work per dollar</title>
 <link>https://www.habibicode.org/articles/ai-subscription-index</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-13-subscription-index</guid>
