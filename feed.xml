@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 20:58:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:59:30 GMT</lastBuildDate>
             
     
     
@@ -163,7 +163,17 @@
     
     
     
+    
     <item>
+      <title>Nvidia reportedly pauses permitted AI chip shipments to China</title>
+      <link>https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-nvidia-pauses-china-chips</guid>
+      <pubDate>Tue, 15 Dec 2026 15:11:14 GMT</pubDate>
+      <enclosure url="https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024" alt=""/></p>
+<p>Nvidia is reportedly pausing shipments to China of some AI chips it is permitted to sell under US export controls, <a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/">TechCrunch reported Dec 15 PT</a> citing Reuters and anonymous sources. Unconfirmed by Nvidia.</p><p>The suspension reportedly covers four chips including L20, RTX Pro 5000 and RTX Pro 6000D, and planned December RTX Pro 5500 shipments were cancelled. ByteDance, Alibaba and Tencent had reportedly prepared over $35 billion for those cards.</p>]]></description>
+    </item>
+<item>
       <title>DeepSeek releases V4.1-Flash-1214 with computer use</title>
       <link>https://api-docs.deepseek.com/updates/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-deepseek-v41-flash-1214</guid>
@@ -681,15 +691,6 @@
       <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/1QTfj2rBUDDTz1RmBs5qvy/9ca291aa2743ddd78cdff10d524e16b6/aws-seo-1200x630.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/1QTfj2rBUDDTz1RmBs5qvy/9ca291aa2743ddd78cdff10d524e16b6/aws-seo-1200x630.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
 <p>At AWS re:Invent, OpenAI and AWS expanded their partnership: eligible customers can now use GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue on Amazon Bedrock, to find exploitable flaws and test defenses. GPT-6.2 Cyber is coming soon to Bedrock, the API and Codex.</p><p>OpenAI is funding up to $25 million in AWS credits — $50,000 per eligible customer in essential-services sectors — expiring March 31, 2027. AWS is also wiring its Continuum vulnerability service into Daybreak, and the two companies are launching a joint forward-deployed engineering program. <a href="https://openai.com/business/partners/aws/">OpenAI's announcement</a></p>]]></description>
-    </item>
-<item>
-      <title>OpenAI now expects to burn $45 billion in cash this year</title>
-      <link>https://www.pymnts.com/news/artificial-intelligence/2026/openai-raises-2026-cash-burn-projection-80percent-45-billion-dollars/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-02-openai-45b-cash-burn</guid>
-      <pubDate>Tue, 01 Dec 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://www.pymnts.com/wp-content/uploads/2026/11/OpenAI.png?quality=82" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://www.pymnts.com/wp-content/uploads/2026/11/OpenAI.png?quality=82" alt=""/></p>
-<p>OpenAI expects to burn $45 billion in cash in 2026 — about 80% above the $25 billion it forecast in February — with another $40 billion projected for 2027, <a href="https://www.pymnts.com/news/artificial-intelligence/2026/openai-raises-2026-cash-burn-projection-80percent-45-billion-dollars/">The Information reports</a>. Spending surged in the second half of the year on computing capacity, and Q3 brought a $13.5 billion operating loss including stock-based compensation.</p><p>The burn complicates a $20 billion funding round at a $1.25 trillion valuation that the Financial Times says OpenAI is struggling to close. Revenue is still climbing — $35 billion expected this year, $105 billion in 2027 — and OpenAI ended Q3 with more than $100 billion in cash.</p>]]></description>
     </item>
 </channel>
 </rss>
