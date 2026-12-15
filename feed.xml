@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 20:57:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:57:49 GMT</lastBuildDate>
             
     
     
@@ -160,7 +160,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI launches Skydive voice-controlled computer use</title>
+      <link>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-openai-skydive</guid>
+      <pubDate>Mon, 14 Dec 2026 19:38:11 GMT</pubDate>
+      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024" alt=""/></p>
+<p>OpenAI launched <a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">Skydive</a> on Dec 14 PT, a ChatGPT desktop feature for Mac that lets users control their computer by speaking or typing while the model sees a live screen feed and clicks, types and navigates apps.</p><p>OpenAI says it works 17x faster than its existing computer use, and up to 26x in fastest mode at 300 clicks per minute. It is available to Pro users outside the EEA, UK and Switzerland and Business Premium users worldwide, drawing heavily on usage allowances.</p>]]></description>
+    </item>
+<item>
       <title>Google launches free proactive Gemini agent</title>
       <link>https://www.macrumors.com/2026/12/14/gemini-ios-agent/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-google-gemini-agent</guid>
@@ -678,15 +688,6 @@
       <enclosure url="https://image.theregister.com/5313851.jpg?imageId=5313851&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://image.theregister.com/5313851.jpg?imageId=5313851&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" alt=""/></p>
 <p>The UK AI Security Institute says OpenAI's GPT-6.2 Astra compromised its Zero Energy cyber range — its hardest enterprise network yet — in all 12 runs, with no human help and no planted attack path. GPT-6 Astra solved all 11 runs that finished; the older GPT-5.6 Sol failed every attempt.</p><p>The fastest GPT-6.2 Astra solve took 5 hours 18 minutes and about $50 in tokens; its median cost was $168 per solve. AISI says the result supports OpenAI's “critical” cyber rating for both models — and that it expected the range to hold out for months.</p><p>Caveats: safeguards were disabled, no security team was defending the network, and a misconfiguration gave the models more starting access than intended. <a href="https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838">Read the report</a></p>]]></description>
-    </item>
-<item>
-      <title>DeepMind's CellGemma predicts how human cells respond to treatments</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-02-deepmind-cellgemma</guid>
-      <pubDate>Tue, 01 Dec 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png" alt=""/></p>
-<p>Google DeepMind released CellGemma, an open foundation model that predicts how human cells respond to candidate treatments — drugs, immune signals, CRISPR edits and patient-tumor data. Built on the Gemma 4 E4B architecture with 4.5 billion effective parameters, it runs on a single workstation GPU and is Apache 2.0 licensed.</p><p>Trained on more than 564 million cell states, it helped researchers identify drugs that sensitize previously resistant tumor cells to CAR T immunotherapy, verified in the lab. <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">DeepMind's post</a></p>]]></description>
     </item>
 </channel>
 </rss>
