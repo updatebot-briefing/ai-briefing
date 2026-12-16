@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 21:09:39 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:08:58 GMT</lastBuildDate>
+    
     
     
     
@@ -34,6 +35,14 @@
     
     
     <item>
+<title>Grok vs Claude plans Dec 15: usage multiples, API credits and per-token prices</title>
+<link>https://aicompared.cc/grok-vs-claude/</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-16-grok-vs-claude-plans</guid>
+<pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://aicompared.cc/wp-content/uploads/2026/12/grok-vs-claude-1.webp" type="image/webp" length="0"/>
+<description><![CDATA[<img src="https://aicompared.cc/wp-content/uploads/2026/12/grok-vs-claude-1.webp" alt=""/><p>A Dec 15 <a href="https://aicompared.cc/grok-vs-claude/">Grok vs Claude comparison</a> lines up what each subscription buys: Grok runs $8 Plus to $240 Ultra with usage stated as multiples of Plus (Premium 4x at $36, Super 15x, Ultra 50x) in one shared pool, while Claude runs free to $200 Ultra with 5-hour and weekly limits.</p><p>Claude Max and Ultra include $100 and $200 a month in API credits; Grok lists API access as a perk with no stated credit amount. On API prices, grok-4.7 is $2/$6 per 1M tokens versus Sonnet 5.5 at $2/$10, though tokenizers differ so per-token prices are not directly comparable.</p>]]></description>
+    </item>
+<item>
 <title>Vercel compares coding subscriptions Dec 15: metering, pools and a $30-for-$150 Token Pass</title>
 <link>https://vercel.com/i/ai-coding-subscriptions-compared</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-15-vercel-coding-subscriptions</guid>
