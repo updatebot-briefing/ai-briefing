@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 21:10:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:10:46 GMT</lastBuildDate>
+    
     
     
     
@@ -43,6 +44,13 @@
     
     
     <item>
+      <title>Hacker News top 10 — Wed, Dec 16</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 21:09:00 GMT</pubDate>
+      <description><![CDATA[<p>The top 10 stories on the Hacker News front page on Wednesday, Dec 16, 2026, in front-page order.</p><ol><li><p><strong><a href="https://annas-archive.gl/">The End of Anna's Archive</a></strong> · annas-archive.gl</p><p>The End of Anna's Archive leads HN with 1,117 points</p><p><a href="https://news.ycombinator.com/item?id=50924202">1131 points · 269 comments</a></p></li><li><p><strong><a href="https://www.ownyourphone.org/">Own Your Phone Initiative</a></strong> · ownyourphone.org</p><p>Own Your Phone Initiative pushes phone ownership rights</p><p><a href="https://news.ycombinator.com/item?id=50925154">143 points · 31 comments</a></p></li><li><p><strong><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Gemini Live 1 and Gemini Live Duplex 1</a></strong> · blog.google</p><p>Google unveils Gemini Live 1 and Gemini Live Duplex 1</p><p><a href="https://news.ycombinator.com/item?id=50925298">77 points · 20 comments</a></p></li><li><p><strong><a href="https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/">Tapping Don't Allow did not stop an app from accessing camera in iOS</a></strong> · dbg.re</p><p>iOS bug: tapping Don't Allow didn't stop camera access</p><p><a href="https://news.ycombinator.com/item?id=50924548">131 points · 39 comments</a></p></li><li><p><strong><a href="https://redis.io/blog/security-incident-redis-development-systems-122026/">Redis confirms breach: 8.4 MB of backups from 26 customer databases taken</a></strong> · redis.io</p><p>Redis confirms breach: backups from 26 customer databases taken</p><p><a href="https://news.ycombinator.com/item?id=50923985">111 points · 29 comments</a></p></li><li><p><strong><a href="https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html">Further theorems beyond the 41 dropped by Alpöge–Anon–Claude</a></strong> · math.mit.edu</p><p>Further theorems beyond the 41 dropped by Alpoge-Anon-Claude</p><p><a href="https://news.ycombinator.com/item?id=50924467">68 points · 19 comments</a></p></li><li><p><strong><a href="https://www.fast.ai/posts/2026-12-09-problem-finding/">AI undermines decades of research on effective problem solving</a></strong> · fast.ai</p><p>AI undermines decades of research on effective problem solving</p><p><a href="https://news.ycombinator.com/item?id=50921804">226 points · 98 comments</a></p></li><li><p><strong><a href="https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/">Micron and Apple expand partnership with American-made memory</a></strong> · apple.com</p><p>Micron and Apple expand American-made memory partnership</p><p><a href="https://news.ycombinator.com/item?id=50920167">349 points · 143 comments</a></p></li><li><p><strong><a href="https://github.com/saadkamal/opensky">Opensky – Open-source alternative to OpenAI Skydive</a></strong> · github.com</p><p>Opensky: open-source alternative to OpenAI Skydive</p><p><a href="https://news.ycombinator.com/item?id=50920909">325 points · 93 comments</a></p></li><li><p><strong><a href="https://lists.x.org/archives/xorg-announce/2026-December/003775.html">Xorg-Server 26.1.0</a></strong> · lists.x.org</p><p>Xorg-Server 26.1.0 released</p><p><a href="https://news.ycombinator.com/item?id=50925118">33 points · 3 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Tue, Dec 15</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-15</guid>
