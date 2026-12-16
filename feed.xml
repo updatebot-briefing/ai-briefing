@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 20:57:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:58:32 GMT</lastBuildDate>
             
     
     
@@ -169,7 +169,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI pitches federal AI agency that could inspect and halt labs</title>
+      <link>https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-16-openai-federal-ai-agency</guid>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!_Y-2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe53b6bfc-dfe4-4284-9a36-c27a1541b91c_2172x724.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!_Y-2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe53b6bfc-dfe4-4284-9a36-c27a1541b91c_2172x724.png" alt=""/></p>
+<p>OpenAI CEO Sam Altman and president Greg Brockman pitched Congress and the Trump administration on Dec 15 PT on a <a href="https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control">new federal AI agency</a> for the most powerful systems, paired with an international body for common safety standards.</p><p>The agency would set capability limits with safety checkpoints, inspect development directly or via independent experts, and require developers falling short to fix risks before proceeding. It is a proposal only: no bill, agency home, funding model or covered-system definition yet.</p>]]></description>
+    </item>
+<item>
       <title>Five US states sue frontier AI labs, seeking halt without safety oversight</title>
       <link>https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-16-five-states-sue-frontier-labs</guid>
@@ -685,13 +695,6 @@
       <enclosure url="https://bfl.ai/blog/flux-3-1/hero-collage.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://bfl.ai/blog/flux-3-1/hero-collage.webp" alt=""/></p>
 <p>Black Forest Labs has shipped FLUX 3.1 Image, its new flagship image model, generally available now in Image Studio and through the BFL API. It generates or edits a 1-megapixel picture in about 3 seconds, and up to 16 megapixels (4K) in under 15.</p><p>Two modes share the same features: fast at $0.015 and quality at $0.030 per 1 MP image, with input images included. New tools include mask-based editing, bounding-box placement, multi-reference consistency and in-image text editing. BFL says it ranks above Google's Nano Banana 2.1 in third-party Elo — the lab's own reading, not yet independently verified.</p>]]></description>
-    </item>
-<item>
-      <title>NSA urges immediate move to post-quantum encryption after undisclosed AI discoveries</title>
-      <link>https://www.reuters.com/legal/litigation/why-race-is-protect-encryption-ai-quantum-computers-2026-12-03/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-03-nsa-post-quantum-urgency</guid>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate>
-      <description><![CDATA[<p>On Dec 2 the NSA told operators of national security systems to “immediately accelerate” the move to post-quantum cryptography, saying frontier AI companies had privately disclosed discoveries affecting some cryptographic systems in use today. A joint NSA, White House cyber office and CISA statement added the advances pose no immediate, widespread threat.</p><p>Eight tech companies — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — backed the guidance the same day, urging organizations to adopt NIST post-quantum standards “as soon as possible.” Cloudflare said it will go fully post-quantum by 2027, two years early. Bitcoin fell nearly 14% on Dec 3 as the warnings spread.</p><p>Which algorithms are affected and what was found remain undisclosed — the “AI broke encryption” claims circulating online are unconfirmed.</p>]]></description>
     </item>
 </channel>
 </rss>
