@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 20:59:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:00:10 GMT</lastBuildDate>
             
     
     
@@ -172,7 +172,15 @@
     
     
     
+    
     <item>
+      <title>Google to pay record $1B FTC penalty over Gemini for children</title>
+      <link>https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-16-google-ftc-1b-gemini-children</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Google will pay a record $1 billion to settle FTC charges it turned Gemini and Gemini-powered Search on by default for children under 13 without adequate parental notice or consent, the <a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law">FTC announced Dec 16 PT</a>. It is the largest COPPA penalty ever obtained.</p><p>The proposed order requires an AI-free Search Web mode for parents and schools, parental controls to turn Gemini on or off, and deletion of children's personal information collected through Gemini absent consent.</p>]]></description>
+    </item>
+<item>
       <title>Google releases Gemini Decision 2 at $0.10 per 1M input tokens</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?ref=globalfeed.ai</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-16-gemini-decision-2</guid>
@@ -688,15 +696,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-anthropic-nasdaq-100</guid>
       <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
       <description><![CDATA[<p>Nasdaq announced Anthropic will join the Nasdaq-100 Index before the market opens on Monday, Dec 21, under the index's Fast Entry rules, just weeks after its record $93.5 billion IPO.</p><p>The addition coincides with the annual December reconstitution. JPMorgan estimates index-tracking funds will need to buy roughly $12.7 billion of Anthropic shares; lockups on up to 303 million shares expire Dec 15.</p>]]></description>
-    </item>
-<item>
-      <title>DeepSeek sets rules to withhold its most advanced models' open weights</title>
-      <link>https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-deepseek-open-weight-limits</guid>
-      <pubDate>Fri, 04 Dec 2026 07:13:02 GMT</pubDate>
-      <enclosure url="https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&amp;ssl=1" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&amp;ssl=1" alt=""/></p>
-<p>DeepSeek published an AI Systemic Risk Management Policy Summary on Dec 3, setting conditions for withholding its most advanced models from open-weight release. A three-tier framework covers cyber-offense, chemical and biological risks, harmful manipulation and loss of control.</p><p>Models at or above the frontier in any risk area may not be released openly without a documented margin of safety. DeepSeek says it remains committed to open weights for models that clear the bar.</p>]]></description>
     </item>
 </channel>
 </rss>
