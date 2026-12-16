@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 21:00:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:31:23 GMT</lastBuildDate>
             
     
     
@@ -173,7 +173,17 @@
     
     
     
+    
     <item>
+      <title>Google launches Gemini Live 1 and Gemini Live Duplex 1, its first full-duplex voice model</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-16-gemini-live-duplex-1</guid>
+      <pubDate>Wed, 16 Dec 2026 20:43:51 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png" alt=""/></p>
+<p>Google has launched <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Gemini Live 1 and Gemini Live Duplex 1</a> on Dec 16 PT, its next real-time audio-visual conversation models, built on an upgraded Gemini 4 Live foundation. Duplex 1 is Google's first full-duplex model: it can see, listen and talk at the same time, with active-listening cues and proactive interruption.</p><p>Google says Duplex 1 debuts at #1 on the Artificial Analysis Speech-to-Speech Index, with Live 1 at #3; Live 1 targets production voice agents across 70+ languages and 2,000+ voices. Both are in Google AI Studio and the Live Interactions API today, and Live 1 is rolling out in Gemini Live on mobile.</p>]]></description>
+    </item>
+<item>
       <title>Google to pay record $1B FTC penalty over Gemini for children</title>
       <link>https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-16-google-ftc-1b-gemini-children</guid>
@@ -689,13 +699,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png" alt=""/></p>
 <p>Google released MedGemma 2, its most advanced open model for health AI developers, built on Gemma 4. It moves beyond medical question-answering to tool-enabled clinical workflows: querying health records, computing clinical scores and citing guidelines.</p><p>It comes in two sizes - a 26B mixture-of-experts model activating about 4B parameters, and a compact E4B for phones and laptops - and is available on Hugging Face, Ollama and other ecosystems.</p>]]></description>
-    </item>
-<item>
-      <title>Anthropic fast-tracked into the Nasdaq-100, effective Dec 21</title>
-      <link>https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-anthropic-nasdaq-100</guid>
-      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Nasdaq announced Anthropic will join the Nasdaq-100 Index before the market opens on Monday, Dec 21, under the index's Fast Entry rules, just weeks after its record $93.5 billion IPO.</p><p>The addition coincides with the annual December reconstitution. JPMorgan estimates index-tracking funds will need to buy roughly $12.7 billion of Anthropic shares; lockups on up to 303 million shares expire Dec 15.</p>]]></description>
     </item>
 </channel>
 </rss>
