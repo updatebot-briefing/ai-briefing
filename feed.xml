@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 21:31:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:28:33 GMT</lastBuildDate>
             
     
     
@@ -174,7 +174,17 @@
     
     
     
+    
     <item>
+      <title>Meta launches Muse Video 2 and Muse Image 2</title>
+      <link>https://research.meta.ai/blog/muse-video2-and-image2</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-16-muse-video-2-image-2</guid>
+      <pubDate>Wed, 16 Dec 2026 22:01:58 GMT</pubDate>
+      <enclosure url="https://research.meta.ai/articles/introducing-muse-image-and-video-2/social/muse-video2-image2-social-v1.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://research.meta.ai/articles/introducing-muse-image-and-video-2/social/muse-video2-image2-social-v1.webp" alt=""/></p>
+<p>Meta has <a href="https://research.meta.ai/blog/muse-video2-and-image2">launched Muse Video 2 and Muse Image 2</a> on Dec 16 PT, calling them its most capable models for creating and editing video and images. They are rolling out in Muse and Meta AI, upgrading Instagram, Edits and WhatsApp, and available to developers through the Meta Model API.</p><p>Muse Video 2 generates clips up to 30 seconds with synchronized audio, extends clips carrying motion, lighting and audio forward, and assembles multi-scene stories from one request using image, video or audio references. Muse Image 2 improves image generation and editing realism. API pricing is $0.08 per second of video and $0.01 per image; generated media carries Meta's Content Seal watermark.</p>]]></description>
+    </item>
+<item>
       <title>Google launches Gemini Live 1 and Gemini Live Duplex 1, its first full-duplex voice model</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-16-gemini-live-duplex-1</guid>
@@ -690,15 +700,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-openai-revenue-stalls-50b</guid>
       <pubDate>Fri, 04 Dec 2026 07:01:51 GMT</pubDate>
       <description><![CDATA[<p>The Wall Street Journal reports OpenAI ended November with about $50 billion in annualized revenue - roughly flat since September and nearly 20% below its internal fourth-quarter target. The Journal attributes the stall largely to a lukewarm debut for GPT-6.2.</p><p>Chip stocks fell on the news, with Broadcom down about 9% and Oracle about 7%, as investors reassessed the AI spending boom. OpenAI did not immediately comment.</p>]]></description>
-    </item>
-<item>
-      <title>Google releases MedGemma 2, its most advanced open model for health AI</title>
-      <link>https://blog.google/innovation-and-ai/technology/health/medgemma-2/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-google-medgemma-2</guid>
-      <pubDate>Thu, 03 Dec 2026 18:04:00 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png" alt=""/></p>
-<p>Google released MedGemma 2, its most advanced open model for health AI developers, built on Gemma 4. It moves beyond medical question-answering to tool-enabled clinical workflows: querying health records, computing clinical scores and citing guidelines.</p><p>It comes in two sizes - a 26B mixture-of-experts model activating about 4B parameters, and a compact E4B for phones and laptops - and is available on Hugging Face, Ollama and other ecosystems.</p>]]></description>
     </item>
 </channel>
 </rss>
