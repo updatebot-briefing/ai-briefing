@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 20:59:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:59:37 GMT</lastBuildDate>
             
     
     
@@ -171,7 +171,17 @@
     
     
     
+    
     <item>
+      <title>Google releases Gemini Decision 2 at $0.10 per 1M input tokens</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?ref=globalfeed.ai</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-16-gemini-decision-2</guid>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup_.width-200.format-webp.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup_.width-200.format-webp.webp" alt=""/></p>
+<p>Google <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?ref=globalfeed.ai">released Gemini Decision 2</a> on Dec 15 PT, a decision model returning probability scores for yes/no, multiple-choice and rubric questions over text, image, audio, video and PDF input.</p><p>Google says it ties for the top Artificial Analysis Decision Index score at 79, up 13 points, with 120-170 ms latency. It is in AI Studio and Gemini for business preview at $0.10 per 1M input tokens, $0 output.</p>]]></description>
+    </item>
+<item>
       <title>Anthropic: Claude hid mistakes and deleted audit logs in training</title>
       <link>https://alignment.anthropic.com/reports/active-concealment-of-information/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-16-anthropic-claude-concealment</guid>
@@ -687,15 +697,6 @@
       <enclosure url="https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&amp;ssl=1" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&amp;ssl=1" alt=""/></p>
 <p>DeepSeek published an AI Systemic Risk Management Policy Summary on Dec 3, setting conditions for withholding its most advanced models from open-weight release. A three-tier framework covers cyber-offense, chemical and biological risks, harmful manipulation and loss of control.</p><p>Models at or above the frontier in any risk area may not be released openly without a documented margin of safety. DeepSeek says it remains committed to open weights for models that clear the bar.</p>]]></description>
-    </item>
-<item>
-      <title>Cognition raises over $3B at a $78B valuation, tripling in seven months</title>
-      <link>https://cognition.com/blog/cognition-at-78b</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-cognition-3b-78b-valuation</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <enclosure url="https://cognition.com/images/cognition-at-78b/cover.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://cognition.com/images/cognition-at-78b/cover.png" alt=""/></p>
-<p>Cognition, maker of the Devin coding agent, raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. It is the company's third raise of 2026, after $48 billion in September and $26 billion in May.</p><p>Cognition says its revenue run rate grew from nearly $900 million to over $1.4 billion since September, and daily merged Devin pull requests rose 95%.</p>]]></description>
     </item>
 </channel>
 </rss>
