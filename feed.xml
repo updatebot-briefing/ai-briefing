@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 22:02:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:27:13 GMT</lastBuildDate>
             
     
     
@@ -166,7 +166,17 @@
     
     
     
+    
     <item>
+      <title>Google launches Gemini Titanium, its frontier cybersecurity model</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-16-gemini-titanium</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png" alt=""/></p>
+<p>Google has introduced <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Gemini Titanium</a>, its frontier cybersecurity model, built for end-to-end security-testing workflows across vulnerability discovery, exploitation, penetration testing, patching, reverse engineering, security operations and AI red teaming.</p><p>Google says Titanium scores 92.2% on SEC-bench Pro and 99.2% on SRE-Bench, and that early testers found more than 100 zero-days in 48 hours. Access is limited to vetted partners through the new Fairwind Beacon tier, priced at $6 per million input tokens and $30 per million output tokens.</p>]]></description>
+    </item>
+<item>
       <title>Google launches Lyria 4, its newest music model with song-plan and stem editing</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-15-google-lyria-4</guid>
@@ -684,15 +694,6 @@
       <enclosure url="https://opengraph.githubassets.com/7b32453fe477477318d738f2842556a13d2e613ece786373961fd2dd1c5317c8/anthropics/formal-math" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://opengraph.githubassets.com/7b32453fe477477318d738f2842556a13d2e613ece786373961fd2dd1c5317c8/anthropics/formal-math" alt=""/></p>
 <p>Anthropic published a five-page paper bylined “Claude, Anthropic” claiming a negative answer to the invariant subspace problem on Hilbert space — a question open for decades. The paper constructs a bounded operator on ℓ² whose only closed invariant subspaces are {0} and the whole space.</p><p>The proof was produced Nov 14 by an internal Claude research model, Anthropic says, and comes with a ~3,700-line Lean 4 formalization that passed Lean’s kernel and two external checkers with no gaps. Anthropic researchers say they read and confirmed the argument.</p><p>No journal has reviewed it and no outside mathematician has yet confirmed the result; it also runs against 2023 preprints that claimed the opposite answer. Treat it as a serious claim, not a settled result.</p>]]></description>
-    </item>
-<item>
-      <title>MiniMax launches M4, a 2.74T-parameter flagship model with a 1M-token context</title>
-      <link>https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway</link>
-      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-03-minimax-m4</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/20yZQiIRVIrL4Y5mvQlsTe/3c8935388762292ca142432e205b9b9f/Vercel_x_MiniMax.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/20yZQiIRVIrL4Y5mvQlsTe/3c8935388762292ca142432e205b9b9f/Vercel_x_MiniMax.png" alt=""/></p>
-<p>MiniMax has launched M4, its new flagship multimodal reasoning model, built for long-horizon coding and computer-use agents. The mixture-of-experts model has 2.74 trillion total parameters with 66 billion active per token, and a 1-million-token context window.</p><p>M4 is available now through the <a href="https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway">MiniMax API, M Plan and paid MiniMax Code plans</a>, priced at $0.80 per million input tokens. The open weights are promised but not yet released — MiniMax says they will follow after safety evaluations.</p>]]></description>
     </item>
 </channel>
 </rss>
