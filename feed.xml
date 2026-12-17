@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 20:59:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:59:54 GMT</lastBuildDate>
             
     
     
@@ -178,7 +178,17 @@
     
     
     
+    
     <item>
+      <title>House Democrats unveil AI Bill of Rights with mandatory pre-release review</title>
+      <link>https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-17-house-democrats-ai-bill-of-rights</guid>
+      <pubDate>Thu, 17 Dec 2026 16:25:07 GMT</pubDate>
+      <enclosure url="https://images.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt1aa06b47adbf89c0/6b240e8829b87ca2e6fc57e0/capitol-building-top-us-012425.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://images.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt1aa06b47adbf89c0/6b240e8829b87ca2e6fc57e0/capitol-building-top-us-012425.jpg" alt=""/></p>
+<p>House Democrats released a 10-point <a href="https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress">AI Bill of Rights</a> for the 120th Congress, reported Dec 17 PT, outlining their regulatory agenda as they assume power in January. Speaker-designee Hakeem Jeffries said the House will vote on a resolution containing it early in the session.</p><p>The lead point calls for a mandatory, time-bound federal review before frontier models are deployed, regulation of recursive self-improvement, independent testing and audits, continuous monitoring, and immediate disclosure of serious security incidents. It also covers data centers, worker protections, children, privacy and civil rights. It is a framework, not yet legislation.</p>]]></description>
+    </item>
+<item>
       <title>Ex-OpenAI and Anthropic researchers allege safety rules bent to compete</title>
       <link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-17-former-researchers-sworn-safety</guid>
@@ -696,15 +706,6 @@
       <enclosure url="https://aiweekly.co/sites/default/files/og-cards/alert-26071-1b1660c0a0.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://aiweekly.co/sites/default/files/og-cards/alert-26071-1b1660c0a0.png" alt=""/></p>
 <p>The White House AI task force, chaired by Director of National Intelligence Jay Clayton, set its first firm deadlines for the six labs that signed September's safety accord: internal safety teams and external auditors by Dec 31, and independent board compliance committees by Jan 31.</p><p>The accord remains nonbinding, with no penalties for missing a date, and the definition of the 'critical areas' auditors will monitor is still unresolved. <a href="https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs">Semafor first reported the deadlines</a>; the White House later confirmed the meeting.</p>]]></description>
-    </item>
-<item>
-      <title>King Charles unveils 10 voluntary AI principles with tech leaders</title>
-      <link>https://dailyfoxnews.com/news/99547/king-charles-unveiling-human-centered-ai-principles-with-tech-giants</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-05-dumfries-house-principles</guid>
-      <pubDate>Fri, 04 Dec 2026 13:07:00 GMT</pubDate>
-      <enclosure url="https://dailyfoxnews.com/media/2026/12/1e539b32d4c18cf9177c.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://dailyfoxnews.com/media/2026/12/1e539b32d4c18cf9177c.jpg" alt=""/></p>
-<p>King Charles unveiled the Dumfries House Principles at Buckingham Palace on Dec 4, a 10-point code for AI development drawn up with Nvidia, Google DeepMind, OpenAI, Anthropic and others after a September summit at Dumfries House.</p><p>The principles say AI must serve people and the environment, stay safe, honest and transparent by design, and keep humans accountable for high-stakes decisions. They are voluntary, with no enforcement mechanism.</p>]]></description>
     </item>
 </channel>
 </rss>
