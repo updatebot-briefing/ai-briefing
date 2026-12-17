@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 21:08:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:09:24 GMT</lastBuildDate>
+<item>
+<title>Hermes Mobile hits app stores; v1.0.6 fixes cloud push notifications</title>
+<link>https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-17-hermes-mobile-v1-0-6</guid>
+<pubDate>Wed, 16 Dec 2026 23:03:00 GMT</pubDate>
+<enclosure url="https://opengraph.githubassets.com/582b23c68ead076c66dd6bff9432b30ce729ca6bad8290a695cefe0ed8e41beb/NousResearch/hermes-agent/releases/tag/v1.0.6" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://opengraph.githubassets.com/582b23c68ead076c66dd6bff9432b30ce729ca6bad8290a695cefe0ed8e41beb/NousResearch/hermes-agent/releases/tag/v1.0.6" alt=""/></p>
+<p>Nous Research put <a href="https://raziel.news/en/2026/12/hermes-leaves-the-screen-mobile-app-and-the-patch-that-fixes-notifications/">Hermes Mobile on the App Store and Google Play</a> on Dec 16 for iPhone, iPad and Android. It attaches to the gateway you already run, self-hosted or on Hermes Cloud, rather than creating a separate environment.</p><p>That evening <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6">Hermes Agent v1.0.6</a> fixed mobile push notifications staying disconnected after pairing on Hermes Cloud; retry mobile setup after updating. It also adds desktop crash-recovery notices and inline-image shrinking, across 246 commits since v1.0.5.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot buys tickets in one click; phone calls reach Canada and UK</title>
 <link>https://elonnn.com/news/grok-bot-buys-tickets-phone-calls-canada-uk/</link>
@@ -528,13 +537,6 @@
 <enclosure url="https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1024" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1024" alt=""/></p>
 <p>Amazon and Meta are in talks to let Muse shop on Amazon again, <a href="https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/">Fortune reported</a> on Nov 25, citing people familiar with the discussions. It would reverse the blockade Amazon imposed in September.</p><p>The sticking points are how search results would be presented and how advertising would work — Amazon worries agents could steer shoppers past its sponsored listings. Any deal would reportedly need both CEOs' approval. Neither company has commented.</p>]]></description>
-</item>
-<item>
-<title>Meta's Muse took 51% of AI-agent shopping orders last week</title>
-<link>https://aiweekly.co/alerts/metas-muse-took-51-of-ai-agent-shopping-orders-last-week</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-25-muse-51-percent-orders</guid>
-<pubDate>Wed, 25 Nov 2026 05:06:36 GMT</pubDate>
-<description><![CDATA[<p>Meta's Muse handled 51% of AI-agent shopping orders in the week ending Nov 22, ahead of Grok at 24% and ChatGPT at 22%, according to <a href="https://aiweekly.co/alerts/metas-muse-took-51-of-ai-agent-shopping-orders-last-week">Forter Intelligence data reported by CNBC</a>. Over the past 90 days Muse held 45% of agent orders and 43% of agent spending.</p><p>Muse carries no ads, but Meta says a quarter of its users shop through it, averaging over $200 per purchase, and it plans a small transaction fee. The ranking is single-source: Forter's methodology is not laid out in the piece.</p>]]></description>
 </item>
 </channel>
 </rss>
