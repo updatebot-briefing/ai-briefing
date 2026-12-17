@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 20:59:54 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:00:43 GMT</lastBuildDate>
             
     
     
@@ -179,7 +179,17 @@
     
     
     
+    
     <item>
+      <title>Perplexity releases Hydra 1 Flash, a 321B open-weight research model</title>
+      <link>https://huggingface.co/perplexity-ai/hydra-1-flash</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-17-perplexity-hydra-1-flash</guid>
+      <pubDate>Thu, 17 Dec 2026 04:00:00 GMT</pubDate>
+      <enclosure url="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/perplexity-ai/hydra-1-flash.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/perplexity-ai/hydra-1-flash.png" alt=""/></p>
+<p>Perplexity released <a href="https://huggingface.co/perplexity-ai/hydra-1-flash">Hydra 1 Flash</a> on Dec 16 PT, a 321B-parameter mixture-of-experts model (8 of 288 experts active per token) post-trained from GLM-5.3-Flash with large-scale asynchronous reinforcement learning for single- and multi-agent web research. Weights are MIT-licensed on Hugging Face.</p><p>Perplexity says peer agents share weights, search and run code in a sandbox, and coordinate over a shared message board. On Vals AI's Legal Research Bench v2 it ranks as the top open-weight model as of Dec 16 PT at 55.77% and $0.09 per task, versus 47.60% at $0.23 for the base model; other capability figures are vendor-reported.</p>]]></description>
+    </item>
+<item>
       <title>House Democrats unveil AI Bill of Rights with mandatory pre-release review</title>
       <link>https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-17-house-democrats-ai-bill-of-rights</guid>
@@ -697,15 +707,6 @@
       <enclosure url="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" alt=""/></p>
 <p>OpenAI and Anthropic confirmed on Dec 5 that their researchers separately found weaknesses in some of the cryptography protecting the internet while testing unreleased AI models. The flaws are in the underlying mathematics and have always existed; they pose no immediate threat to the public.</p><p>The labs reported the findings to the U.S. government, which cited them in the <a href="https://www.anthropic.com/news/joint-statement-cryptography">Dec 2 NSA advisory</a> urging faster post-quantum migration. NIST's post-quantum standards are unaffected, and both labs are accelerating their own migration to the first half of 2027.</p>]]></description>
-    </item>
-<item>
-      <title>White House gives six frontier labs until Dec 31 to hire external AI safety auditors</title>
-      <link>https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-05-white-house-safety-audit-deadlines</guid>
-      <pubDate>Fri, 04 Dec 2026 01:59:00 GMT</pubDate>
-      <enclosure url="https://aiweekly.co/sites/default/files/og-cards/alert-26071-1b1660c0a0.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://aiweekly.co/sites/default/files/og-cards/alert-26071-1b1660c0a0.png" alt=""/></p>
-<p>The White House AI task force, chaired by Director of National Intelligence Jay Clayton, set its first firm deadlines for the six labs that signed September's safety accord: internal safety teams and external auditors by Dec 31, and independent board compliance committees by Jan 31.</p><p>The accord remains nonbinding, with no penalties for missing a date, and the definition of the 'critical areas' auditors will monitor is still unresolved. <a href="https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs">Semafor first reported the deadlines</a>; the White House later confirmed the meeting.</p>]]></description>
     </item>
 </channel>
 </rss>
