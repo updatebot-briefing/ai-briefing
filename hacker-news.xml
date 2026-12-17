@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 21:10:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:12:27 GMT</lastBuildDate>
+    
     
     
     
@@ -44,6 +45,14 @@
     
     
     <item>
+      <title>Hacker News top 10 — Thu, Dec 17</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 21:10:17 GMT</pubDate>
+      <enclosure url="https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<img src="https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp" alt="Top story preview"/><p>The top 10 stories on the Hacker News front page on Thursday, Dec 17, 2026, in front-page order.</p><ol><li><p><strong><a href="https://mistral.ai/news/mistral-5/">Mistral 5 Nano and Flash</a></strong> · mistral.ai</p><p>Mistral 5 Nano and Flash models released</p><p><a href="https://news.ycombinator.com/item?id=50940325">486 points · 170 comments</a></p></li><li><p><strong><a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">Bill C-22's passage is a generational mistake</a></strong> · openmedia.org</p><p>Canada Bill C-22 passage called generational mistake</p><p><a href="https://news.ycombinator.com/item?id=50936183">1027 points · 279 comments</a></p></li><li><p><strong><a href="https://opencode.ai/changelog/v2.6.0">Goodbye Electron: Native desktop and web on Rune</a></strong> · opencode.ai</p><p>OpenCode drops Electron for native Rune desktop/web</p><p><a href="https://news.ycombinator.com/item?id=50936753">688 points · 383 comments</a></p></li><li><p><strong><a href="https://www.seroundtable.com/google-search-login-30-results-42783.html">Google Search now forcing login after 30 results</a></strong> · seroundtable.com</p><p>Google Search forcing login after 30 results</p><p><a href="https://news.ycombinator.com/item?id=50928360">109 points · 78 comments</a></p></li><li><p><strong><a href="https://www.anthropic.com/conjectures">Claude Conjectures</a></strong> · anthropic.com</p><p>Anthropic publishes Claude Conjectures page</p><p><a href="https://news.ycombinator.com/item?id=50938868">349 points · 190 comments</a></p></li><li><p><strong><a href="https://thijs.net/posts/epstein-files-unshredded">Unshredding the Epstein Files</a></strong> · thijs.net</p><p>Unshredding the Epstein Files</p><p><a href="https://news.ycombinator.com/item?id=50930817">168 points · 44 comments</a></p></li><li><p><strong><a href="https://www.terra.security/blog/1leak-1password-autofill-leak">1Password autofill leaked name, email and partial card numbers</a></strong> · terra.security</p><p>1Password autofill leaked name, email, partial cards</p><p><a href="https://news.ycombinator.com/item?id=50939439">171 points · 86 comments</a></p></li><li><p><strong><a href="https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides">Superconductivity in high-pressure hydrides confirmed near the ice point</a></strong> · mpic.de</p><p>Superconductivity in high-pressure hydrides near ice point</p><p><a href="https://news.ycombinator.com/item?id=50927911">56 points · 55 comments</a></p></li><li><p><strong><a href="https://nvd.nist.gov/vuln/detail/cve-2026-127227">9.6 CVE in RedHat's Keycloak actively being exploited</a></strong> · nvd.nist.gov</p><p>9.6 CVE in Red Hat Keycloak actively exploited</p><p><a href="https://news.ycombinator.com/item?id=50942394">20 points · 0 comments</a></p></li><li><p><strong><a href="https://mojolang.org/releases/v1.3.0/">Mojo v1.3.0</a></strong> · mojolang.org</p><p>Mojo v1.3.0 released</p><p><a href="https://news.ycombinator.com/item?id=50940786">45 points · 17 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Wed, Dec 16</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-16</guid>
