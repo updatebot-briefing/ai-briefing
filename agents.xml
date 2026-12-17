@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 21:08:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:08:02 GMT</lastBuildDate>
+<item>
+<title>Grok Bot 1.12.1: PR cards, 3D cross-sections, usage-limit cards</title>
+<link>https://grok.com/product/bot/changelog</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-17-grok-bot-1-12-1</guid>
+<pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=7bdcc8a7abd27d21e71c8a6e0f8b1f75589cef0d" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=7bdcc8a7abd27d21e71c8a6e0f8b1f75589cef0d" alt=""/></p>
+<p>SpaceXAI shipped <a href="https://grok.com/product/bot/changelog">Grok Bot 1.12.1</a> on Dec 16, including 1.12.0. Pull-request links now show cards with title, status, repository, author, branches and line changes, and the fullscreen 3D viewer can cut cross-sections along X, Y or Z with comment pins.</p><p>Team members on admin-managed billing see usage cards as they approach each limit, with request-upgrade options. Also new: Slack team-Bot controls, a configurable fullscreen-computer exit shortcut, and an admin Phone calls switch for teams.</p>]]></description>
+</item>
 <item>
 <title>Naver launches Bird personal AI agent in Korea</title>
 <link>https://www.koreajoongangdaily.com/business/navers-bird-enters-koreas-ai-agent-race/13025536</link>
@@ -526,15 +535,6 @@
 <enclosure url="https://x.ai/images/news/introducing-grok-bot-og-2.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://x.ai/images/news/introducing-grok-bot-og-2.png" alt=""/></p>
 <p>SpaceXAI shipped Grok Bot 1.3.0 on Nov 24, a big release led by Slack: Bots can hand work to another Bot and answer back in your Slack DM, wake on a name mention in group DMs, and answer in the main chat instead of always opening a thread.</p><p>Shopping gets restock alerts — a sold-out product card offers Notify me — plus Buy now on single-product cards and product answers spoken aloud on voice calls, with cards sent to chat. Org controls let admins limit members to company domains.</p><p>Read the <a href="https://x.ai/changelog/bot">official changelog</a>.</p>]]></description>
-</item>
-<item>
-<title>Gopuff joins Walmart in letting Meta's Muse AI agent shop for customers</title>
-<link>https://theshelbyreport.com/2026/11/24/gopuff-joins-walmart-in-letting-metas-muse-ai-agent-shop-for-customers/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-24-muse-gopuff</guid>
-<pubDate>Tue, 24 Nov 2026 19:15:26 GMT</pubDate>
-<enclosure url="https://theshelbyreport.com/wp-content/uploads/2026/11/walmart-shop-with-muse-from-meta-lead-e1795546028342.webp" type="image/webp" length="0"/>
-<description><![CDATA[<p><img src="https://theshelbyreport.com/wp-content/uploads/2026/11/walmart-shop-with-muse-from-meta-lead-e1795546028342.webp" alt=""/></p>
-<p>Gopuff has launched a direct connector for Meta Muse, letting the agent shop more than 5,000 groceries and household essentials at the nearest Gopuff, with delivery in as fast as 15 minutes.</p><p>The connector plugs into Gopuff's live inventory, pricing, promotions and delivery times, so Muse can turn a saved Instagram recipe reel into an order or restock staples from remembered brand preferences — showing stock and arrival time and asking for approval before buying.</p><p>Gopuff, which owns its micro-fulfillment centres and delivery network, reports 99.5% order accuracy. New Muse users linking Gopuff get free delivery on their first three orders.</p>]]></description>
 </item>
 </channel>
 </rss>
