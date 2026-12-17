@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 21:08:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:08:50 GMT</lastBuildDate>
+<item>
+<title>Grok Bot buys tickets in one click; phone calls reach Canada and UK</title>
+<link>https://elonnn.com/news/grok-bot-buys-tickets-phone-calls-canada-uk/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-17-grok-bot-tickets-calls</guid>
+<pubDate>Thu, 17 Dec 2026 13:14:03 GMT</pubDate>
+<enclosure url="https://f004.backblazeb2.com/file/blogwriter-media/sites/enn/2984f497f05a0555e266492f7d1c22021d029e0c03cc50453e9fc0fe6296d0f0.webp" type="image/webp" length="0"/>
+<description><![CDATA[<p><img src="https://f004.backblazeb2.com/file/blogwriter-media/sites/enn/2984f497f05a0555e266492f7d1c22021d029e0c03cc50453e9fc0fe6296d0f0.webp" alt=""/></p>
+<p>SpaceXAI announced on Dec 16 that <a href="https://elonnn.com/news/grok-bot-buys-tickets-phone-calls-canada-uk/">Grok Bot can buy tickets in one click</a> for movies, concerts, sports and shows, with nearby listings in chat. Supported sellers and countries were not named.</p><p>A same-day team video says Grok Bot phone calls now reach Canada and the UK as well as the US, with approval before dialing and a live transcript. Ticket checkout in Canada or the UK is not confirmed by the call expansion.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot 1.12.1: PR cards, 3D cross-sections, usage-limit cards</title>
 <link>https://grok.com/product/bot/changelog</link>
@@ -526,15 +535,6 @@
 <guid isPermaLink="false">updatebot-muse-agents-2026-11-25-muse-51-percent-orders</guid>
 <pubDate>Wed, 25 Nov 2026 05:06:36 GMT</pubDate>
 <description><![CDATA[<p>Meta's Muse handled 51% of AI-agent shopping orders in the week ending Nov 22, ahead of Grok at 24% and ChatGPT at 22%, according to <a href="https://aiweekly.co/alerts/metas-muse-took-51-of-ai-agent-shopping-orders-last-week">Forter Intelligence data reported by CNBC</a>. Over the past 90 days Muse held 45% of agent orders and 43% of agent spending.</p><p>Muse carries no ads, but Meta says a quarter of its users shop through it, averaging over $200 per purchase, and it plans a small transaction fee. The ranking is single-source: Forter's methodology is not laid out in the piece.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot 1.3.0: smarter Slack Bots, restock alerts, org controls</title>
-<link>https://x.ai/changelog/bot</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-25-grok-bot-1-3-0</guid>
-<pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
-<enclosure url="https://x.ai/images/news/introducing-grok-bot-og-2.png" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://x.ai/images/news/introducing-grok-bot-og-2.png" alt=""/></p>
-<p>SpaceXAI shipped Grok Bot 1.3.0 on Nov 24, a big release led by Slack: Bots can hand work to another Bot and answer back in your Slack DM, wake on a name mention in group DMs, and answer in the main chat instead of always opening a thread.</p><p>Shopping gets restock alerts — a sold-out product card offers Notify me — plus Buy now on single-product cards and product answers spoken aloud on voice calls, with cards sent to chat. Org controls let admins limit members to company domains.</p><p>Read the <a href="https://x.ai/changelog/bot">official changelog</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
