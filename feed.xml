@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 23:28:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:57:57 GMT</lastBuildDate>
             
     
     
@@ -175,7 +175,17 @@
     
     
     
+    
     <item>
+      <title>Anthropic releases hundreds of Claude biology conjectures, offers $100M to test them</title>
+      <link>https://www.nature.com/articles/d41586-026-04156-y</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-17-anthropic-claude-conjectures</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://media.nature.com/lw767/magazine-assets/d41586-026-04156-y/d41586-026-04156-y_54110522.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://media.nature.com/lw767/magazine-assets/d41586-026-04156-y/d41586-026-04156-y_54110522.jpg" alt=""/></p>
+<p>Anthropic launched <a href="https://www.nature.com/articles/d41586-026-04156-y">Claude Conjectures</a> on Dec 17 PT, an open catalog of several hundred biology claims surfaced by thousands of Claude agents mining public genomic and protein-structure data. Anthropic is offering up to $100 million in grants for outside scientists to test them.</p><p>The entries include possible genetic codes read in eight or 16 letters, natural CRISPR-like gene editors, an overlooked human-brain gene and possible shark smell receptors. Anthropic stresses these are conjectures, not proven findings: a handful have preliminary biochemical support, none is confirmed in a living organism, and some will prove false.</p>]]></description>
+    </item>
+<item>
       <title>Meta launches Muse Video 2 and Muse Image 2</title>
       <link>https://research.meta.ai/blog/muse-video2-and-image2</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-16-muse-video-2-image-2</guid>
@@ -693,13 +703,6 @@
       <enclosure url="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png" alt=""/></p>
 <p>Alibaba's Qwen team released Qwen4-35B-A3B, the first small open-weight model in the Qwen4 family, under Apache 2.0. It is a natively multimodal mixture-of-experts model with 35 billion total parameters, about 3 billion active per token, and a native 1-million-token context window.</p><p>It accepts text, image and video input, and shipped with day-one support in transformers, vLLM, SGLang, llama.cpp and MLX - small enough to run locally on a single GPU.</p>]]></description>
-    </item>
-<item>
-      <title>WSJ: OpenAI's revenue stalls at $50B, nearly 20% below its Q4 target</title>
-      <link>https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-04-openai-revenue-stalls-50b</guid>
-      <pubDate>Fri, 04 Dec 2026 07:01:51 GMT</pubDate>
-      <description><![CDATA[<p>The Wall Street Journal reports OpenAI ended November with about $50 billion in annualized revenue - roughly flat since September and nearly 20% below its internal fourth-quarter target. The Journal attributes the stall largely to a lukewarm debut for GPT-6.2.</p><p>Chip stocks fell on the news, with Broadcom down about 9% and Oracle about 7%, as investors reassessed the AI spending boom. OpenAI did not immediately comment.</p>]]></description>
     </item>
 </channel>
 </rss>
