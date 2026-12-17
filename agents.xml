@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 21:09:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:10:48 GMT</lastBuildDate>
+<item>
+<title>Meta launches Muse in Israel</title>
+<link>https://ainewscove.com/news/19462/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-17-muse-israel</guid>
+<pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://www.unite.ai/wp-content/uploads/2026/12/meta-extends-its-muse-personal-ai-agent-rollout-to-israel.webp" type="image/webp" length="0"/>
+<description><![CDATA[<p><img src="https://www.unite.ai/wp-content/uploads/2026/12/meta-extends-its-muse-personal-ai-agent-rollout-to-israel.webp" alt=""/></p>
+<p>Meta's verified Muse account announced <a href="https://ainewscove.com/news/19462/">Muse availability in Israel</a> on Dec 17, pointing users to muse.ai. It follows the EU on Dec 7 and India on Dec 16 in the current rollout sequence.</p><p>No Israel-specific pricing was announced in the reports. Muse runs in its Secure VM cloud computer, asks approval before sending email or completing purchases, and keeps an audit trail.</p>]]></description>
+</item>
 <item>
 <title>Meta rolls Muse out on AI glasses in US beta</title>
 <link>https://www.pymnts.com/news/wearables/2026/meta-begins-rolling-out-personal-ai-agent-muse-on-glasses/</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://lapaasvoice.com/wp-content/uploads/2026/11/usf73u-1200x675.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://lapaasvoice.com/wp-content/uploads/2026/11/usf73u-1200x675.jpg" alt=""/></p>
 <p>SpaceXAI's Grok Bot team says existing plans now go about 11% further, and automated routines up to 50% further, after weeks of efficiency work — with no price change or new tier. Team member Sam Sokolin <a href="https://lapaasvoice.com/grok-bot-plans-get-11-more-usage-with-up-to-50-extra-for-automated-routines/">announced the gains on X on Nov 26</a>.</p><p>The team cut unneeded model calls for simple repetitive routine runs, so the same allowance covers more work. The figures are the team's own — no independent benchmark yet — and the 50% is a maximum for routines, not a guarantee.</p>]]></description>
-</item>
-<item>
-<title>Musk pitches Grok Bot as a Black Friday deal checker</title>
-<link>https://www.unga.news/reports/black-friday-shoppers-are-handing-their-lists-to-si</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-26-grok-bot-black-friday-deals</guid>
-<pubDate>Thu, 26 Nov 2026 01:29:30 GMT</pubDate>
-<enclosure url="https://www.unga.news/figures/grok-shopping-agents-nov25.png" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://www.unga.news/figures/grok-shopping-agents-nov25.png" alt=""/></p>
-<p>Elon Musk pitched Grok Bot as a Black Friday deal checker on Nov 25, posting that it “can research the best Black Friday deals for you and confirm they’re authentic” — quoting a user’s prompt list for checking whether a sale price is real.</p><p>Checkout data from Forter backs the shopping push: Grok placed 22% of AI-agent orders in the week of Nov 18–24, ahead of ChatGPT checkout’s 18%, with the biggest average basket at $269. Meta’s Muse still leads at 51%.</p><p>Musk’s authenticity claim is a company promise, not a tested result — Forter’s data shows people buying through Grok, not how well it spots fake markdowns. <a href="https://www.unga.news/reports/black-friday-shoppers-are-handing-their-lists-to-si">Read the report</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
