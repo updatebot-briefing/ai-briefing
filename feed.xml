@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 21:02:20 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:02:55 GMT</lastBuildDate>
             
     
     
@@ -184,7 +184,17 @@
     
     
     
+    
     <item>
+      <title>Meta opens Muse Realtime Voice to developers via its Model API</title>
+      <link>https://research.meta.ai/blog/muse-realtime-voice</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-18-meta-muse-realtime-voice-api</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://research.meta.ai/articles/muse-realtime-voice/social/muse-realtime-voice-social-v2.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://research.meta.ai/articles/muse-realtime-voice/social/muse-realtime-voice-social-v2.webp" alt=""/></p>
+<p>Meta <a href="https://research.meta.ai/blog/muse-realtime-voice">opened Muse Realtime Voice to developers</a> on Dec 17 PT through the Meta Model API, LiveKit and Pipecat. The speech-to-speech model already powers voice in Muse; asynchronous delegation lets it keep talking while a text model or your own agent works in the background.</p><p>Meta reports a score of 87 on Artificial Analysis's Speech-to-Speech Index (private evaluation, Muse Ember 1.0 Max backend) at $1.41 per hour of input audio, with more than 200 preset voices and 70+ training languages, 11 extensively verified.</p>]]></description>
+    </item>
+<item>
       <title>Thinking Machines opens Inkling Interaction real-time model preview</title>
       <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-18-thinking-machines-inkling-interaction</guid>
@@ -702,15 +712,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-07-nsa-encryption-research-freeze</guid>
       <pubDate>Mon, 07 Dec 2026 04:54:00 GMT</pubDate>
       <description><![CDATA[<p>The NSA asked Google, OpenAI and Anthropic to stop using AI to hunt for weaknesses in encryption, and all three complied, <a href="https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request">Reuters reported</a> on Dec 6.</p><p>Anthropic had already paused the work in October and Google in November; OpenAI's pause was first reported Nov 30. The agency is weighing curbs including security clearances for AI staff and a first look at major code-breaking discoveries.</p><p>The freeze follows the NSA's Dec 2 warning that frontier AI models found weaknesses in widely used cryptography, and the labs' Dec 5 joint statement backing faster post-quantum migration.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI's matrix preprint hides a 1970s circuit bound nobody flagged, researchers say</title>
-      <link>https://aiweekly.co/alerts/zamir-and-williams-find-openai-proof-hides-1970s-circuit-bound</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-06-openai-matrix-circuit-bound</guid>
-      <pubDate>Sat, 05 Dec 2026 05:07:29 GMT</pubDate>
-      <enclosure url="https://aiweekly.co/sites/default/files/og-cards/alert-26266-ef21bffce8.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://aiweekly.co/sites/default/files/og-cards/alert-26266-ef21bffce8.png" alt=""/></p>
-<p>Two mathematicians reading OpenAI's AI-written preprint on matrix multiplication found a result nobody flagged: a superlinear Boolean-circuit lower bound for element distinctness, the first for a nontrivial problem, open since the early 1970s.</p><p>Or Zamir of Tel Aviv University and Ryan Williams of MIT say the bound falls out of the paper's proof, which OpenAI never highlighted. The preprint is unreviewed, so treat the claim as unverified for now.</p>]]></description>
     </item>
 </channel>
 </rss>
