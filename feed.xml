@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 19:30:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:01:16 GMT</lastBuildDate>
             
     
     
@@ -182,7 +182,17 @@
     
     
     
+    
     <item>
+      <title>Mistral previews Mistral 5 Nano and Flash open-weight models</title>
+      <link>https://mistral.ai/news/mistral-5/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-18-mistral-5-nano-flash</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:06 GMT</pubDate>
+      <enclosure url="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" alt=""/></p>
+<p>Mistral <a href="https://mistral.ai/news/mistral-5/">previewed Mistral 5 Nano and Flash</a> on Dec 17 PT, open-weight models built with Nvidia and the Nemotron Coalition. Nano is 95B parameters with 7B active and runs on a single Hopper GPU; Flash is 422B with 24B active.</p><p>Mistral says Flash scores 40.4 on the Artificial Analysis Intelligence Index, with both models in the top five open-weight models. Preview API pricing is $0.21/$0.60 per million input/output tokens for Flash and half that for Nano, under a modified MIT license.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI launches GPT-Live-1.2 with full-duplex video</title>
       <link>https://openai.com/index/introducing-gpt-live-1-2/</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-18-gpt-live-1-2</guid>
@@ -700,15 +710,6 @@
       <enclosure url="https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/05/2026-12-05T085146Z_1_LYNXMPEMB405Z_RTROPTP_3_BRITAIN-SECURITY-MI6.JPG" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/05/2026-12-05T085146Z_1_LYNXMPEMB405Z_RTROPTP_3_BRITAIN-SECURITY-MI6.JPG" alt=""/></p>
 <p>MI6 chief Blaise Metreweli warned at the Doha Forum on Dec 5 that AI poses "potentially catastrophic risks," saying it could speed up chemical, biological and autonomous weapons and attacks on critical infrastructure and the cryptography underpinning society.</p><p>She called for pre-release safety testing like aviation and medicine, and for crisis hotlines, incident reporting and shared testing with China, arguing humans — not algorithms — must stay in control. Britain will use its 2027 G20 presidency to push a global AI-for-good agreement.</p>]]></description>
-    </item>
-<item>
-      <title>Google DeepMind publishes ~28,000 AI-generated Lean 4 formalizations of math and CS papers</title>
-      <link>https://github.com/google-deepmind/formal-papers</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-06-deepmind-formal-papers</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://opengraph.githubassets.com/cb6379ec89477cb9f43dc3a42bf1c48de84bd9b8f1c290a48e2e9a2dcecce2d9/google-deepmind/formal-papers" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://opengraph.githubassets.com/cb6379ec89477cb9f43dc3a42bf1c48de84bd9b8f1c290a48e2e9a2dcecce2d9/google-deepmind/formal-papers" alt=""/></p>
-<p>Google DeepMind has quietly published Formal Papers, an open collection of about 27,940 Lean 4 formalizations of math and computer science papers, generated autonomously by AI — mostly Gemini 4 — and shared on <a href="https://github.com/google-deepmind/formal-papers">GitHub</a> with no blog post.</p><p>Every proof is checked by the Lean kernel with no unfinished steps, but DeepMind warns to expect mistakes: statements can still misstate the papers, and 1,109 entries flag supposedly refuted results that the README says should not be read as claims of errors.</p>]]></description>
     </item>
 </channel>
 </rss>
