@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 21:01:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:02:20 GMT</lastBuildDate>
             
     
     
@@ -183,7 +183,17 @@
     
     
     
+    
     <item>
+      <title>Thinking Machines opens Inkling Interaction real-time model preview</title>
+      <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-18-thinking-machines-inkling-interaction</guid>
+      <pubDate>Fri, 18 Dec 2026 01:32:25 GMT</pubDate>
+      <enclosure url="https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800" alt=""/></p>
+<p>Thinking Machines Lab released a limited preview of <a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/">Inkling Interaction</a> on Dec 17 PT, a voice, video and screen-sharing model that listens and responds at the same time and hands harder tasks to background agents while conversation continues.</p><p>The roughly 410B-parameter model is in a free US web demo (six minutes, up to 15 times a day); developers join an API waitlist. By the company's benchmarks it scores 86.9 on a speech-to-speech index, narrowly ahead of Gemini 4 Live at 86.6.</p>]]></description>
+    </item>
+<item>
       <title>Mistral previews Mistral 5 Nano and Flash open-weight models</title>
       <link>https://mistral.ai/news/mistral-5/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-18-mistral-5-nano-flash</guid>
@@ -701,15 +711,6 @@
       <enclosure url="https://aiweekly.co/sites/default/files/og-cards/alert-26266-ef21bffce8.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://aiweekly.co/sites/default/files/og-cards/alert-26266-ef21bffce8.png" alt=""/></p>
 <p>Two mathematicians reading OpenAI's AI-written preprint on matrix multiplication found a result nobody flagged: a superlinear Boolean-circuit lower bound for element distinctness, the first for a nontrivial problem, open since the early 1970s.</p><p>Or Zamir of Tel Aviv University and Ryan Williams of MIT say the bound falls out of the paper's proof, which OpenAI never highlighted. The preprint is unreviewed, so treat the claim as unverified for now.</p>]]></description>
-    </item>
-<item>
-      <title>MI6 chief warns of 'potentially catastrophic' AI risks, urges crisis hotlines with China</title>
-      <link>https://wtbx.com/2026/12/05/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-06-mi6-chief-ai-warning-doha</guid>
-      <pubDate>Sat, 05 Dec 2026 08:51:46 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/05/2026-12-05T085146Z_1_LYNXMPEMB405Z_RTROPTP_3_BRITAIN-SECURITY-MI6.JPG" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/05/2026-12-05T085146Z_1_LYNXMPEMB405Z_RTROPTP_3_BRITAIN-SECURITY-MI6.JPG" alt=""/></p>
-<p>MI6 chief Blaise Metreweli warned at the Doha Forum on Dec 5 that AI poses "potentially catastrophic risks," saying it could speed up chemical, biological and autonomous weapons and attacks on critical infrastructure and the cryptography underpinning society.</p><p>She called for pre-release safety testing like aviation and medicine, and for crisis hotlines, incident reporting and shared testing with China, arguing humans — not algorithms — must stay in control. Britain will use its 2027 G20 presidency to push a global AI-for-good agreement.</p>]]></description>
     </item>
 </channel>
 </rss>
