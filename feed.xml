@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 19:30:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:30:49 GMT</lastBuildDate>
             
     
     
@@ -181,7 +181,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI launches GPT-Live-1.2 with full-duplex video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2/</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-18-gpt-live-1-2</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" alt=""/></p>
+<p>OpenAI has launched <a href="https://openai.com/index/introducing-gpt-live-1-2/">GPT-Live-1.2</a>, its newest voice model with native full-duplex video, so ChatGPT can listen, speak and see at the same time. It is now the default voice model for Plus, Pro, Business and Enterprise users, with live video and screen sharing on iOS and Android; Free and Go users get GPT-Live-1.2 Quip.</p><p>The model also powers voice in Codex and calls with Dots, adds 15 new voices (41 total across 11 languages), and is available to developers in the OpenAI API with full-duplex video.</p>]]></description>
+    </item>
+<item>
       <title>Google launches Gemini Helium, replacing Hydrogen as its fast model</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-18-gemini-helium</guid>
@@ -699,15 +709,6 @@
       <enclosure url="https://opengraph.githubassets.com/cb6379ec89477cb9f43dc3a42bf1c48de84bd9b8f1c290a48e2e9a2dcecce2d9/google-deepmind/formal-papers" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://opengraph.githubassets.com/cb6379ec89477cb9f43dc3a42bf1c48de84bd9b8f1c290a48e2e9a2dcecce2d9/google-deepmind/formal-papers" alt=""/></p>
 <p>Google DeepMind has quietly published Formal Papers, an open collection of about 27,940 Lean 4 formalizations of math and computer science papers, generated autonomously by AI — mostly Gemini 4 — and shared on <a href="https://github.com/google-deepmind/formal-papers">GitHub</a> with no blog post.</p><p>Every proof is checked by the Lean kernel with no unfinished steps, but DeepMind warns to expect mistakes: statements can still misstate the papers, and 1,109 entries flag supposedly refuted results that the README says should not be read as claims of errors.</p>]]></description>
-    </item>
-<item>
-      <title>Sao Paulo court fines Google R$2M over AI fake doctors on YouTube</title>
-      <link>https://i10x.ai/news/brazil-court-google-youtube-ai-fake-doctors-r2-million-labels</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-06-brazil-google-fake-ai-doctors</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://i10x.ai/news/wp-content/uploads/2026/12/brazil-youtube-ai-fake-doctors-title.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://i10x.ai/news/wp-content/uploads/2026/12/brazil-youtube-ai-fake-doctors-title.webp" alt=""/></p>
-<p>A Sao Paulo court has ordered Google to pay R$2 million (about $350,000) in collective damages because YouTube kept 14 channels online in which AI-generated "doctors" promoted miracle cures to older viewers, even after Brazil's government flagged them.</p><p>The judgment, signed Nov 25 and made public this week, says AI labels and demonetization were not enough — the 108 flagged URLs must stay down and clones must be suspended on notice. Google can appeal; the court refused to order platform-wide AI detection.</p>]]></description>
     </item>
 </channel>
 </rss>
