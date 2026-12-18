@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 21:02:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:03:45 GMT</lastBuildDate>
             
     
     
@@ -185,7 +185,17 @@
     
     
     
+    
     <item>
+      <title>FTC and DOJ say AI reverse acquihires need merger filings</title>
+      <link>https://www.foley.com/insights/publications/2026/12/ftc-and-doj-clarify-when-reverse-acquihires-are-reportable-under-the-hsr-act/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-18-ftc-doj-reverse-acquihires</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://www.foley.com/wp-content/uploads/2025/02/Intellectual-Property.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.foley.com/wp-content/uploads/2025/02/Intellectual-Property.jpg" alt=""/></p>
+<p>The FTC and DOJ issued a joint policy statement on Dec 17 PT saying <a href="https://www.foley.com/insights/publications/2026/12/ftc-and-doj-clarify-when-reverse-acquihires-are-reportable-under-the-hsr-act/">reverse acquihires</a> — licensing a startup's technology and hiring its key people without buying it — will ordinarily be treated as asset acquisitions under the Hart-Scott-Rodino Act.</p><p>Deals with both a technology transfer and a key-talent transfer must file premerger notification and observe the waiting period if size thresholds are met, counting all consideration. Guidance applies across industries, effective immediately.</p>]]></description>
+    </item>
+<item>
       <title>Meta opens Muse Realtime Voice to developers via its Model API</title>
       <link>https://research.meta.ai/blog/muse-realtime-voice</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-18-meta-muse-realtime-voice-api</guid>
@@ -705,13 +715,6 @@
       <enclosure url="https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?w=1024" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?w=1024" alt=""/></p>
 <p>The New York Times filed suit against SpaceXAI on Monday evening, Dec 7 PT, alleging Grok was trained on copyrighted Times works, <a href="https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/">TechCrunch reported</a> Dec 8. The complaint says chatbots' news-like services depend on copying original human journalism.</p><p>The Times already has similar cases against OpenAI, Microsoft and Perplexity. SpaceXAI had not yet addressed the lawsuit when TechCrunch published. These are allegations, not findings.</p>]]></description>
-    </item>
-<item>
-      <title>NSA asked Google, OpenAI and Anthropic to freeze AI encryption research</title>
-      <link>https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-07-nsa-encryption-research-freeze</guid>
-      <pubDate>Mon, 07 Dec 2026 04:54:00 GMT</pubDate>
-      <description><![CDATA[<p>The NSA asked Google, OpenAI and Anthropic to stop using AI to hunt for weaknesses in encryption, and all three complied, <a href="https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request">Reuters reported</a> on Dec 6.</p><p>Anthropic had already paused the work in October and Google in November; OpenAI's pause was first reported Nov 30. The agency is weighing curbs including security clearances for AI staff and a first look at major code-breaking discoveries.</p><p>The freeze follows the NSA's Dec 2 warning that frontier AI models found weaknesses in widely used cryptography, and the labs' Dec 5 joint statement backing faster post-quantum migration.</p>]]></description>
     </item>
 </channel>
 </rss>
