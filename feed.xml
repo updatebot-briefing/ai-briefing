@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 21:00:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:30:15 GMT</lastBuildDate>
             
     
     
@@ -180,7 +180,17 @@
     
     
     
+    
     <item>
+      <title>Google launches Gemini Helium, replacing Hydrogen as its fast model</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-18-gemini-helium</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png" alt=""/></p>
+<p>Google has launched <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium</a>, a new model built for speed, efficiency and high-volume tasks, replacing Gemini Hydrogen just over a month after its debut. It is rolling out today in the Gemini API, Google AI Studio, Antigravity, Gemini for business and the Gemini app, and to AI Pro and Ultra subscribers in Search AI Mode.</p><p>Google says Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens, with a 1 million-token context window at $1.50 per million input tokens and $7.50 per million output tokens.</p>]]></description>
+    </item>
+<item>
       <title>Perplexity releases Hydra 1 Flash, a 321B open-weight research model</title>
       <link>https://huggingface.co/perplexity-ai/hydra-1-flash</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-17-perplexity-hydra-1-flash</guid>
@@ -698,15 +708,6 @@
       <enclosure url="https://i10x.ai/news/wp-content/uploads/2026/12/brazil-youtube-ai-fake-doctors-title.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://i10x.ai/news/wp-content/uploads/2026/12/brazil-youtube-ai-fake-doctors-title.webp" alt=""/></p>
 <p>A Sao Paulo court has ordered Google to pay R$2 million (about $350,000) in collective damages because YouTube kept 14 channels online in which AI-generated "doctors" promoted miracle cures to older viewers, even after Brazil's government flagged them.</p><p>The judgment, signed Nov 25 and made public this week, says AI labels and demonetization were not enough — the 108 flagged URLs must stay down and clones must be suspended on notice. Google can appeal; the court refused to order platform-wide AI detection.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI and Anthropic confirm AI found weaknesses in internet cryptography</title>
-      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-05-openai-anthropic-crypto-weaknesses</guid>
-      <pubDate>Sat, 05 Dec 2026 18:12:00 GMT</pubDate>
-      <enclosure url="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" alt=""/></p>
-<p>OpenAI and Anthropic confirmed on Dec 5 that their researchers separately found weaknesses in some of the cryptography protecting the internet while testing unreleased AI models. The flaws are in the underlying mathematics and have always existed; they pose no immediate threat to the public.</p><p>The labs reported the findings to the U.S. government, which cited them in the <a href="https://www.anthropic.com/news/joint-statement-cryptography">Dec 2 NSA advisory</a> urging faster post-quantum migration. NIST's post-quantum standards are unaffected, and both labs are accelerating their own migration to the first half of 2027.</p>]]></description>
     </item>
 </channel>
 </rss>
