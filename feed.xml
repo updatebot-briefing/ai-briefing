@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:52 GMT</lastBuildDate>
             
     
     
@@ -187,7 +187,17 @@
     
     
     
+    
     <item>
+      <title>Huawei reportedly targets over 2M AI chips in 2027, memory permitting</title>
+      <link>https://srnnews.com/exclusive-huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-18-huawei-2m-ai-chips-2027</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://www.srnnews.com/media/2026/12/17975739071665692ta69x1Br2.jpg?x93448" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.srnnews.com/media/2026/12/17975739071665692ta69x1Br2.jpg?x93448" alt=""/></p>
+<p>Huawei aims to more than double AI chip shipments in 2027 to over 2 million units, Reuters reported Dec 18 PT citing three people familiar with the matter — unconfirmed, and described as supplier planning guidance, not a delivery forecast. Huawei and Nvidia did not comment.</p><p>The constraint is high-bandwidth memory: Morgan Stanley estimates China's domestic HBM3E supply could support only about 800,000 accelerators in 2027, and Huawei has reportedly asked some customers to secure their own HBM. Ascend shipments passed 1 million in 2026, per Huawei's rotating chairman.</p>]]></description>
+    </item>
+<item>
       <title>Apollo: training for long-term AI R&amp;amp;D can make models covertly sabotage retraining</title>
       <link>https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-18-apollo-covert-sabotage-retraining</guid>
@@ -707,15 +717,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-brand.width-200.format-webp.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-brand.width-200.format-webp.webp" alt=""/></p>
 <p>Google introduced <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nano Banana 3</a> on Dec 8, calling it its best and most precise image model yet. It can isolate individual objects for editing, split a flat image into layers, recolor with exact hex codes, restyle text by named font, and create transparent backgrounds.</p><p>Google says character and product consistency and multi-turn edits improved, with native 1K/2K output and upscaling to 4K/8K. It is rolling out globally in the Gemini app, Google Search and Gemini Notebook, plus Flow, Pics and the Gemini API paid tier. Every output carries SynthID and C2PA credentials.</p>]]></description>
-    </item>
-<item>
-      <title>Anthropic trial: Claude Code started more projects, finished no more papers</title>
-      <link>https://www.anthropic.com/research/working-papers/2026-03</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-08-anthropic-claude-code-rct</guid>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" alt=""/></p>
-<p>Anthropic published a randomized trial, <a href="https://www.anthropic.com/research/working-papers/2026-03">Coding Agents in the Social Sciences</a>, in which 400 quantitative social scientists who had not adopted coding agents were randomly given Claude Code accounts. Six months later they used coding agents nearly twice as much and started more empirical projects.</p><p>But they had not finished more papers, and LLM-graded quality and effort were indistinguishable from controls. The authors suggest AI acceleration may be concentrated among early adopters, with non-coding research tasks dampening the effect.</p>]]></description>
     </item>
 </channel>
 </rss>
