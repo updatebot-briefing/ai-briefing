@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 21:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:20:24 GMT</lastBuildDate>
+    
     
     
     
@@ -45,6 +46,13 @@
     
     
     <item>
+      <title>Hacker News top 10 — Fri, Dec 18</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 21:10:12 GMT</pubDate>
+      <description><![CDATA[<p>The top 10 stories on the Hacker News front page on Friday, Dec 18, 2026, in front-page order.</p><ol><li><p><strong><a href="https://project-elyx.github.io/ATor/">Anna's Archive Torrent Swarm Triage</a></strong> · project-elyx.github.io</p><p>Anna's Archive torrent swarm triage tool</p><p><a href="https://news.ycombinator.com/item?id=50955002">573 points · 189 comments</a></p></li><li><p><strong><a href="https://github.com/V3sr/chonk.cpp">Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)</a></strong> · github.com</p><p>Show HN: 107.9 tok/s Mistral 5 Nano on one RTX 3090</p><p><a href="https://news.ycombinator.com/item?id=50956530">59 points · 15 comments</a></p></li><li><p><strong><a href="https://github.com/emberian/swarmholler">Swarmholler: Search Anna's Archive and other book and paper catalogs offline</a></strong> · github.com</p><p>Swarmholler: offline Anna's Archive/catalog search</p><p><a href="https://news.ycombinator.com/item?id=50954980">111 points · 7 comments</a></p></li><li><p><strong><a href="https://openai.com/index/introducing-gpt-live-1-2/">GPT‑Live‑1.2 with full-duplex video</a></strong> · openai.com</p><p>OpenAI GPT-Live-1.2 with full-duplex video</p><p><a href="https://news.ycombinator.com/item?id=50953208">330 points · 149 comments</a></p></li><li><p><strong><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium</a></strong> · blog.google</p><p>Google introduces Gemini Helium</p><p><a href="https://news.ycombinator.com/item?id=50953587">469 points · 403 comments</a></p></li><li><p><strong><a href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims">British tax agency was hacked and never told 8.5M people their data was stolen</a></strong> · therecord.media</p><p>British tax agency hacked; 8.5M people not told</p><p><a href="https://news.ycombinator.com/item?id=50955223">215 points · 42 comments</a></p></li><li><p><strong><a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/">Run Gemma 4 faster on desktop with new LiteRT accelerators</a></strong> · developers.googleblog.com</p><p>Run Gemma 4 faster on desktop with LiteRT</p><p><a href="https://news.ycombinator.com/item?id=50952346">119 points · 34 comments</a></p></li><li><p><strong><a href="https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959">The Future of Libjpeg-Turbo</a></strong> · github.com</p><p>The future of Libjpeg-Turbo</p><p><a href="https://news.ycombinator.com/item?id=50951802">194 points · 97 comments</a></p></li><li><p><strong><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive">M 7.1 – East of Hokkaido, Japan</a></strong> · earthquake.usgs.gov</p><p>M 7.1 earthquake east of Hokkaido, Japan</p><p><a href="https://news.ycombinator.com/item?id=50955630">118 points · 22 comments</a></p></li><li><p><strong><a href="https://meet.hn">The Hacker News community in your city</a></strong> · meet.hn</p><p>The Hacker News community in your city (meet.hn)</p><p><a href="https://news.ycombinator.com/item?id=50947153">794 points · 264 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Thu, Dec 17</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-17</guid>
