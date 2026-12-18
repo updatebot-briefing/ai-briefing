@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 21:11:37 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:19:49 GMT</lastBuildDate>
+    
     
     
     
@@ -36,6 +37,13 @@
     
     
     <item>
+<title>Which agent is worth paying for Dec 17: Dots, Duet, Grok Bot, Muse, Gemini</title>
+<link>https://whichaitopay.com/guides/which-ai-agent-to-pay-for</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-18-agents-worth-paying-for</guid>
+<pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+<description><![CDATA[<p>A comparison <a href="https://whichaitopay.com/guides/which-ai-agent-to-pay-for">updated Dec 17</a> lines up the always-on agents by cheapest plan and how usage counts. Dots come with ChatGPT Plus ($20, temporarily raised daily limit), Duet with Claude Pro ($20), Grok Bot with Premium ($30, shared weekly pool), Muse free or Power $20 (500M tokens a week), and Gemini agent business-only from $20 a seat.</p><p>New Dec 17: Duet on Team plans, plus $500 a week in Duet credit for eligible users through Jan 8, 2027, used before plan limits and expiring weekly. No agent price changed.</p>]]></description>
+    </item>
+<item>
 <title>AI Subscription Index Dec 17: Google AI Ultra 139, ChatGPT Pro best on GPT-6.1 Sol</title>
 <link>https://www.habibicode.org/articles/ai-subscription-index</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-17-subscription-index-update</guid>
