@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 21:18:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:19:00 GMT</lastBuildDate>
+<item>
+<title>Claude Duet turns on by default for Team plans, with no audit logs</title>
+<link>https://www.beri.net/article/claude-duet-out-of-research-preview-team-plans-default-on-december-17-keep-disabled-enterprise-private-beta-eea-uk-excluded-usage-limits-owner-checklist</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-18-claude-duet-team-default-on</guid>
+<pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://www.beri.net/images/newsletters/claude-duet-out-of-research-preview-team-plans-default-on-december-17-keep-disabled-enterprise-private-beta-eea-uk-excluded-usage-limits-owner-checklist.webp" type="image/webp" length="0"/>
+<description><![CDATA[<p><img src="https://www.beri.net/images/newsletters/claude-duet-out-of-research-preview-team-plans-default-on-december-17-keep-disabled-enterprise-private-beta-eea-uk-excluded-usage-limits-owner-checklist.webp" alt=""/></p>
+<p>Claude Duet, Anthropic's proactive agent on its own cloud computer, <a href="https://www.beri.net/article/claude-duet-out-of-research-preview-team-plans-default-on-december-17-keep-disabled-enterprise-private-beta-eea-uk-excluded-usage-limits-owner-checklist">turned on Dec 17 for Team organizations</a> in supported countries unless an owner chose Keep disabled. Some orgs with network egress off or trusted devices on were not auto-enabled.</p><p>Duet costs no extra license fee but shares plan usage; proactive work counts toward the weekly limit, not the five-hour limit. Team plans lack audit logs, which remain Enterprise-only.</p>]]></description>
+</item>
 <item>
 <title>Meta opens Muse Realtime Voice to developers at $0.02 a minute</title>
 <link>https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://brandcommasia.com/wp-content/uploads/2026/11/image-14.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://brandcommasia.com/wp-content/uploads/2026/11/image-14.jpg" alt=""/></p>
 <p>AWS launched a desktop app for Amazon Quick on Nov 27, its always-on workplace assistant that lives on your laptop, reads local files and calendar, and works across apps instead of inside one vendor’s walled garden.</p><p>Quick runs continuously in the background, surfacing what needs attention before meetings, and adds new connectors for Google Workspace, Zoom and Microsoft 365, plus custom-app building in preview. Amazon says large customers including 3M, BMW and the NFL already use it. Read the <a href="https://brandcommasia.com/aws-launches-amazon-quick-desktop-ai-assistant/">launch post</a>.</p>]]></description>
-</item>
-<item>
-<title>Meta's Muse hits a wall as retailers push back on AI shopping agents</title>
-<link>https://cryptobriefing.com/meta-muse-ai-shopping-agents-struggle/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-28-muse-retailer-pushback</guid>
-<pubDate>Sat, 28 Nov 2026 00:06:02 GMT</pubDate>
-<enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/11/27190557/library-meta-s-muse-hits-a-wall-as-retailers-push-back-on-ai-sho-800x450.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/11/27190557/library-meta-s-muse-hits-a-wall-as-retailers-push-back-on-ai-sho-800x450.jpg" alt=""/></p>
-<p>Meta’s Muse has 10 million-plus users, but blocked websites and failed orders are exposing the limits of autonomous shopping, <a href="https://cryptobriefing.com/meta-muse-ai-shopping-agents-struggle/">Crypto Briefing reports</a>.</p><p>A Jefferies analysis found a third of leading US shopping sites block agents like Muse outright and another third restrict them; Visa’s testing found agents fail about 43% of attempted tasks, mostly on stock and availability mismatches. Meta is steering Muse toward willing retailers — Walmart, Target and Best Buy — instead of forcing its way onto every site.</p>]]></description>
 </item>
 </channel>
 </rss>
