@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 21:19:49 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 21:51:07 GMT</lastBuildDate>
+    
     
     
     
@@ -37,6 +38,14 @@
     
     
     <item>
+<title>SemiAnalysis: $200 AI plans worth about 52x in API value; Google AI Ultra Helium at $10,416 a month</title>
+<link>https://developerscodex.com/google-ai-ultra-usage-limits/</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-19-semianalysis-200-plans-52x</guid>
+<pubDate>Fri, 18 Dec 2026 22:31:41 GMT</pubDate>
+<enclosure url="https://developerscodex.com/images/posts/google-ai-ultra-usage-limits-social.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<img src="https://developerscodex.com/images/posts/google-ai-ultra-usage-limits-social.jpg" alt=""/><p>After Google added Gemini Helium to Antigravity on Dec 18, SemiAnalysis put Google AI Ultra's monthly Helium usage at $10,416 at API list prices, about 52 times the $199.99 subscription, <a href="https://developerscodex.com/google-ai-ultra-usage-limits/">Developers Codex reports</a>. That implies about $520.80 for AI Pro and $2,604 for Ultra 5x under the same workload.</p><p>Google publishes relative allowances, not an absolute Helium token count, so the dollar figure is SemiAnalysis's estimate from its own workload mix, not an official number.</p>]]></description>
+    </item>
+<item>
 <title>Which agent is worth paying for Dec 17: Dots, Duet, Grok Bot, Muse, Gemini</title>
 <link>https://whichaitopay.com/guides/which-ai-agent-to-pay-for</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-18-agents-worth-paying-for</guid>
