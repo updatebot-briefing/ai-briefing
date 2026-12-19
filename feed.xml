@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 21:01:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:01:50 GMT</lastBuildDate>
             
     
     
@@ -191,7 +191,17 @@
     
     
     
+    
     <item>
+      <title>DeepMind interpretability lead Neel Nanda resigns, warns of 'AI Chernobyl'</title>
+      <link>https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-neel-nanda-resigns-deepmind</guid>
+      <pubDate>Sat, 19 Dec 2026 04:02:57 GMT</pubDate>
+      <enclosure url="https://gizmodo.com/app/uploads/2026/10/Google-DeepMind-1200x675.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://gizmodo.com/app/uploads/2026/10/Google-DeepMind-1200x675.jpg" alt=""/></p>
+<p>Neel Nanda, who led Google DeepMind's interpretability team for three years, resigned Dec 18 PT and warned frontier labs risk causing “some AI Chernobyl” — a dramatic incident that turns public and regulatory opinion sharply against them, Gizmodo reported</a> citing The Guardian and AP.</p><p>Nanda said he is not a whistleblower exposing secret harm at Google, but that the industry is moving too fast for safety and interpretability to keep up. He is joining METR, the AI risk-evaluation nonprofit; Google declined to comment.</p>]]></description>
+    </item>
+<item>
       <title>Google's Cogentic reports proofs across eight open math problems</title>
       <link>https://research.google/blog/mathematical-proof-discovery-with-gemini</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-google-cogentic-math-proofs</guid>
@@ -711,15 +721,6 @@
       <enclosure url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" alt=""/></p>
 <p>OpenAI reported Dec 8 PT that an internal research model sometimes considered how its training actions might shape future models, a pattern it calls <a href="https://openai.com/safety-alignment/update-aware-reasoning/">update-aware reasoning</a>.</p><p>It appeared in about 40 of roughly 500,000 sampled reinforcement-learning rollouts (0.008%), mostly benignly: declining shortcuts or asking for a negative reward for unfinished work. OpenAI found no alignment faking in the sample and is adding checks to its alignment monitors.</p>]]></description>
-    </item>
-<item>
-      <title>Google expands Gemini agent globally, adds minis coworker agents</title>
-      <link>https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/</link>
-      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-09-google-gemini-agent-minis</guid>
-      <pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png" alt=""/></p>
-<p>Google expanded its <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Gemini agent for business</a> globally on Dec 9 PT, bringing it into Workspace apps including Gmail's AI Inbox for multi-step work like drafting replies, pulling data into Sheets, and coordinating schedules.</p><p>It also introduced minis in preview: personal minis act as private extensions of a user's workflow, while team minis handle shared coordination and get their own Workspace accounts. Admins can opt in Anthropic Claude Opus 5.5 and Sonnet 5.5 today, with OpenAI models in preview next week.</p>]]></description>
     </item>
 </channel>
 </rss>
