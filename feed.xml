@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 21:03:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:03:59 GMT</lastBuildDate>
             
     
     
@@ -194,7 +194,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI: researchers identified agents' key research decisions 51% of the time</title>
+      <link>https://openai.com/index/human-oversight-of-ai-research/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-openai-human-oversight-ai-research</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
+<p>OpenAI <a href="https://openai.com/index/human-oversight-of-ai-research/">published Dec 18 PT</a> measurements of human oversight of agent-mediated research. Excluding bulk workflows, research design decisions made by Codex rose 16x from April to November, against an 8x rise in traffic; 20% of research-staff conversations contained at least one.</p><p>Asked what their agent had done, researchers correctly identified decisions they rated most important 51% of the time, versus a 33% random baseline, and Codex disclosed just under half of its design decisions in final answers. OpenAI frames this as a baseline for tracking oversight as agents scale.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI models hit 97% of roofline on Etched silicon in 28 hours</title>
       <link>https://openai.com/index/faster-inference-with-etched/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-openai-etched-kernel-roofline</guid>
@@ -712,15 +722,6 @@
       <enclosure url="https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg" alt=""/></p>
 <p>University of Toronto PhD student Nolan Koblischke described on Dec 8 PT how Claude Fable 5.2 found a bright <a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">dwarf planet candidate</a> in public telescope archives in just under five hours, after he asked it to look for Planet 9.</p><p>Claude wrote its own shift-and-stack software and recovered the object in TESS, ZTF and Pan-STARRS images. Estimated at 700-900 km across, it is the same object an MIT team found independently; it remains a candidate, not a confirmed dwarf planet.</p>]]></description>
-    </item>
-<item>
-      <title>Anthropic bars Claude from developing cryptography-breaking methods</title>
-      <link>https://claude.com/changelog/cyber-safeguards-cryptanalysis</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-09-anthropic-bars-claude-cryptanalysis</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&amp;h=1260&amp;fit=crop" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&amp;h=1260&amp;fit=crop" alt=""/></p>
-<p>Anthropic updated its Usage Policy on Dec 8 PT to prohibit using Claude to develop novel or improved methods to <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">break widely used cryptography</a> or solve the math its security relies on.</p><p>New safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2, apply to all customers including the Cyber Verification Program, and should affect under 0.006% of Opus sessions. Anthropic says adding encryption or fixing bugs in crypto code remains allowed, but some legitimate math may be blocked.</p>]]></description>
     </item>
 </channel>
 </rss>
