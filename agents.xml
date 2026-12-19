@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 21:49:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:50:19 GMT</lastBuildDate>
+<item>
+<title>ChatGPT Dots reach Apple Watch, iPhone apps and the Mac menu bar</title>
+<link>https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-19-dots-apple-watch</guid>
+<pubDate>Fri, 18 Dec 2026 15:46:00 GMT</pubDate>
+<enclosure url="https://images.macrumors.com/t/FSt43KsS72i-fChCrS-RvER1edI=/1600x/article-new/2026/12/ChatGPT-Dot-Mac-Menu-Bar.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://images.macrumors.com/t/FSt43KsS72i-fChCrS-RvER1edI=/1600x/article-new/2026/12/ChatGPT-Dot-Mac-Menu-Bar.jpg" alt=""/></p>
+<p>OpenAI added three Dots features, <a href="https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/">MacRumors reported Dec 18</a>: a ChatGPT app on Apple Watch exclusively for Dots, with messages, notifications and voice chats from your wrist.</p><p>Your Dot can also connect to select iPhone apps, starting with Reminders, Home, Contacts and Clock, and act within them; on Mac, you can pin your Dot to the menu bar. Dots remain on Plus and Pro plans globally.</p>]]></description>
+</item>
 <item>
 <title>Meta Muse Interests connector will share chat summaries for Facebook and Instagram ads from March 2027</title>
 <link>https://disruptive.observer/articles/meta-muse-interests-connector-ai-chats-facebook-instagram-ads/</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png" alt=""/></p>
 <p>SpaceX announced today that Cursor is now Grok Build, folding Cursor and its own Grok coding tools into one brand three months after closing the Cursor acquisition.</p><p>The Cursor desktop app becomes Grok Build, with a rewritten Agents Window — now in open beta — that SpaceX says loads faster, uses less memory and is 3x more responsive. The terminal Grok Build tool keeps its interface but gains Cursor's agent harness and third-party models.</p><p>From Dec 7, tag @Build instead of @Cursor in Slack, GitHub and Linear. Grok Bot stays a separate product for general work.</p>]]></description>
-</item>
-<item>
-<title>Reuters put Meta's Muse through a holiday shopping test — mixed results</title>
-<link>https://dailyfoxnews.com/news/73947/can-an-ai-shopping-assistant-make-santa-s-job-easier</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-30-reuters-muse-holiday-test</guid>
-<pubDate>Mon, 30 Nov 2026 13:27:07 GMT</pubDate>
-<enclosure url="https://dailyfoxnews.com/media/2026/11/76d6b3e03d22e7c56503.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://dailyfoxnews.com/media/2026/11/76d6b3e03d22e7c56503.jpg" alt=""/></p>
-<p>Reuters gave Meta's Muse a $200 budget and five fictional family members to shop for between Nov 9 and 20. The agent stayed in budget and bought several gifts, but hit a dead end 11 times while finalizing purchases.</p><p>Retailer blocks were the main obstacle: Amazon blocks agents outright, Target's site could not be scanned, and Ulta's security protections stopped a skincare purchase three times. Kohl's does not support third-party agent checkout at all.</p><p>Still, Muse bought a pillow from Lowe's, Nike sneakers from Dick's and headphones from Best Buy. Salesforce expects AI tools to influence $75.8B of Cyber Week sales.</p>]]></description>
 </item>
 </channel>
 </rss>
