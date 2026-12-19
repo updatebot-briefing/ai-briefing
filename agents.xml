@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 21:48:58 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:49:31 GMT</lastBuildDate>
+<item>
+<title>Meta Muse Interests connector will share chat summaries for Facebook and Instagram ads from March 2027</title>
+<link>https://disruptive.observer/articles/meta-muse-interests-connector-ai-chats-facebook-instagram-ads/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-19-muse-interests-ads</guid>
+<pubDate>Fri, 18 Dec 2026 20:00:00 GMT</pubDate>
+<enclosure url="https://disruptive.observer/og/meta-muse-interests-connector-ai-chats-facebook-instagram-ads.webp" type="image/webp" length="0"/>
+<description><![CDATA[<p><img src="https://disruptive.observer/og/meta-muse-interests-connector-ai-chats-facebook-instagram-ads.webp" alt=""/></p>
+<p>Meta announced Dec 18 a Muse connector called Interests that compiles summaries of tastes and shopping preferences from Muse conversations and shares them with Facebook, Instagram and other profiles in the same Meta Account, <a href="https://disruptive.observer/articles/meta-muse-interests-connector-ai-chats-facebook-instagram-ads/">reports say</a>. Only the summary, not full transcripts, is shared.</p><p>It is on by default for new Muse users who hold other Meta profiles, while existing users can opt in; everyone can turn it off. Meta says summaries will not personalize ads before March 31, 2027, and highly personal information is excluded.</p>]]></description>
+</item>
 <item>
 <title>Salesforce in Grok Bot enters beta: Team Bots work in live CRM records</title>
 <link>https://grok.com/news/salesforce-in-grok-bot</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://dailyfoxnews.com/media/2026/11/76d6b3e03d22e7c56503.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://dailyfoxnews.com/media/2026/11/76d6b3e03d22e7c56503.jpg" alt=""/></p>
 <p>Reuters gave Meta's Muse a $200 budget and five fictional family members to shop for between Nov 9 and 20. The agent stayed in budget and bought several gifts, but hit a dead end 11 times while finalizing purchases.</p><p>Retailer blocks were the main obstacle: Amazon blocks agents outright, Target's site could not be scanned, and Ulta's security protections stopped a skincare purchase three times. Kohl's does not support third-party agent checkout at all.</p><p>Still, Muse bought a pillow from Lowe's, Nike sneakers from Dick's and headphones from Best Buy. Salesforce expects AI tools to influence $75.8B of Cyber Week sales.</p>]]></description>
-</item>
-<item>
-<title>Forter: Muse took 53% of AI-agent orders last week; Grok passed ChatGPT at 19%</title>
-<link>https://i10x.ai/news/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-29-forter-cyber-week-agent-orders</guid>
-<pubDate>Sun, 29 Nov 2026 20:00:00 GMT</pubDate>
-<enclosure url="https://i10x.ai/news/wp-content/uploads/2026/11/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data-title.webp" type="image/webp" length="0"/>
-<description><![CDATA[<p><img src="https://i10x.ai/news/wp-content/uploads/2026/11/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data-title.webp" alt=""/></p>
-<p>Forter's live Agentic BFCM page, updated Nov 29, puts Meta's Muse at 53% of AI-agent orders Nov 22-28, with Grok at 19% - ahead of ChatGPT's protocol checkout at 18% for the first time.</p><p>The lead is narrow and single-source: counting ChatGPT Agent's browser checkouts too, OpenAI totals 20%. Grok's baskets were the biggest, averaging $283. Agent orders this Cyber Week ran 113x last year's level, though from a tiny base.</p><p><a href="https://i10x.ai/news/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data">Read the full Forter breakdown</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
