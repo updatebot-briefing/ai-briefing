@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 21:48:25 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:48:58 GMT</lastBuildDate>
+<item>
+<title>Salesforce in Grok Bot enters beta: Team Bots work in live CRM records</title>
+<link>https://grok.com/news/salesforce-in-grok-bot</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-19-grok-bot-salesforce-beta</guid>
+<pubDate>Fri, 18 Dec 2026 20:00:00 GMT</pubDate>
+<enclosure url="https://grok.com/grok-marketing-site/images/news/salesforce-in-grok-bot/og-image-a58e613c.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://grok.com/grok-marketing-site/images/news/salesforce-in-grok-bot/og-image-a58e613c.png" alt=""/></p>
+<p>SpaceXAI said Dec 18 that <a href="https://grok.com/news/salesforce-in-grok-bot">Salesforce in Grok Bot is available in beta</a>. Team Bots handle call prep, CRM updates, pipeline reviews and follow-ups in live records while reps sell.</p><p>It connects through Salesforce's own MCP server without copying your org; an admin enables the connector and each person signs in with their own Salesforce account, so Bots stay inside existing permissions.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot 1.13.1: Read aloud, editable skill files and Teams channel listening</title>
 <link>https://grok.com/product/bot/changelog</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://i10x.ai/news/wp-content/uploads/2026/11/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data-title.webp" type="image/webp" length="0"/>
 <description><![CDATA[<p><img src="https://i10x.ai/news/wp-content/uploads/2026/11/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data-title.webp" alt=""/></p>
 <p>Forter's live Agentic BFCM page, updated Nov 29, puts Meta's Muse at 53% of AI-agent orders Nov 22-28, with Grok at 19% - ahead of ChatGPT's protocol checkout at 18% for the first time.</p><p>The lead is narrow and single-source: counting ChatGPT Agent's browser checkouts too, OpenAI totals 20%. Grok's baskets were the biggest, averaging $283. Agent orders this Cyber Week ran 113x last year's level, though from a tiny base.</p><p><a href="https://i10x.ai/news/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data">Read the full Forter breakdown</a>.</p>]]></description>
-</item>
-<item>
-<title>Musk: Grok Bot can't run at a negative gross margin; $2,000–$5,000 tier 'will implement'</title>
-<link>https://superchargeddaily.com/dispatch/grok-bot-higher-tiers-negative-margin.html</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-28-grok-bot-margin-tiers</guid>
-<pubDate>Fri, 27 Nov 2026 20:29:00 GMT</pubDate>
-<enclosure url="https://superchargeddaily.com/assets/dispatch/twenty-air-street-spacexsi-2026.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://superchargeddaily.com/assets/dispatch/twenty-air-street-spacexsi-2026.jpg" alt=""/></p>
-<p>On Nov 27, Elon Musk said Grok Bot “can’t scale a negative gross margin business” after a user complained usage limits “are still very bad.” When another user asked for a $2,000–$5,000-a-month tier, Musk replied: “Noted, will implement.”</p><p>That’s a pledge, not a launch: no price, date or allowance yet, and plans still top out at Ultra, $200 a month. It follows two efficiency boosts this month — about 7% on Nov 13 and 11% more usage on Nov 26. Read the <a href="https://superchargeddaily.com/dispatch/grok-bot-higher-tiers-negative-margin.html">full thread breakdown</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
