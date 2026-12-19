@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 21:20:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:15:18 GMT</lastBuildDate>
+    
     
     
     
@@ -46,6 +47,13 @@
     
     
     <item>
+      <title>Hacker News top 10 — Sat, Dec 19</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 21:09:51 GMT</pubDate>
+      <description><![CDATA[<p>The top 10 stories on the Hacker News front page on Saturday, Dec 19, 2026, in front-page order.</p><ol><li><p><strong><a href="https://news.ycombinator.com/item?id=50968353">Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code</a></strong></p><p>Tell HN: Opus 5.5 refuses biology-adjacent code</p><p><a href="https://news.ycombinator.com/item?id=50968353">563 points · 214 comments</a></p></li><li><p><strong><a href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html">Brilliant computer chip Diné weaving</a></strong> · righto.com</p><p>Brilliant computer chip Dine weaving</p><p><a href="https://news.ycombinator.com/item?id=50967977">90 points · 12 comments</a></p></li><li><p><strong><a href="https://github.com/the-shop/mitnc">MIT + NO CLAUDE License (MITNC-1.0)</a></strong> · github.com</p><p>MIT + NO CLAUDE License (MITNC-1.0)</p><p><a href="https://news.ycombinator.com/item?id=50966598">1332 points · 357 comments</a></p></li><li><p><strong><a href="https://twitter.com/mark_k/status/2134189805395120497">Anthropic is becoming one of the greatest threats to scientific freedom</a></strong> · twitter.com</p><p>Claim: Anthropic a threat to scientific freedom</p><p><a href="https://news.ycombinator.com/item?id=50965083">1536 points · 597 comments</a></p></li><li><p><strong><a href="https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662">1Password to stop using Linux devices after fake job interview led to breach</a></strong> · theregister.com</p><p>1Password to ditch Linux devices after fake interview breach</p><p><a href="https://news.ycombinator.com/item?id=50965782">155 points · 148 comments</a></p></li><li><p><strong><a href="https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/">The law of leaky abstractions (2002)</a></strong> · joelonsoftware.com</p><p>The law of leaky abstractions (2002)</p><p><a href="https://news.ycombinator.com/item?id=50908720">52 points · 13 comments</a></p></li><li><p><strong><a href="https://quin.fyi/posts/what-code-looks-like.html">What code looks like when you're blind</a></strong> · quin.fyi</p><p>What code looks like when you're blind</p><p><a href="https://news.ycombinator.com/item?id=50965110">27 points · 4 comments</a></p></li><li><p><strong><a href="https://news.ycombinator.com/item?id=50968901">Tell HN: LinkedIn is resorting to fraud to sell premium</a></strong></p><p>Tell HN: LinkedIn resorting to fraud to sell premium</p><p><a href="https://news.ycombinator.com/item?id=50968901">150 points · 23 comments</a></p></li><li><p><strong><a href="https://news.ycombinator.com/item?id=50962809">Wix refunded my com domain transfer, locked my account, and now claims ownership</a></strong></p><p>Wix refunded domain transfer, locked account, claims ownership</p><p><a href="https://news.ycombinator.com/item?id=50962809">965 points · 292 comments</a></p></li><li><p><strong><a href="https://emreed.net/LowTech_Directory">Low Tech Webring Directory</a></strong> · emreed.net</p><p>Low Tech Webring Directory</p><p><a href="https://news.ycombinator.com/item?id=50966622">73 points · 23 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Fri, Dec 18</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-18</guid>
