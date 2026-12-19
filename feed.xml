@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 21:00:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:01:01 GMT</lastBuildDate>
             
     
     
@@ -190,7 +190,17 @@
     
     
     
+    
     <item>
+      <title>Google's Cogentic reports proofs across eight open math problems</title>
+      <link>https://research.google/blog/mathematical-proof-discovery-with-gemini</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-google-cogentic-math-proofs</guid>
+      <pubDate>Fri, 18 Dec 2026 19:40:00 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg" alt=""/></p>
+<p>Google Research <a href="https://research.google/blog/mathematical-proof-discovery-with-gemini">reported Dec 18 PT</a> that Cogentic, its multi-agent system built with Gemini 4 Argon, Carbon and Neon, produced results on open problems in number theory, game theory, combinatorics and complexity.</p><p>Highlights include the first new exact Cohen-Lenstra case since 1971, a first proven factoring algorithm matching the LN[1/3] exponent, and a 1/5-approximate Nash equilibrium algorithm, the largest improvement in nearly 20 years. Google says results were verified by domain experts or formally checked in Lean 4.</p>]]></description>
+    </item>
+<item>
       <title>Anthropic will block LLM pretraining research in its next Opus model</title>
       <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-anthropic-blocks-pretraining-research</guid>
@@ -710,15 +720,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png" alt=""/></p>
 <p>Google expanded its <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Gemini agent for business</a> globally on Dec 9 PT, bringing it into Workspace apps including Gmail's AI Inbox for multi-step work like drafting replies, pulling data into Sheets, and coordinating schedules.</p><p>It also introduced minis in preview: personal minis act as private extensions of a user's workflow, while team minis handle shared coordination and get their own Workspace accounts. Admins can opt in Anthropic Claude Opus 5.5 and Sonnet 5.5 today, with OpenAI models in preview next week.</p>]]></description>
-    </item>
-<item>
-      <title>Meta releases Muse Ember 1.1 at 30% lower prices, free through Dec 15</title>
-      <link>https://research.meta.ai/blog/muse-ember-1-1</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-08-meta-muse-ember-1-1</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg" alt=""/></p>
-<p>Meta released <a href="https://research.meta.ai/blog/muse-ember-1-1">Muse Ember 1.1</a> on Dec 8, saying its smallest Muse model is smarter across agents, coding and multimodal work at about half the cost per task. Meta cites an Artificial Analysis Index score of 41, up from 36 for Ember 1.0 and ahead of Claude Haiku 5.5 (37) and GPT-6 Luna (28) in its table.</p><p>It is free through Dec 15 on Muse Code and the Meta Model API, then $0.07 per million input tokens and $0.35 per million output, 30% below Ember 1.0, with no long-prompt premium. It is also on Google Cloud, Cloudflare, Oracle, OpenRouter and others.</p>]]></description>
     </item>
 </channel>
 </rss>
