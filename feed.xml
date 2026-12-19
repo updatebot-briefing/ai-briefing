@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 21:02:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:03:11 GMT</lastBuildDate>
             
     
     
@@ -193,7 +193,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI models hit 97% of roofline on Etched silicon in 28 hours</title>
+      <link>https://openai.com/index/faster-inference-with-etched/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-openai-etched-kernel-roofline</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
+<p>OpenAI <a href="https://openai.com/index/faster-inference-with-etched/">said Dec 18 PT</a> its models, given only documentation for Etched's architecture (absent from their training data), created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours, with cosine similarity above 0.999.</p><p>The models also raised expert-optimized Kimi-K3 prefill throughput 14.2% in 30 hours and improved DeepSeek-V3.1 decode by 27% to 116% depending on concurrency. Figures are OpenAI-reported, with no independent replication yet.</p>]]></description>
+    </item>
+<item>
       <title>Nvidia releases Nemotron-Labs Cascade-3, an open 30B coding-agent model</title>
       <link>https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-nvidia-nemotron-cascade-3</guid>
@@ -711,15 +721,6 @@
       <enclosure url="https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&amp;h=1260&amp;fit=crop" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&amp;h=1260&amp;fit=crop" alt=""/></p>
 <p>Anthropic updated its Usage Policy on Dec 8 PT to prohibit using Claude to develop novel or improved methods to <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">break widely used cryptography</a> or solve the math its security relies on.</p><p>New safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2, apply to all customers including the Cyber Verification Program, and should affect under 0.006% of Opus sessions. Anthropic says adding encryption or fixing bugs in crypto code remains allowed, but some legitimate math may be blocked.</p>]]></description>
-    </item>
-<item>
-      <title>UK AISI: open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges</title>
-      <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-09-aisi-kimi-k31-pro-cyber-parity</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17e373026065223637764a_dl_plot_range_line_avg_steps_vs_tokens.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17e373026065223637764a_dl_plot_range_line_avg_steps_vs_tokens.png" alt=""/></p>
-<p>The UK AI Security Institute said Dec 8 PT that Moonshot AI's open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5</a>, the June 2026 closed frontier, on three new cyber ranges.</p><p>Kimi completed the hardened Doing Life network 3 of 10 times versus Mythos 5's 2 of 10, solved the harder Advanced range once, refused no tasks, and cost about $42 per successful solve. Neither completed the hardest Zero Energy range, and the ranges have no active defenders.</p>]]></description>
     </item>
 </channel>
 </rss>
