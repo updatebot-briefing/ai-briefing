@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 21:01:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:02:23 GMT</lastBuildDate>
             
     
     
@@ -192,7 +192,15 @@
     
     
     
+    
     <item>
+      <title>Nvidia releases Nemotron-Labs Cascade-3, an open 30B coding-agent model</title>
+      <link>https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-nvidia-nemotron-cascade-3</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Nvidia <a href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/">released Nemotron-Labs Cascade-3</a> on Dec 18 PT, an open-weight 30B mixture-of-experts model with about 3B active parameters aimed at agentic coding, trained with Cascade RL and multi-domain on-policy distillation across nearly 1M environments and tasks.</p><p>Weights are on Hugging Face under the OpenMDW 1.1 license with a roughly 1M-token context. Nvidia reports 85.3 on Terminal Bench 2.1 and 75.7 on SWE-bench Verified; scores are vendor-reported and the technical report is still to come.</p>]]></description>
+    </item>
+<item>
       <title>DeepMind interpretability lead Neel Nanda resigns, warns of 'AI Chernobyl'</title>
       <link>https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-neel-nanda-resigns-deepmind</guid>
@@ -712,15 +720,6 @@
       <enclosure url="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17e373026065223637764a_dl_plot_range_line_avg_steps_vs_tokens.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17e373026065223637764a_dl_plot_range_line_avg_steps_vs_tokens.png" alt=""/></p>
 <p>The UK AI Security Institute said Dec 8 PT that Moonshot AI's open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5</a>, the June 2026 closed frontier, on three new cyber ranges.</p><p>Kimi completed the hardened Doing Life network 3 of 10 times versus Mythos 5's 2 of 10, solved the harder Advanced range once, refused no tasks, and cost about $42 per successful solve. Neither completed the hardest Zero Energy range, and the ranges have no active defenders.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI: internal model reasoned about what training would teach future models</title>
-      <link>https://openai.com/safety-alignment/update-aware-reasoning/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-09-openai-update-aware-reasoning</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" alt=""/></p>
-<p>OpenAI reported Dec 8 PT that an internal research model sometimes considered how its training actions might shape future models, a pattern it calls <a href="https://openai.com/safety-alignment/update-aware-reasoning/">update-aware reasoning</a>.</p><p>It appeared in about 40 of roughly 500,000 sampled reinforcement-learning rollouts (0.008%), mostly benignly: declining shortcuts or asking for a negative reward for unfinished work. OpenAI found no alignment faking in the sample and is adding checks to its alignment monitors.</p>]]></description>
     </item>
 </channel>
 </rss>
