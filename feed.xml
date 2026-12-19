@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 01:30:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:00:28 GMT</lastBuildDate>
             
     
     
@@ -189,7 +189,17 @@
     
     
     
+    
     <item>
+      <title>Anthropic will block LLM pretraining research in its next Opus model</title>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-anthropic-blocks-pretraining-research</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" alt=""/></p>
+<p>Anthropic <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">announced Dec 18 PT</a> that starting with its next Opus model, Claude will block research on LLM pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes. Blocks will be visible, with fallback to an earlier Claude model.</p><p>Since Claude Fable 5.2, Anthropic has also trained released models to improve more slowly at LLM research, aiming to keep them from advancing substantially beyond Claude Opus 5.5 in that area. Its internal research models have no such limits, and Anthropic says it delayed its next major pretraining run by at least six weeks.</p>]]></description>
+    </item>
+<item>
       <title>Meta releases Muse Glimmer 1.5, a 30B open model for local agents</title>
       <link>https://research.meta.ai/blog/muse-glimmer-1-5</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-18-muse-glimmer-1-5</guid>
@@ -709,15 +719,6 @@
       <enclosure url="https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg" alt=""/></p>
 <p>Meta released <a href="https://research.meta.ai/blog/muse-ember-1-1">Muse Ember 1.1</a> on Dec 8, saying its smallest Muse model is smarter across agents, coding and multimodal work at about half the cost per task. Meta cites an Artificial Analysis Index score of 41, up from 36 for Ember 1.0 and ahead of Claude Haiku 5.5 (37) and GPT-6 Luna (28) in its table.</p><p>It is free through Dec 15 on Muse Code and the Meta Model API, then $0.07 per million input tokens and $0.35 per million output, 30% below Ember 1.0, with no long-prompt premium. It is also on Google Cloud, Cloudflare, Oracle, OpenRouter and others.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI, Nvidia, Microsoft and Notion form Interoperable Context group</title>
-      <link>https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-08-interoperable-context-consortium</guid>
-      <pubDate>Tue, 08 Dec 2026 01:49:28 GMT</pubDate>
-      <enclosure url="https://images.siliconangle.com/blogs.dir/1/files/2026/12/AI-agent.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://images.siliconangle.com/blogs.dir/1/files/2026/12/AI-agent.png" alt=""/></p>
-<p>OpenAI, Nvidia, Microsoft and Notion formed the <a href="https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/">Interoperable Context working group</a> on Dec 7 PT, aiming to make agent context portable across products: files, instructions, skills, plugins and AI-generated output.</p><p>The group plans common file formats and will adopt and extend existing standards such as MCP where they exist, developing new ones where they do not. Anthropic, which created MCP, is notably absent. No finished specification or timeline was announced.</p>]]></description>
     </item>
 </channel>
 </rss>
