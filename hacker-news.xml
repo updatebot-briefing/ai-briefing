@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 21:15:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:18:16 GMT</lastBuildDate>
+    
     
     
     
@@ -47,6 +48,14 @@
     
     
     <item>
+      <title>Hacker News top 10 — Sun, Dec 20</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 21:09:54 GMT</pubDate>
+      <enclosure url="https://opengraph.githubassets.com/07e4ded6245a2ed646e2d5d23ffa569ffd64a992accc8774964e49c2bd2b45ea/deepseek-ai/3FS" type="image/jpeg" length="0"/>
+      <description><![CDATA[<img src="https://opengraph.githubassets.com/07e4ded6245a2ed646e2d5d23ffa569ffd64a992accc8774964e49c2bd2b45ea/deepseek-ai/3FS" alt="Top story preview"/><p>The top 10 stories on the Hacker News front page on Sunday, Dec 20, 2026, in front-page order.</p><ol><li><p><strong><a href="https://github.com/deepseek-ai/3fs">3FS: High Performance Distributed Filesystem</a></strong> · github.com</p><p>DeepSeek's 3FS, a high-performance distributed filesystem, tops HN.</p><p><a href="https://news.ycombinator.com/item?id=50979897">173 points · 38 comments</a></p></li><li><p><strong><a href="https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html">Mistral 5 Architecture Notes</a></strong> · sebastianraschka.com</p><p>Sebastian Raschka breaks down the Mistral 5 architecture.</p><p><a href="https://news.ycombinator.com/item?id=50952276">219 points · 22 comments</a></p></li><li><p><strong><a href="https://news.ycombinator.com/item?id=50977627">Ask HN: What are your predictions for 2027?</a></strong></p><p>Ask HN: predictions for 2027 draw 450+ comments.</p><p><a href="https://news.ycombinator.com/item?id=50977627">208 points · 474 comments</a></p></li><li><p><strong><a href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug">A 17 year old macOS bug</a></strong> · blog.yossarian.net</p><p>A macOS bug that survived 17 years, dissected.</p><p><a href="https://news.ycombinator.com/item?id=50979750">85 points · 12 comments</a></p></li><li><p><strong><a href="https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer">The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer</a></strong> · core77.com</p><p>The Load Choker: an Aussie tie-down invention for faster, safer loads.</p><p><a href="https://news.ycombinator.com/item?id=50935846">33 points · 3 comments</a></p></li><li><p><strong><a href="https://paul.koeck.dev/writeups/gemini-chat-titles">I Got a Live Feed of Everyone's Gemini Chat Titles</a></strong> · paul.koeck.dev</p><p>A writeup on getting a live feed of everyone's Gemini chat titles.</p><p><a href="https://news.ycombinator.com/item?id=50980867">62 points · 15 comments</a></p></li><li><p><strong><a href="https://news.ycombinator.com/item?id=50975131">Show HN: A web browser for going down rabbit holes</a></strong></p><p>Show HN: a web browser built for going down rabbit holes.</p><p><a href="https://news.ycombinator.com/item?id=50975131">369 points · 164 comments</a></p></li><li><p><strong><a href="https://luxir.org/">Luxir: Open-source, Full-text, vector and faceted search with analytics engine</a></strong> · luxir.org</p><p>Luxir: open-source full-text, vector and faceted search with analytics.</p><p><a href="https://news.ycombinator.com/item?id=50979538">58 points · 9 comments</a></p></li><li><p><strong><a href="https://loderunner2099.techpique.com">Lode Runner 2099 (now with online vs/coop play)</a></strong> · loderunner2099.techpique.com</p><p>Lode Runner 2099 adds online versus and co-op play.</p><p><a href="https://news.ycombinator.com/item?id=50979374">35 points · 11 comments</a></p></li><li><p><strong><a href="https://colinhacks.com/essays/typescript-content-mappers">TypeScript's new Content Mapper API is a big deal</a></strong> · colinhacks.com</p><p>TypeScript's new Content Mapper API, and why it matters.</p><p><a href="https://news.ycombinator.com/item?id=50974454">492 points · 121 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Sat, Dec 19</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-19</guid>
