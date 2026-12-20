@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 21:16:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:17:06 GMT</lastBuildDate>
+<item>
+<title>Five fake Muse apps on the App Store stole Facebook sessions despite 2FA</title>
+<link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-20-muse-fake-apps</guid>
+<pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png" alt=""/></p>
+<p>Five fake apps impersonating Meta Muse on Apple's App Store stole Facebook accounts by capturing the live login session, <a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html">The Hacker News reported Dec 19</a> from researcher Hussein Saleh. All five had been removed as of writing.</p><p>Each passed review as a harmless tool, then a server flipped it into a real Facebook login inside the app, so the post-2FA session was captured. Anyone who installed one should delete it, sign out other sessions from a trusted device, and change their password.</p>]]></description>
+</item>
 <item>
 <title>Hermes Agent v1.0.8: 416-PR patch, shared projects, copy agents to Cloud</title>
 <link>https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8</link>
@@ -530,15 +539,6 @@
 <enclosure url="https://images.macrumors.com/t/02ohApdpPSqbk0OumpAATXKAlC4=/400x0/article-new/2026/12/muse-charm.jpg?lossy" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://images.macrumors.com/t/02ohApdpPSqbk0OumpAATXKAlC4=/400x0/article-new/2026/12/muse-charm.jpg?lossy" alt=""/></p>
 <p>Meta opened orders today for the Muse Charm, a $299 wearable for its Muse AI agent, launching Dec 3 in the US. It has a small OLED screen for the Muse mascot, but voice is the main control, with a side button to wake the agent.</p><p>The Charm takes meeting notes, sends price-drop alerts, manages scheduling and can make purchases, with 24-hour battery, Verizon 5G and 12 months of cellular included. After that a paid plan is required, price not yet listed.</p>]]></description>
-</item>
-<item>
-<title>DataDome: Muse took 53% of AI-agent traffic on Black Friday, agent visits up 47%</title>
-<link>https://ppc.land/ai-agents-outgrew-human-visitors-47-to-28-on-black-friday-datadome-finds/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-01-datadome-muse-black-friday</guid>
-<pubDate>Mon, 30 Nov 2026 16:30:00 GMT</pubDate>
-<enclosure url="https://ppc.land/content/images/2026/12/datadome-black-friday-ai-agent-traffic-meta-muse-robot-shoppers-race-to-checkout.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://ppc.land/content/images/2026/12/datadome-black-friday-ai-agent-traffic-meta-muse-robot-shoppers-race-to-checkout.jpg" alt=""/></p>
-<p>AI-agent traffic on retail sites rose 47% on Black Friday vs the pre-sale days, outpacing human traffic at 28%, according to early DataDome figures released Nov 30. Meta's Muse accounted for 53% of all AI-agent traffic on those sites.</p><p>Muse also took 49% of AI-agent requests to cart and checkout pages on Black Friday, and 58% over the weekend. The figures are unaudited, from DataDome's retail customers only, and count traffic — not orders.</p>]]></description>
 </item>
 </channel>
 </rss>
