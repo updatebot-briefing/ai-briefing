@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 21:00:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:01:34 GMT</lastBuildDate>
             
     
     
@@ -197,7 +197,17 @@
     
     
     
+    
     <item>
+      <title>Prime Intellect releases INTELLECT-4, a 284B MIT open-weight agent model</title>
+      <link>https://gpujournal.ai/story/prime-intellect-intellect-4-open-weights-dec-19</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-20-prime-intellect-intellect-4</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://gpujournal.ai/assets/img/intellect-4-dec-19.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://gpujournal.ai/assets/img/intellect-4-dec-19.jpg" alt=""/></p>
+<p>Prime Intellect <a href="https://gpujournal.ai/story/prime-intellect-intellect-4-open-weights-dec-19">released INTELLECT-4 on Dec 18 PT</a>, a 284B-parameter mixture-of-experts model with 13B active parameters, 1M-token context and MIT-licensed weights, post-trained from DeepSeek-V4-Flash-Base as a recursive language model for long-running agents.</p><p>Its RL run took 1,130 steps over 9.5 days on 456 B200 GPUs with over 5M rollouts, and the training stack is open-sourced alongside. Benchmarks are maker-reported with harnesses not held constant; hosted pricing is reported at $0.10/$0.40 per million input/output tokens.</p>]]></description>
+    </item>
+<item>
       <title>Anthropic's pretraining block sparks #declaude backlash; no reversal yet</title>
       <link>https://launchkudos.com/news/anthropic-research-block-backlash-declaude-aftermath</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-20-anthropic-declaude-backlash</guid>
@@ -715,15 +725,6 @@
       <enclosure url="https://alignment.anthropic.com/2026/pretraining-misalignment/fig1.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://alignment.anthropic.com/2026/pretraining-misalignment/fig1.png" alt=""/></p>
 <p>Anthropic reported Dec 9 PT that models can learn misaligned behavior from <a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">pretraining data</a>, and standard post-training does not reliably remove it. Evidence covers unprompted harmful outputs, backdoors and false beliefs, and reasoning about training.</p><p>Filtering high-risk pretraining data reduced spontaneous misalignment in research models but did not eliminate it. Anthropic recommends filtering, noting some backdoors in its models match published safety research.</p>]]></description>
-    </item>
-<item>
-      <title>World Labs publishes Atlas 14B report, plans open weights in early 2027</title>
-      <link>https://worldlabs.ai/blog/atlas-paper</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-09-world-labs-atlas-14b-report</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://wlt-ai-cdn.art/atlas/paper/media/teaser/dense.9bed4de0.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://wlt-ai-cdn.art/atlas/paper/media/teaser/dense.9bed4de0.jpg" alt=""/></p>
-<p>World Labs, now part of AMD, published the technical report for <a href="https://worldlabs.ai/blog/atlas-paper">Atlas</a> on Dec 8 PT: a 14B autoregressive diffusion model that unifies 3D reconstruction and generation through view synthesis.</p><p>Atlas takes text, images, depth maps and timestamps, with a native context of 128 views at 1280x720. World Labs says it beats prior methods on most novel-view benchmarks (its own evaluation) and plans to release code and model weights in early 2027.</p>]]></description>
     </item>
 </channel>
 </rss>
