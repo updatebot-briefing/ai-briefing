@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 21:50:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:15:43 GMT</lastBuildDate>
+<item>
+<title>Grok Bot 1.14.0: erase a Bot's computer, @-connect apps, Point and Chat stays on top</title>
+<link>https://grok.com/product/bot/changelog</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-20-grok-bot-1-14-0</guid>
+<pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.2dhyj_86j_25v.png?dpl=f88907d9aca8acbf6ad6d00eaef7148c9ae451ca" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.2dhyj_86j_25v.png?dpl=f88907d9aca8acbf6ad6d00eaef7148c9ae451ca" alt=""/></p>
+<p>SpaceXAI's <a href="https://grok.com/product/bot/changelog">Grok Bot changelog</a> lists a Dec 20 update. Erase computer in Settings wipes a Bot's computer for a fresh start (Desktop 1.12.1+), and typing @ plus an app name finds unconnected apps with a Connect option.</p><p>Desktop 1.14.0 keeps Point and Chat on top after sending while you work in other apps, sends attachments on networks blocking normal uploads, and shows USD fares in flight searches. Bots also warn when a Tailscale key nears expiry.</p>]]></description>
+</item>
 <item>
 <title>ChatGPT Dots reach Apple Watch, iPhone apps and the Mac menu bar</title>
 <link>https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/</link>
@@ -528,15 +537,6 @@
 <guid isPermaLink="false">updatebot-muse-agents-2026-12-01-grok-bot-1-4-0</guid>
 <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
 <description><![CDATA[<p>SpaceXAI shipped Grok Bot 1.4.0 on Nov 30. Routines can now start on events — an email, a Slack alert, a new pull request — instead of only on a schedule, and event-triggered routines cost no credits on idle checks.</p><p>Routines you allow can now finish a checkout within a limit you set, with a per-routine buy permission card showing the saved card. The Bot can also opt you out of data-broker sites, reporting each as Done, Waiting or Blocked.</p>]]></description>
-</item>
-<item>
-<title>Cursor is now Grok Build as SpaceX unifies its AI coding tools</title>
-<link>https://grok.com/news/cursor-is-now-grok-build</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-11-30-cursor-now-grok-build</guid>
-<pubDate>Mon, 30 Nov 2026 19:44:22 GMT</pubDate>
-<enclosure url="https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://media.x.ai/cdn-cgi/image/fit=scale-down,onerror=redirect,f=auto/v1/website/grok-build_light_v3-0739016b.png" alt=""/></p>
-<p>SpaceX announced today that Cursor is now Grok Build, folding Cursor and its own Grok coding tools into one brand three months after closing the Cursor acquisition.</p><p>The Cursor desktop app becomes Grok Build, with a rewritten Agents Window — now in open beta — that SpaceX says loads faster, uses less memory and is 3x more responsive. The terminal Grok Build tool keeps its interface but gains Cursor's agent harness and third-party models.</p><p>From Dec 7, tag @Build instead of @Cursor in Slack, GitHub and Linear. Grok Bot stays a separate product for general work.</p>]]></description>
 </item>
 </channel>
 </rss>
