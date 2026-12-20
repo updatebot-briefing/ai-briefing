@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 21:51:07 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 21:17:39 GMT</lastBuildDate>
+    
     
     
     
@@ -38,6 +39,14 @@
     
     
     <item>
+<title>Subscription vs API for an agent Dec 19: about $0.40 a task, $20 buys ~50</title>
+<link>https://www.wakel.si/blog/ai-subscription-vs-api-cost/</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-20-subscription-vs-api-task-cost</guid>
+<pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://wakel.si/assets/brand/og-en.png" type="image/png" length="0"/>
+<description><![CDATA[<img src="https://wakel.si/assets/brand/og-en.png" alt=""/><p>A <a href="https://www.wakel.si/blog/ai-subscription-vs-api-cost/">Dec 19 comparison</a> prices one realistic 20-step agent task at about $0.40 on Claude Sonnet 5.5 and $0.37 on GPT-6.2 Sol at API rates, using provider prices read that day.</p><p>At $0.40 a task, $20 buys about 50 API tasks, so a $20 Claude Pro or ChatGPT Plus plan covers far more ordinary daily use; the API wins for rare use, no 5-hour/weekly windows, or building for others. Estimates exclude thinking-token variance.</p>]]></description>
+    </item>
+<item>
 <title>SemiAnalysis: $200 AI plans worth about 52x in API value; Google AI Ultra Helium at $10,416 a month</title>
 <link>https://developerscodex.com/google-ai-ultra-usage-limits/</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-19-semianalysis-200-plans-52x</guid>
