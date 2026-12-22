@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 21:16:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:17:09 GMT</lastBuildDate>
+<item>
+<title>OpenAI shows dots collaborating with site agents via WebMCP</title>
+<link>https://developers.openai.com/blog/webmcp-with-dots</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-22-dots-webmcp-collaboration</guid>
+<pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://developers.openai.com/images/blog/webmcp-with-dots/dots.webp" type="image/webp" length="0"/>
+<description><![CDATA[<p><img src="https://developers.openai.com/images/blog/webmcp-with-dots/dots.webp" alt=""/></p>
+<p>OpenAI published a Dec 21 developer post, Web-based agent collaboration with dots</a>, showing how a customer's dot can return to a website the next day and finish a booking on the customer's terms.</p><p>Using the proposed WebMCP browser API, the site exposes one tool, message_agent, connecting the dot to the same agent a customer would reach in chat. The site saves the original request and returns a conversation ID; when the dot comes back, the site rechecks live availability and verifies the dot was authorized on those terms before booking, asking again if a fee now applies.</p>]]></description>
+</item>
 <item>
 <title>Hermes Agent Dec 22 canary adds Claude Opus/Sonnet 5.6 and OAuth health alerts</title>
 <link>https://github.com/NousResearch/hermes-agent/releases/</link>
@@ -530,15 +539,6 @@
 <enclosure url="https://opengraph.githubassets.com/41c7a95a69a6c3fd5e9deab3773e544af598016a2bc58670e1cf988a68bebeed/NousResearch/hermes-agent/releases/tag/v0.23.6" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://opengraph.githubassets.com/41c7a95a69a6c3fd5e9deab3773e544af598016a2bc58670e1cf988a68bebeed/NousResearch/hermes-agent/releases/tag/v0.23.6" alt=""/></p>
 <p>Nous Research shipped Hermes Agent v0.23.6 on Dec 1, a patch rolling up about 586 merged PRs since v0.23.5 — 2,533 non-merge commits across nearly 5,000 files.</p><p>Feishu/Lark, QQ Bot, DingTalk and Weixin now run as plugins instead of in core, and the ByteRover and RetainDB memory providers are removed. Also in the window: a cron Inbox for scheduled-job results, /loop --forever and --later, and /usage showing whether the prompt cache is live or cold. See the <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6">release notes</a>.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot 1.6.0: steadier routines and voice calls</title>
-<link>https://x.ai/changelog/bot</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-02-grok-bot-1-6-0</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
-<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=84ffa84d43f5a77945fb67343fb5164711c1bf72" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=84ffa84d43f5a77945fb67343fb5164711c1bf72" alt=""/></p>
-<p>SpaceXAI shipped Grok Bot 1.6.0 on Dec 1, a reliability release for routines and voice calls that also folds in 1.5.0. When a routine's Gmail trigger can read no mail, the Bot now asks you to connect Gmail or switches the routine to a watch or schedule instead.</p><p>Voice calls get steadier handling too: after a call the Bot can read back what was said, including mid-call, and the Speed slider now snaps to quarter steps from 0.5x to 2.0x. Routines that hit a blocked page pause with a notice while other sources keep reporting. Read the <a href="https://x.ai/changelog/bot">official changelog</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
