@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 21:02:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:01:06 GMT</lastBuildDate>
             
     
     
@@ -200,7 +200,17 @@
     
     
     
+    
     <item>
+      <title>House passes AI chip export controls 331-0, sending package to Trump</title>
+      <link>https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-22-house-chip-export-331-0</guid>
+      <pubDate>Tue, 22 Dec 2026 01:25:16 GMT</pubDate>
+      <enclosure url="https://gizmodo.com/app/uploads/2026/12/Huang-1-1200x675.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://gizmodo.com/app/uploads/2026/12/Huang-1-1200x675.jpg" alt=""/></p>
+<p>The House <a href="https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095">passed the Export Controls Modernization Act 331-0 on Dec 21 PT</a>, a day after unanimous Senate passage, sending the AI chip package to President Trump, who has not said whether he will sign it.</p><p>It bans export of the most advanced AI chips to China and other countries of concern, requires 15 days' notice to Congress before certain lesser chips are exported, adds chip location-tracking requirements, and restricts precursor chipmaking technology (the MATCH Act, which ASML opposes). It is not law until signed.</p>]]></description>
+    </item>
+<item>
       <title>Microsoft pulls post-quantum deadline to end-2027, citing AI cryptanalysis</title>
       <link>https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-20-microsoft-pqc-2027-ai</guid>
@@ -718,15 +728,6 @@
       <enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800" alt=""/></p>
 <p>Sen. Josh Hawley introduced the <a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/">Moratorium on AI Data Centers Act</a> on Dec 9 PT, TechCrunch reported. His office calls him the first Republican senator to seek such a moratorium.</p><p>The bill would pause construction and upgrades for one year unless a project meets five requirements, including covering utility costs, disclosing incentives, community input, no NDAs, and 150% of market value for eminent-domain land. It is a proposal, not law.</p>]]></description>
-    </item>
-<item>
-      <title>Exa raises $500M Series D at $7B valuation for AI agent search</title>
-      <link>https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-10-exa-500m-series-d-7b</guid>
-      <pubDate>Wed, 09 Dec 2026 19:11:00 GMT</pubDate>
-      <enclosure url="https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?w=1024" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?w=1024" alt=""/></p>
-<p>Exa Labs raised a $500 million Series D</a> at a $7 billion valuation on Dec 9 PT, led by Menlo Ventures, TechCrunch reported. That is more than triple its $2.2 billion valuation seven months earlier.</p><p>Exa builds search for AI agents and says it has passed $100 million in annual recurring revenue, with a million developers and 8,000 companies. It is expanding beyond web search into data such as flights, filings and transit.</p>]]></description>
     </item>
 </channel>
 </rss>
