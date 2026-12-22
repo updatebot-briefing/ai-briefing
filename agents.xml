@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 21:17:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:15:29 GMT</lastBuildDate>
+<item>
+<title>Grok Bot Connected Bots in testing: link your Bot with a friend's (unconfirmed)</title>
+<link>https://www.testingcatalog.com/spacexsi-testing-connected-bots-for-grok-bot-ahead-of-grok-4-8/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-22-grok-bot-connected-bots</guid>
+<pubDate>Tue, 22 Dec 2026 13:06:00 GMT</pubDate>
+<enclosure url="https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Screenshot-2026-12-18-at-21.47.29.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Screenshot-2026-12-18-at-21.47.29.png" alt=""/></p>
+<p>SpaceXAI appears to be testing Connected Bots for Grok Bot, TestingCatalog reported Dec 22</a> from screenshots by app researcher Nima Owji and tester Alex. This is unconfirmed: SpaceXAI has not announced it and the preview says the feature is unreleased and may change.</p><p>The desktop settings tab would let you invite a contact by email, ask them to connect apps like Gmail or Google Calendar, and let the two Bots coordinate, for example checking when both people are free. Nothing connects until both sides accept, and each person chooses what their Bot can read. Also spotted: linking Zoom, Teams, Google Meet and X meeting accounts, and a live view of a Bot working on your own computer.</p>]]></description>
+</item>
 <item>
 <title>Five fake Muse apps on the App Store stole Facebook sessions despite 2FA</title>
 <link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
@@ -530,15 +539,6 @@
 <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
 <p>OpenAI is bringing dots to ChatGPT Plus worldwide, expanding its proactive personal assistants beyond the $100-a-month Pro tier to the $20 Plus plan — and into the EEA, UK and Switzerland for the first time. Dots are also switched on by default for ChatGPT Enterprise.</p><p>New features include secure logins and checkout: with your approval, a dot can fill in a saved login or complete a purchase with ChatGPT Wallet. There is also a new dots Privacy Center and an activity view showing what your dot is working on. Read the <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">full announcement</a>.</p>]]></description>
-</item>
-<item>
-<title>Meta opens orders for the $299 Muse Charm wearable, launching Dec 3</title>
-<link>https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-01-muse-charm</guid>
-<pubDate>Tue, 01 Dec 2026 18:18:00 GMT</pubDate>
-<enclosure url="https://images.macrumors.com/t/02ohApdpPSqbk0OumpAATXKAlC4=/400x0/article-new/2026/12/muse-charm.jpg?lossy" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://images.macrumors.com/t/02ohApdpPSqbk0OumpAATXKAlC4=/400x0/article-new/2026/12/muse-charm.jpg?lossy" alt=""/></p>
-<p>Meta opened orders today for the Muse Charm, a $299 wearable for its Muse AI agent, launching Dec 3 in the US. It has a small OLED screen for the Muse mascot, but voice is the main control, with a side button to wake the agent.</p><p>The Charm takes meeting notes, sends price-drop alerts, manages scheduling and can make purchases, with 24-hour battery, Verizon 5G and 12 months of cellular included. After that a paid plan is required, price not yet listed.</p>]]></description>
 </item>
 </channel>
 </rss>
