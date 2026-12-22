@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 21:15:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:16:17 GMT</lastBuildDate>
+<item>
+<title>Hermes Agent Dec 22 canary adds Claude Opus/Sonnet 5.6 and OAuth health alerts</title>
+<link>https://github.com/NousResearch/hermes-agent/releases/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-22-hermes-canary-claude-5-6</guid>
+<pubDate>Tue, 22 Dec 2026 06:46:12 GMT</pubDate>
+<enclosure url="https://opengraph.githubassets.com/0a8a06986db057a7af1be6c7d4f25c09109cb7039e2c47abdd77fcfc55bc73bf/NousResearch/hermes-agent" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://opengraph.githubassets.com/0a8a06986db057a7af1be6c7d4f25c09109cb7039e2c47abdd77fcfc55bc73bf/NousResearch/hermes-agent" alt=""/></p>
+<p>Nous Research published a Hermes Agent canary on Dec 22 (canary.20261222T064612Z-v1.0.8), per its GitHub releases</a>. It adds Claude Opus 5.6 and Claude Sonnet 5.6 as models.</p><p>Also new: live OAuth provider health notifications with one-click refresh across CLI, TUI and Desktop, provider skill sources with reviewed actions in Desktop, and video edit/extension routing through the configured model. It is a pre-release canary, not a stable release; the latest stable remains v1.0.8.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot Connected Bots in testing: link your Bot with a friend's (unconfirmed)</title>
 <link>https://www.testingcatalog.com/spacexsi-testing-connected-bots-for-grok-bot-ahead-of-grok-4-8/</link>
@@ -530,15 +539,6 @@
 <enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=84ffa84d43f5a77945fb67343fb5164711c1bf72" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=84ffa84d43f5a77945fb67343fb5164711c1bf72" alt=""/></p>
 <p>SpaceXAI shipped Grok Bot 1.6.0 on Dec 1, a reliability release for routines and voice calls that also folds in 1.5.0. When a routine's Gmail trigger can read no mail, the Bot now asks you to connect Gmail or switches the routine to a watch or schedule instead.</p><p>Voice calls get steadier handling too: after a call the Bot can read back what was said, including mid-call, and the Speed slider now snaps to quarter steps from 0.5x to 2.0x. Routines that hit a blocked page pause with a notice while other sources keep reporting. Read the <a href="https://x.ai/changelog/bot">official changelog</a>.</p>]]></description>
-</item>
-<item>
-<title>OpenAI brings dots to ChatGPT Plus worldwide</title>
-<link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-<guid isPermaLink="false">updatebot-muse-breaking-2026-12-02-openai-dots-plus-worldwide</guid>
-<pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-<enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
-<p>OpenAI is bringing dots to ChatGPT Plus worldwide, expanding its proactive personal assistants beyond the $100-a-month Pro tier to the $20 Plus plan — and into the EEA, UK and Switzerland for the first time. Dots are also switched on by default for ChatGPT Enterprise.</p><p>New features include secure logins and checkout: with your approval, a dot can fill in a saved login or complete a purchase with ChatGPT Wallet. There is also a new dots Privacy Center and an activity view showing what your dot is working on. Read the <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">full announcement</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
