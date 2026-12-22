@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 21:18:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:19:36 GMT</lastBuildDate>
+    
     
     
     
@@ -48,6 +49,14 @@
     
     
     <item>
+      <title>Hacker News top 10 — Tue, Dec 22</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 21:10:41 GMT</pubDate>
+      <enclosure url="https://cdn.mos.cms.futurecdn.net/Jkcf4vREwVndatuiiyXndd-1920-80.png" type="image/png" length="0"/>
+      <description><![CDATA[<img src="https://cdn.mos.cms.futurecdn.net/Jkcf4vREwVndatuiiyXndd-1920-80.png" alt="Top story preview"/><p>The top 10 stories on the Hacker News front page on Tuesday, Dec 22, 2026, in front-page order.</p><ol><li><p><strong><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Starship Caught</a></strong> · space.com</p><p>Starship Caught - SpaceX flight 16 live updates</p><p><a href="https://news.ycombinator.com/item?id=51012156">424 points · 178 comments</a></p></li><li><p><strong><a href="https://mistral.ai/news/mistral-discovery/">Mistral Discovery: Frontier AI in the hands of scientists</a></strong> · mistral.ai</p><p>Mistral Discovery puts frontier AI in scientists' hands</p><p><a href="https://news.ycombinator.com/item?id=51008586">1021 points · 214 comments</a></p></li><li><p><strong><a href="https://openrouter.ai/blog/announcements/verified-zdr/">OpenRouter Introduces "Verified ZDR"</a></strong> · openrouter.ai</p><p>OpenRouter introduces Verified ZDR</p><p><a href="https://news.ycombinator.com/item?id=51012951">95 points · 28 comments</a></p></li><li><p><strong><a href="https://news.ycombinator.com/item?id=51008888">Tell HN: Upvote interesting stories on /newest</a></strong></p><p>Tell HN: upvote interesting stories on /newest</p><p><a href="https://news.ycombinator.com/item?id=51008888">103 points · 12 comments</a></p></li><li><p><strong><a href="https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web">New York governor vetoes threat to the open web</a></strong> · eff.org</p><p>NY governor vetoes threat to the open web (EFF)</p><p><a href="https://news.ycombinator.com/item?id=50998293">99 points · 10 comments</a></p></li><li><p><strong><a href="https://github.com/anomalyco/blood">Blood – Programming Language</a></strong> · github.com</p><p>Blood - a new programming language on GitHub</p><p><a href="https://news.ycombinator.com/item?id=51013015">82 points · 22 comments</a></p></li><li><p><strong><a href="https://aurorasilicon.org/">Linux on Apple Silicon M1-M6</a></strong> · aurorasilicon.org</p><p>Linux on Apple Silicon M1-M6</p><p><a href="https://news.ycombinator.com/item?id=51006486">641 points · 535 comments</a></p></li><li><p><strong><a href="https://github.com/anthropics/crypto-notes">Anthropic's Crypto-Notes</a></strong> · github.com</p><p>Anthropic's Crypto-Notes on GitHub</p><p><a href="https://news.ycombinator.com/item?id=51012335">59 points · 26 comments</a></p></li><li><p><strong><a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">Claude won't finish an XSS audit on my own website without “Defense Access”</a></strong> · comentr.com</p><p>Claude won't finish XSS audit without Defense Access</p><p><a href="https://news.ycombinator.com/item?id=51002442">1631 points · 491 comments</a></p></li><li><p><strong><a href="https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/">My challenge to everyone making TLA+ model checkers</a></strong> · buttondown.com</p><p>Challenge to everyone making TLA+ model checkers</p><p><a href="https://news.ycombinator.com/item?id=51012902">27 points · 2 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Sun, Dec 20</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-20</guid>
