@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 20 Dec 2026 21:17:39 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 21:18:30 GMT</lastBuildDate>
+    
     
     
     
@@ -39,6 +40,14 @@
     
     
     <item>
+<title>Claude Max vs ChatGPT Pro Dec 22: usage multiples, API task costs, holiday doubling</title>
+<link>https://enjoy.dev/blog/claude-max-vs-chatgpt-pro/</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-22-claude-max-vs-chatgpt-pro</guid>
+<pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://enjoy.dev/brand/icon-512.png" type="image/png" length="0"/>
+<description><![CDATA[<img src="https://enjoy.dev/brand/icon-512.png" alt=""/><p>A comparison checked Dec 22</a> lines up the $100 and $200 coding plans: Claude Max ($100) is 5x Claude Pro weekly with a five-hour limit, Claude Ultra ($200) is 10x with no five-hour limit once verified, ChatGPT Pro 100 is about 10x Plus and Pro 200 about 20x, both weekly-only. Each lab counts from its own $20 plan, so the multiples are not directly comparable.</p><p>On API prices, a benchmark task costs $1.64 on Claude Code with Opus 5.6 at default effort versus $6.20 on Codex with GPT-6.3 Astra at max. Note Claude usage counts half toward limits until Jan 3, 2027 at 4pm PT, so current weeks overstate the norm.</p>]]></description>
+    </item>
+<item>
 <title>Subscription vs API for an agent Dec 19: about $0.40 a task, $20 buys ~50</title>
 <link>https://www.wakel.si/blog/ai-subscription-vs-api-cost/</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-20-subscription-vs-api-task-cost</guid>
