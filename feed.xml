@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 21:02:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:03:31 GMT</lastBuildDate>
             
     
     
@@ -203,7 +203,17 @@
     
     
     
+    
     <item>
+      <title>SAP in exclusive talks to buy Pigment; $3B price reported, unconfirmed</title>
+      <link>https://stockanalysis.com/news/sap-pigment-exclusive-talks-acquisition/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-22-sap-pigment-exclusive-talks</guid>
+      <pubDate>Tue, 22 Dec 2026 12:02:00 GMT</pubDate>
+      <enclosure url="https://api.stockanalysis.com/api/assets/photo/social/b1c0cf4e-4ebf-4947-a25b-f1d1b7273a02.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://api.stockanalysis.com/api/assets/photo/social/b1c0cf4e-4ebf-4947-a25b-f1d1b7273a02.jpg" alt=""/></p>
+<p>SAP and Pigment <a href="https://stockanalysis.com/news/sap-pigment-exclusive-talks-acquisition/">announced Dec 22 PT</a> exclusive discussions for SAP to acquire the Paris-based AI business-planning platform. Terms were not disclosed; CNBC reported a $3 billion price from a person briefed on the matter — unconfirmed by either company.</p><p>At that price it would be SAP's largest deal since the $8B Qualtrics acquisition, about 30% above Pigment's $2.3B October valuation. Closing is expected in H1 2027, subject to Pigment works-council consultation and regulatory approvals; this is exclusive talks, not a signed agreement.</p>]]></description>
+    </item>
+<item>
       <title>DeepMind security oversight agent cuts prompt injections nearly 3x</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-22-deepmind-security-oversight-agent</guid>
@@ -721,15 +731,6 @@
       <enclosure url="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg" alt=""/></p>
 <p>OpenAI <a href="https://openai.com/index/introducing-gpt-6-3-astra/">released GPT-6.3 Astra</a> on Dec 11 PT, its new flagship model, rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API as gpt-6.3-astra at unchanged prices ($8 input / $40 output per million tokens).</p><p>It is the first Astra that perceives audio and video directly, adds persistent mode in Codex and the Responses API that can work for hours, sometimes more than a day, and triples usage vs GPT-6.2 Astra for Plus, Pro and Business. OpenAI rates it Critical for cybersecurity and High for biological/chemical and AI self-improvement.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI adds ChatGPT warnings, ended chats and 24-hour pauses for violence fixation</title>
-      <link>https://openai.com/index/violence-interventions-in-chatgpt/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-10-openai-chatgpt-violence-interventions</guid>
-      <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
-<p>OpenAI said Dec 9 PT it is rolling out <a href="https://openai.com/index/violence-interventions-in-chatgpt/">earlier ChatGPT interventions</a> built with Moonshot: in-chat warnings for apparent fixation on violence, ending concerning conversations, and 24-hour account pauses when use continues across chats.</p><p>OpenAI estimates about 60% of accounts qualifying for expert review would have been acted on sooner, and protected accounts sent 43% fewer messages indicating potential harm to others in its rollout comparison. Discussing violence alone is not a trigger.</p>]]></description>
     </item>
 </channel>
 </rss>
