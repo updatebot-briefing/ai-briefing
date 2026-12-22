@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 21:01:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:02:43 GMT</lastBuildDate>
             
     
     
@@ -202,7 +202,17 @@
     
     
     
+    
     <item>
+      <title>DeepMind security oversight agent cuts prompt injections nearly 3x</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-22-deepmind-security-oversight-agent</guid>
+      <pubDate>Tue, 22 Dec 2026 14:30:00 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/real_time_security_oversight_asset.max-1440x810.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/real_time_security_oversight_asset.max-1440x810.png" alt=""/></p>
+<p>Google DeepMind <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/">shared an early assessment Dec 21-22 PT</a> of a built-in security oversight agent that inspects what an autonomous agent is about to do before it acts, pairing rule-based code and Google tools like Open Source Insights with selective AI reasoning.</p><p>DeepMind reports it cut successful prompt injections nearly 3x alongside existing safeguards in Gray Swan AI testing on Gemini 3.8 Flash, let attacks through 4x less often than a purely AI monitor in adversarial tests, and passed nearly 99% of live internal actions uninterrupted. It already covers tens of millions of internal developer actions and is rolling out in Antigravity Auto mode and Gemini app code execution. Figures are DeepMind-reported.</p>]]></description>
+    </item>
+<item>
       <title>Moonshot launches Kimi K3.2 Flash, 1M context, planned $0.30/$1.20 API</title>
       <link>https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-22-kimi-k3-2-flash</guid>
@@ -720,15 +730,6 @@
       <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
 <p>OpenAI said Dec 9 PT it is rolling out <a href="https://openai.com/index/violence-interventions-in-chatgpt/">earlier ChatGPT interventions</a> built with Moonshot: in-chat warnings for apparent fixation on violence, ending concerning conversations, and 24-hour account pauses when use continues across chats.</p><p>OpenAI estimates about 60% of accounts qualifying for expert review would have been acted on sooner, and protected accounts sent 43% fewer messages indicating potential harm to others in its rollout comparison. Discussing violence alone is not a trigger.</p>]]></description>
-    </item>
-<item>
-      <title>NIST releases draft Super Intelligence Risk Management Framework 2.0 for comment</title>
-      <link>https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-10-nist-si-rmf-2-draft</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-      <enclosure url="https://www.nist.gov/sites/default/files/styles/480_x_480_limit/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png.webp?itok=twzIoZf9" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://www.nist.gov/sites/default/files/styles/480_x_480_limit/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png.webp?itok=twzIoZf9" alt=""/></p>
-<p>NIST released a draft <a href="https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks">Super Intelligence Risk Management Framework 2.0</a> on Dec 9 PT, successor to the 2023 AI RMF 1.0. It keeps four core functions and 72 subcategories and is backward-compatible.</p><p>The voluntary draft adds focus on agentic and generative systems and clearer organizational roles. Public comments are open until Feb 8, 2027, with a webinar Dec 15.</p>]]></description>
     </item>
 </channel>
 </rss>
