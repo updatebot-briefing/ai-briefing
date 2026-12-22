@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 21:01:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:01:54 GMT</lastBuildDate>
             
     
     
@@ -201,7 +201,17 @@
     
     
     
+    
     <item>
+      <title>Moonshot launches Kimi K3.2 Flash, 1M context, planned $0.30/$1.20 API</title>
+      <link>https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-22-kimi-k3-2-flash</guid>
+      <pubDate>Tue, 22 Dec 2026 13:36:00 GMT</pubDate>
+      <enclosure url="https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Kimi-AI-with-K3-2-Flash-Cost-Efficient-AI-for-Everyday-Use-12-22-2026_09_29_AM.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Kimi-AI-with-K3-2-Flash-Cost-Efficient-AI-for-Everyday-Use-12-22-2026_09_29_AM.jpg" alt=""/></p>
+<p>Moonshot AI <a href="https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/">released Kimi K3.2 Flash on Dec 22 PT</a>, its first smaller Flash model for speed and low cost, with 1M-token context and native image and video input. It is rolling out in Kimi.ai, the Kimi apps, Kimi Work and Kimi Code; API access and open weights follow in coming weeks.</p><p>Planned API pricing is $0.30/$1.20 per million input/output tokens ($0.006 cached), optimized for Huawei Ascend 950DT and Alibaba T-Head Zhenwu M890 chips. Artificial Analysis scores it 43 on its Intelligence Index, matching K3.1 Pro; Moonshot says K3.1 Pro remains stronger on hard tasks. Benchmarks are largely vendor-reported.</p>]]></description>
+    </item>
+<item>
       <title>House passes AI chip export controls 331-0, sending package to Trump</title>
       <link>https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-22-house-chip-export-331-0</guid>
@@ -719,15 +729,6 @@
       <enclosure url="https://www.nist.gov/sites/default/files/styles/480_x_480_limit/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png.webp?itok=twzIoZf9" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://www.nist.gov/sites/default/files/styles/480_x_480_limit/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png.webp?itok=twzIoZf9" alt=""/></p>
 <p>NIST released a draft <a href="https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks">Super Intelligence Risk Management Framework 2.0</a> on Dec 9 PT, successor to the 2023 AI RMF 1.0. It keeps four core functions and 72 subcategories and is backward-compatible.</p><p>The voluntary draft adds focus on agentic and generative systems and clearer organizational roles. Public comments are open until Feb 8, 2027, with a webinar Dec 15.</p>]]></description>
-    </item>
-<item>
-      <title>Sen. Hawley introduces one-year AI data center moratorium bill</title>
-      <link>https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-10-hawley-ai-data-center-moratorium</guid>
-      <pubDate>Wed, 09 Dec 2026 20:53:13 GMT</pubDate>
-      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800" alt=""/></p>
-<p>Sen. Josh Hawley introduced the <a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/">Moratorium on AI Data Centers Act</a> on Dec 9 PT, TechCrunch reported. His office calls him the first Republican senator to seek such a moratorium.</p><p>The bill would pause construction and upgrades for one year unless a project meets five requirements, including covering utility costs, disclosing incentives, community input, no NDAs, and 150% of market value for eminent-domain land. It is a proposal, not law.</p>]]></description>
     </item>
 </channel>
 </rss>
