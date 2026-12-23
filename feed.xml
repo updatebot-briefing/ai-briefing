@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 21:04:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:04:58 GMT</lastBuildDate>
             
     
     
@@ -210,7 +210,17 @@
     
     
     
+    
     <item>
+      <title>Trump undecided on unanimous AI chip export bill, citing chip stocks</title>
+      <link>https://nglobenews.com/en/article/us-trump-well-see-ai-chip-export-bill-chip-stocks-2026-12-22/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-23-trump-undecided-ai-chip-export-bill</guid>
+      <pubDate>Tue, 22 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://nglobenews.com/story-media/us-trump-well-see-ai-chip-export-bill-chip-stocks-2026-12-22.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://nglobenews.com/story-media/us-trump-well-see-ai-chip-export-bill-chip-stocks-2026-12-22.webp" alt=""/></p>
+<p>President Trump <a href="https://nglobenews.com/en/article/us-trump-well-see-ai-chip-export-bill-chip-stocks-2026-12-22/">said Dec 22 PT</a> only \"We will see\" when asked whether he will sign the Export Controls Modernization Act, which passed the Senate unanimously and the House 331-0.</p><p>In a same-day interview he warned the bill could drive chip stocks down substantially. The package would restrict advanced AI chip exports to China and add licensing notice and tracking requirements. It is not law until signed, and the current Congress ends Jan 3, narrowing any veto-override window.</p>]]></description>
+    </item>
+<item>
       <title>Anthropic posts 222 Claude-authored cryptography notes, claims unreviewed</title>
       <link>https://github.com/anthropics/crypto-notes</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-23-anthropic-222-claude-crypto-notes</guid>
@@ -730,15 +740,6 @@
       <enclosure url="https://research.meta.ai/articles/psival/hero/blog-header-light-v2.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://research.meta.ai/articles/psival/hero/blog-header-light-v2.webp" alt=""/></p>
 <p>Meta Superintelligence Labs introduced <a href="https://research.meta.ai/blog/psival">PSIVal</a> on Dec 11 PT, a held-out benchmark running personal agents through 37 scenarios over simulated weeks and months across messaging, browsers, home systems and wearables.</p><p>Meta's strongest tested model, Muse Wonder Full, passed 27.6% of rollouts at about $23 each and all five attempts on only 5.4% of scenarios. Results are vendor-reported, cover five Meta models only, and PSIVal has no public download or leaderboard.</p>]]></description>
-    </item>
-<item>
-      <title>California orders agencies to prepare AI emergency shutoff and RSI caps</title>
-      <link>https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-12-california-newsom-ai-shutoff-rsi-order</guid>
-      <pubDate>Fri, 11 Dec 2026 20:35:00 GMT</pubDate>
-      <enclosure url="https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png" alt=""/></p>
-<p>Governor Gavin Newsom on Dec 11 PT <a href="https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/">ordered California agencies</a> to prepare for pending AI safety laws: emergency shutdown guidance for dangerous models, disclosure metrics for recursive self-improvement (RSI), and encryption robust to AI and quantum attacks.</p><p>The order creates no new shutdown or RSI-cap power itself; that would need legislation. Agencies must define what developers could be required to disclose, draft risk-containment protocols, and retire weak state encryption, so new laws could take effect quickly.</p>]]></description>
     </item>
 </channel>
 </rss>
