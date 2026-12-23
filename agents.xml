@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 21:15:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:16:04 GMT</lastBuildDate>
+<item>
+<title>Grok Bot launches in iMessage and doubles weekly limits through Jan 4</title>
+<link>https://superchargeddaily.com/dispatch/grok-bot-launches-in-imessage-doubles-weekly-usage-limits-through-january-4.html</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-23-grok-bot-imessage-limits</guid>
+<pubDate>Tue, 22 Dec 2026 18:07:00 GMT</pubDate>
+<enclosure url="https://superchargeddaily.com/assets/dispatch/balticservers-data-center.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://superchargeddaily.com/assets/dispatch/balticservers-data-center.jpg" alt=""/></p>
+<p>SpaceXAI put Grok Bot in iMessage on Dec 22 PT, <a href="https://superchargeddaily.com/dispatch/grok-bot-launches-in-imessage-doubles-weekly-usage-limits-through-january-4.html">reports say</a> from the official @bot account: text your Bot directly or add it to group chats with friends, who need no download.</p><p>Hours later @bot doubled weekly limits for all Grok Bot users through Jan 4, 2027. Bot still draws on the shared weekly pool on Premium ($30), Super ($100) and Ultra ($200); standard quotas return after Jan 4 unless extended.</p>]]></description>
+</item>
 <item>
 <title>Hermes Agent v1.1.0 Marquee: directed video, plugin SDK beta, faster computer use</title>
 <link>https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0</link>
@@ -530,15 +539,6 @@
 <guid isPermaLink="false">updatebot-muse-agents-2026-12-03-muse-destination-xl</guid>
 <pubDate>Thu, 03 Dec 2026 13:23:00 GMT</pubDate>
 <description><![CDATA[<p>Men’s big-and-tall chain Destination XL is integrating its product catalog with Meta’s Muse AI agent, Retail Dive reported Dec 3. Shoppers using Muse will now see DXL products with pricing and availability details, powered by the retailer’s e-commerce partner Commercetools.</p><p>The integration is limited to product discovery in the US for now. It adds to a growing list of retailers plugging into Muse — Walmart opened its own gateway to the agent in late November. Read the <a href="https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/">Retail Dive report</a>.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot 1.7.0: routine dialogs, saved logins, gentler updates</title>
-<link>https://x.ai/changelog/bot</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-03-grok-bot-1-7-0</guid>
-<pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
-<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=84ffa84d43f5a77945fb67343fb5164711c1bf72" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=84ffa84d43f5a77945fb67343fb5164711c1bf72" alt=""/></p>
-<p>SpaceXAI shipped Grok Bot 1.7.0 on Dec 3. Routines now open in a dialog with their name and status, and a routine on your own unshared Bot can fill in your saved logins without changing them.</p><p>Forced updates no longer take over the whole window — the app stays usable and flags the update in the sidebar and Settings. Checkout is smoother too: the Bot settles required fields and totals before sending an order card, and pays with the card or wallet the Pay button names.</p><p>Read the <a href="https://x.ai/changelog/bot">official changelog</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
