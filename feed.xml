@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 21:02:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:03:06 GMT</lastBuildDate>
             
     
     
@@ -208,7 +208,17 @@
     
     
     
+    
     <item>
+      <title>Z.ai releases GLM-5.4 open weights, a 754B Loop Transformer</title>
+      <link>https://huggingface.co/zai-org/GLM-5.4</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-23-zai-glm-5-4-open-weights</guid>
+      <pubDate>Wed, 23 Dec 2026 15:49:00 GMT</pubDate>
+      <enclosure url="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png" alt=""/></p>
+<p>Z.ai <a href="https://huggingface.co/zai-org/GLM-5.4">published GLM-5.4 open weights on Dec 23 PT</a>, about a month after the hosted launch, following what it described as safety hardening.</p><p>The 754B-parameter mixture-of-experts model is Z.ai first flagship Loop Transformer, reusing 28 layers across two passes. The MXFP8 checkpoint is about 780 GB, with SGLang, vLLM, TokenSpeed and Transformers support listed. It ships under a custom GLM-5.4 License, not MIT or Apache 2.0, with a security-review condition for large model-hosting businesses.</p>]]></description>
+    </item>
+<item>
       <title>Anthropic OSS Scanner: 85,077 reports, 21,337 issues patched in two months</title>
       <link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-23-anthropic-oss-scanner-21337-patches</guid>
@@ -728,15 +738,6 @@
       <enclosure url="https://ansons.law/hubfs/ansons-insights/featured/royal-courts-of-justice-strand-london-robert-lamb-cc-by-sa.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://ansons.law/hubfs/ansons-insights/featured/royal-courts-of-justice-strand-london-robert-lamb-cc-by-sa.jpg" alt=""/></p>
 <p>The UK Court of Appeal <a href="https://ansons.law/ansons-insights/getty-images-stability-ai-appeal">unanimously dismissed Getty Images' appeal</a> against Stability AI on Dec 10, ruling that Stable Diffusion's weights are not infringing copies of Getty's photos ([2026] EWCA Civ 1599).</p><p>The court held a download is not a tangible “article” under UK copyright law, and a model that stores no copy of a work cannot be an infringing copy of it. Whether training in the UK needs a licence remains undecided.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI's GPT-6.2 Astra reconstructs molecular structures from raw cryo-EM data</title>
-      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-cryoanalysisbench</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
-<p><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai">OpenAI</a> and Ligo Biosciences released CryoAnalysisBench, 100 cryo-EM tasks grading AI agents against expert-built structures, from raw microscope movies to atomic models.</p><p>GPT-6.2 Astra, running offline in Codex with no specialist software, wrote its own GPU code and matched expert resolution within 0.1 Å on three standard specimens. Expert-level results came mainly on easier complexes, and early mistakes were rarely revisited.</p>]]></description>
     </item>
 </channel>
 </rss>
