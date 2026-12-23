@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 21:00:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:01:30 GMT</lastBuildDate>
             
     
     
@@ -206,7 +206,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI now requires an approved safety case for every inference research job</title>
+      <link>https://openai.com/index/openai-safety-cases-update/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-23-openai-safety-cases-every-inference-job</guid>
+      <pubDate>Tue, 22 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" alt=""/></p>
+<p>OpenAI <a href="https://openai.com/index/openai-safety-cases-update/">said Dec 22 PT</a> every research job involving inference must now be covered by an approved safety case before it can run, enforced automatically by its Control Room system.</p><p>Each case must address checkpoint alignment, containment against model egress, and monitorability. OpenAI documented at least 41 pauses in model output across mainline frontier RL and post-training runs from September through November, 33 tied to monitoring or control failures, and published a redacted safety case for an unreleased internal model. Figures are OpenAI-reported.</p>]]></description>
+    </item>
+<item>
       <title>METR: 85% of simulated rogue-agent attacks bypassed Anthropic monitors</title>
       <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-23-metr-anthropic-agent-control-audit</guid>
@@ -726,13 +736,6 @@
       <enclosure url="https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg" alt=""/></p>
 <p><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic</a> raised its catastrophic-risk rating for automated AI R&amp;D from “low” to “uncertain”, citing its newest internal model, “Model 7”, which has produced improvements good enough to ship to production on its own.</p><p>Anthropic delayed pretraining of its next frontier model until January 2027, added a trial 14-day wait before new models are used for capabilities research, and said no frontier lab can yet stop the best-resourced attackers from stealing model weights.</p>]]></description>
-    </item>
-<item>
-      <title>DeepMind launches AlphaFold Kinome to map the cell's internal signaling networks</title>
-      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-alphafold-kinome</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[<p><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/">Google DeepMind</a> introduced AlphaFold Kinome, an AlphaFold 3-based model that predicts which kinase enzymes switch proteins on and off, mapping the cell's internal signaling networks.</p><p>With EMBL-EBI it released over 150 million predictions across six species in the AlphaFold Database, free for non-commercial research. Model weights and code will follow peer review; the true kinase typically ranks in the top 12 of 372 candidates.</p>]]></description>
     </item>
 </channel>
 </rss>
