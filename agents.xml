@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 21:16:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:16:52 GMT</lastBuildDate>
+<item>
+<title>OpenAI dots can take meeting notes on a Mac for Business and Enterprise</title>
+<link>https://www.slate.co.il/en/news/2026-12-23-openai-lets-chatgpt-dots-take-meeting-notes-on-a-mac</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-23-dots-meeting-notes</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<enclosure url="https://www.slate.co.il/og/news/en/2026-12-23-openai-lets-chatgpt-dots-take-meeting-notes-on-a-mac.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://www.slate.co.il/og/news/en/2026-12-23-openai-lets-chatgpt-dots-take-meeting-notes-on-a-mac.png" alt=""/></p>
+<p>OpenAI announced Dec 22 that a ChatGPT dot can follow a meeting and transcribe it, <a href="https://www.slate.co.il/en/news/2026-12-23-openai-lets-chatgpt-dots-take-meeting-notes-on-a-mac">reports say</a>, rolling out gradually to Business and Enterprise users worldwide in the macOS desktop app.</p><p>The dot also picks up promises made in the meeting and can return with a draft. Plus and Pro were not included in this announcement, and no Windows or phone date was given.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot launches in iMessage and doubles weekly limits through Jan 4</title>
 <link>https://superchargeddaily.com/dispatch/grok-bot-launches-in-imessage-doubles-weekly-usage-limits-through-january-4.html</link>
@@ -532,13 +541,6 @@
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?resize=1200,628" type="image/webp" length="0"/>
 <description><![CDATA[<p><img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?resize=1200,628" alt=""/></p>
 <p>Grok Bot on iOS can now connect to Apple Health, <a href="https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/">9to5Mac reported Dec 4</a>. With your permission it answers questions about steps, sleep, workouts and other health data you allow it to read; it never changes your Health data.</p><p>The same Dec 4 round lets Grok Bot make calls from your own phone number, adds a more detailed usage breakdown and an Eight Sleep connector, <a href="https://panke.app/grokbot/digest/2026-12-05/">per the day's Grok Bot digest</a>, which quotes the official @bot posts.</p>]]></description>
-</item>
-<item>
-<title>Destination XL brings its catalog to Meta's Muse for AI shopping</title>
-<link>https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-03-muse-destination-xl</guid>
-<pubDate>Thu, 03 Dec 2026 13:23:00 GMT</pubDate>
-<description><![CDATA[<p>Men’s big-and-tall chain Destination XL is integrating its product catalog with Meta’s Muse AI agent, Retail Dive reported Dec 3. Shoppers using Muse will now see DXL products with pricing and availability details, powered by the retailer’s e-commerce partner Commercetools.</p><p>The integration is limited to product discovery in the US for now. It adds to a growing list of retailers plugging into Muse — Walmart opened its own gateway to the agent in late November. Read the <a href="https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/">Retail Dive report</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
