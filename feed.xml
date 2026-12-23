@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 21:03:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:04:24 GMT</lastBuildDate>
             
     
     
@@ -209,7 +209,17 @@
     
     
     
+    
     <item>
+      <title>Anthropic posts 222 Claude-authored cryptography notes, claims unreviewed</title>
+      <link>https://github.com/anthropics/crypto-notes</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-23-anthropic-222-claude-crypto-notes</guid>
+      <pubDate>Tue, 22 Dec 2026 18:15:00 GMT</pubDate>
+      <enclosure url="https://opengraph.githubassets.com/482d1f9d893d669810833a318d7acc867ac953ffd35aa4a068e78b9d222610e7/anthropics/crypto-notes" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://opengraph.githubassets.com/482d1f9d893d669810833a318d7acc867ac953ffd35aa4a068e78b9d222610e7/anthropics/crypto-notes" alt=""/></p>
+<p>Anthropic <a href="https://github.com/anthropics/crypto-notes">published a crypto-notes repository on Dec 22 PT</a> containing 222 numbered cryptography and complexity notes marked By Claude, many with Lean formalizations, under MIT or CC0.</p><p>The README calls them rough notes and working ideas, as-is with no warranty, and issues and pull requests are closed. Notes claim results on long-open problems including Aaronson-Ambainis; those claims have not been peer reviewed, and Lean checking does not by itself prove a statement matches the intended problem.</p>]]></description>
+    </item>
+<item>
       <title>Z.ai releases GLM-5.4 open weights, a 754B Loop Transformer</title>
       <link>https://huggingface.co/zai-org/GLM-5.4</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-23-zai-glm-5-4-open-weights</guid>
@@ -729,15 +739,6 @@
       <enclosure url="https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png" alt=""/></p>
 <p>Governor Gavin Newsom on Dec 11 PT <a href="https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/">ordered California agencies</a> to prepare for pending AI safety laws: emergency shutdown guidance for dangerous models, disclosure metrics for recursive self-improvement (RSI), and encryption robust to AI and quantum attacks.</p><p>The order creates no new shutdown or RSI-cap power itself; that would need legislation. Agencies must define what developers could be required to disclose, draft risk-containment protocols, and retire weak state encryption, so new laws could take effect quickly.</p>]]></description>
-    </item>
-<item>
-      <title>UK Court of Appeal: Stable Diffusion weights are not infringing copies of Getty photos</title>
-      <link>https://ansons.law/ansons-insights/getty-images-stability-ai-appeal</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-getty-stability-appeal</guid>
-      <pubDate>Thu, 10 Dec 2026 10:30:00 GMT</pubDate>
-      <enclosure url="https://ansons.law/hubfs/ansons-insights/featured/royal-courts-of-justice-strand-london-robert-lamb-cc-by-sa.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://ansons.law/hubfs/ansons-insights/featured/royal-courts-of-justice-strand-london-robert-lamb-cc-by-sa.jpg" alt=""/></p>
-<p>The UK Court of Appeal <a href="https://ansons.law/ansons-insights/getty-images-stability-ai-appeal">unanimously dismissed Getty Images' appeal</a> against Stability AI on Dec 10, ruling that Stable Diffusion's weights are not infringing copies of Getty's photos ([2026] EWCA Civ 1599).</p><p>The court held a download is not a tangible “article” under UK copyright law, and a model that stores no copy of a work cannot be an infringing copy of it. Whether training in the UK needs a licence remains undecided.</p>]]></description>
     </item>
 </channel>
 </rss>
