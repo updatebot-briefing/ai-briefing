@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 21:19:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:19:04 GMT</lastBuildDate>
+    
     
     
     
@@ -49,6 +50,13 @@
     
     
     <item>
+      <title>Hacker News top 10 — Wed, Dec 23</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 21:09:50 GMT</pubDate>
+      <description><![CDATA[<p>The top 10 stories on the Hacker News front page on Wednesday, Dec 23, 2026, in front-page order.</p><ol><li><p><strong><a href="https://eieio.games/shellvetica/">Shellvetica</a></strong> · eieio.games</p><p>Shellvetica — top story, 634 points</p><p><a href="https://news.ycombinator.com/item?id=51025885">649 points · 106 comments</a></p></li><li><p><strong><a href="https://www.adriankrebs.ch/hn-lab-sentiment/">Show HN: Tracking HN sentiment on AI labs and their models</a></strong> · adriankrebs.ch</p><p>Show HN: tracking HN sentiment on AI labs and their models</p><p><a href="https://news.ycombinator.com/item?id=51026332">218 points · 101 comments</a></p></li><li><p><strong><a href="http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html">Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)</a></strong> · righto.com</p><p>Reverse-engineering a tiny 1980s chip that plays Christmas tunes</p><p><a href="https://news.ycombinator.com/item?id=51028154">50 points · 9 comments</a></p></li><li><p><strong><a href="https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/">Beating optimized CUDA with ordinary Rust</a></strong> · vectorware.com</p><p>Beating optimized CUDA with ordinary Rust</p><p><a href="https://news.ycombinator.com/item?id=51025260">228 points · 92 comments</a></p></li><li><p><strong><a href="https://github.com/erfanzar/inferrex">Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</a></strong> · github.com</p><p>Show HN: Inferrax, Rust/Metal LLM engine, 95B MoE in 23 GiB</p><p><a href="https://news.ycombinator.com/item?id=51022963">279 points · 79 comments</a></p></li><li><p><strong><a href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes">Firecracker vs. GVisor for AI Agent Sandboxes</a></strong> · e2b.dev</p><p>Firecracker vs. GVisor for AI agent sandboxes</p><p><a href="https://news.ycombinator.com/item?id=51028083">40 points · 22 comments</a></p></li><li><p><strong><a href="https://quin.fyi/posts/skymall.html">What happened to SkyMall's IP addresses?</a></strong> · quin.fyi</p><p>What happened to SkyMall's IP addresses?</p><p><a href="https://news.ycombinator.com/item?id=51026488">76 points · 21 comments</a></p></li><li><p><strong><a href="https://news.ycombinator.com/item?id=51027707">Tell HN: OpenAI is nerfing their models too, even with Daybreak</a></strong></p><p>Tell HN: OpenAI is nerfing their models too, even with Daybreak</p><p><a href="https://news.ycombinator.com/item?id=51027707">63 points · 16 comments</a></p></li><li><p><strong><a href="https://www.baseten.co/blog/inference-engineering-for-decision-models/">Inference engineering for decision models</a></strong> · baseten.co</p><p>Inference engineering for decision models</p><p><a href="https://news.ycombinator.com/item?id=51025904">80 points · 8 comments</a></p></li><li><p><strong><a href="https://github.com/manurueda/dardo">Show HN: Dardo, a super fast open source Rust reimplementation of Skydive</a></strong> · github.com</p><p>Show HN: Dardo, fast open-source Rust reimplementation of Skydive</p><p><a href="https://news.ycombinator.com/item?id=51011192">40 points · 12 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Tue, Dec 22</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-22</guid>
