@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 21:01:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:02:18 GMT</lastBuildDate>
             
     
     
@@ -207,7 +207,17 @@
     
     
     
+    
     <item>
+      <title>Anthropic OSS Scanner: 85,077 reports, 21,337 issues patched in two months</title>
+      <link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-23-anthropic-oss-scanner-21337-patches</guid>
+      <pubDate>Tue, 22 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg" alt=""/></p>
+<p>Anthropic <a href="https://www.anthropic.com/research/oss-scanner-dec-2026">reported Dec 22 PT</a> that OSS Scanner sent 85,077 vulnerability reports to 594 enrolled open-source projects by Dec 15, and maintainers had patched 21,337 issues (25%).</p><p>Of 12,253 high- or critical-severity reports, 4,378 (36%) were patched, with median fix times of 6.6 days overall and 4.7 days for high/critical. Anthropic also added GitHub Security Advisories delivery, dependency-risk alerts and severity cutoffs. Figures are Anthropic-reported.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI now requires an approved safety case for every inference research job</title>
       <link>https://openai.com/index/openai-safety-cases-update/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-23-openai-safety-cases-every-inference-job</guid>
@@ -727,15 +737,6 @@
       <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
 <p><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai">OpenAI</a> and Ligo Biosciences released CryoAnalysisBench, 100 cryo-EM tasks grading AI agents against expert-built structures, from raw microscope movies to atomic models.</p><p>GPT-6.2 Astra, running offline in Codex with no specialist software, wrote its own GPU code and matched expert resolution within 0.1 Å on three standard specimens. Expert-level results came mainly on easier complexes, and early mistakes were rarely revisited.</p>]]></description>
-    </item>
-<item>
-      <title>Anthropic raises AI R&amp;amp;D risk rating to 'uncertain', delays next pretraining run to January</title>
-      <link>https://www.anthropic.com/news/risk-report-updates</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-anthropic-risk-report-update</guid>
-      <pubDate>Fri, 11 Dec 2026 00:24:00 GMT</pubDate>
-      <enclosure url="https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg" alt=""/></p>
-<p><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic</a> raised its catastrophic-risk rating for automated AI R&amp;D from “low” to “uncertain”, citing its newest internal model, “Model 7”, which has produced improvements good enough to ship to production on its own.</p><p>Anthropic delayed pretraining of its next frontier model until January 2027, added a trial 14-day wait before new models are used for capabilities research, and said no frontier lab can yet stop the best-resourced attackers from stealing model weights.</p>]]></description>
     </item>
 </channel>
 </rss>
