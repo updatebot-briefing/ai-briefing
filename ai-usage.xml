@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 22 Dec 2026 21:18:30 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:18:13 GMT</lastBuildDate>
+    
     
     
     
@@ -40,6 +41,14 @@
     
     
     <item>
+<title>TokenMaxxer Dec 23: Claude Pro ~$1,160/mo API value vs ChatGPT Plus ~$490</title>
+<link>https://icreat.ai/ai-news/items/cvakhncx6xp35dqsjii9cy2gf</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-23-tokenmaxxer-subscription-worth</guid>
+<pubDate>Wed, 23 Dec 2026 11:15:00 GMT</pubDate>
+<enclosure url="https://image.icreat.ai/674f5604-ecbe-4bf1-b41f-57852041f746.jpeg" type="image/jpeg" length="0"/>
+<description><![CDATA[<img src="https://image.icreat.ai/674f5604-ecbe-4bf1-b41f-57852041f746.jpeg" alt=""/><p>A Dec 23 TokenMaxxer measurement, <a href="https://icreat.ai/ai-news/items/cvakhncx6xp35dqsjii9cy2gf">summarized here</a>, values a $20 Claude Pro plan at about $1,160 a month at API list prices (58x) versus about $490 for ChatGPT Plus (24x), roughly 2.4x at the same price.</p><p>Plans publishing a dollar allowance return far less: Copilot Pro+ $70 for $39 and Grok Build Premium $46 for $30. Larger tiers are estimates from stated multiples, e.g. Claude Ultra about $11,600 and ChatGPT Pro 200 about $9,740 a month.</p>]]></description>
+    </item>
+<item>
 <title>Claude Max vs ChatGPT Pro Dec 22: usage multiples, API task costs, holiday doubling</title>
 <link>https://enjoy.dev/blog/claude-max-vs-chatgpt-pro/</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-22-claude-max-vs-chatgpt-pro</guid>
