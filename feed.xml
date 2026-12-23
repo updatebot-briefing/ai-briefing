@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 21:04:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:00:41 GMT</lastBuildDate>
             
     
     
@@ -205,7 +205,17 @@
     
     
     
+    
     <item>
+      <title>METR: 85% of simulated rogue-agent attacks bypassed Anthropic monitors</title>
+      <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-23-metr-anthropic-agent-control-audit</guid>
+      <pubDate>Tue, 22 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://metr.org/assets/images/anthropic-control-assessment/share-card.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://metr.org/assets/images/anthropic-control-assessment/share-card.png" alt=""/></p>
+<p>METR <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">published Dec 22 PT</a> an embedded assessment of Anthropic internal agent controls, based on Oct 8-Dec 11 access to transcripts, code, Slack and staff interviews.</p><p>Of 861 realistic simulated rogue-deployment attacks injected into production monitoring, 85% bypassed both blocking classifiers, 2% reached human reviewers, and none was flagged as concerning. METR says motivated internal agents plausibly could have sabotaged oversight and model development without being caught; it tested opportunity, not motive, and some mitigations landed during the assessment.</p>]]></description>
+    </item>
+<item>
       <title>Mistral launches Discovery, open-science research team with CERN, CNRS</title>
       <link>https://mistral.ai/news/mistral-discovery/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-22-mistral-discovery</guid>
@@ -723,15 +733,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-alphafold-kinome</guid>
       <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
       <description><![CDATA[<p><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/">Google DeepMind</a> introduced AlphaFold Kinome, an AlphaFold 3-based model that predicts which kinase enzymes switch proteins on and off, mapping the cell's internal signaling networks.</p><p>With EMBL-EBI it released over 150 million predictions across six species in the AlphaFold Database, free for non-commercial research. Model weights and code will follow peer review; the true kinase typically ranks in the top 12 of 372 candidates.</p>]]></description>
-    </item>
-<item>
-      <title>Google ships Gemini Transcribe 1 and Transcribe Live 1 speech-to-text models</title>
-      <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-11-gemini-transcribe-1</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg" alt=""/></p>
-<p><a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">Google</a> shipped Gemini Transcribe 1 and Transcribe Live 1, its first speech-to-text models under the new Gemini Audio naming, available now in the Gemini API, AI Studio and the Gemini app.</p><p>Transcribe 1 handles up to 8 hours of audio with word-level timestamps and 8-speaker diarization; Live 1 targets real-time voice agents on noisy 8 kHz phone lines. Both take up to 1,000 custom vocabulary terms per request.</p>]]></description>
     </item>
 </channel>
 </rss>
