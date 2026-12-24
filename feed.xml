@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 21:03:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:04:27 GMT</lastBuildDate>
             
     
     
@@ -216,7 +216,17 @@
     
     
     
+    
     <item>
+      <title>Palo Alto Networks to acquire Terra Security; ~$550M reported</title>
+      <link>https://www.morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-24-palo-alto-networks-terra-security</guid>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://mmx.prnewswire.com/media/MS381466/Palo-Alto-Networks-Logo-2025.jpg?id=OA3142718" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://mmx.prnewswire.com/media/MS381466/Palo-Alto-Networks-Logo-2025.jpg?id=OA3142718" alt=""/></p>
+<p>Palo Alto Networks <a href="https://www.morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders">announced Dec 23 PT</a> its intent to acquire Terra Security, whose agent swarms run continuous penetration testing, exposure validation and red teaming across web, API, AI, cloud, identity and network surfaces.</p><p>Terra will integrate into Cortex after closing, expected in Palo Alto's fiscal Q3 2027, and is already available via Unit 42. Terms were not disclosed; about $550 million was reported by Calcalist — unconfirmed by either company.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI adds stereo sound generation to ChatGPT and Codex</title>
       <link>https://maccus.fr/en/chatgpt-sound-effects-music/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-24-openai-sound-generation-chatgpt-codex</guid>
@@ -736,13 +746,6 @@
       <enclosure url="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1500480993.jpg?c=16x9&amp;q=w_800,c_fill" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1500480993.jpg?c=16x9&amp;q=w_800,c_fill" alt=""/></p>
 <p>Maryland became the first state to declare an emergency over suspected AI-linked cyberattacks, CNN reported</a>, after unemployment websites in nine states went offline. Gov. Wes Moore signed the emergency Dec 11 PT and deployed National Guard cyber specialists; on Dec 12 PT the Social Security Administration cut its computer connections to state unemployment programs.</p><p>At least 17 states were reportedly targeted in the past week and a federal criminal investigation is under way. Officials believe AI assistance explains the speed and scale, but no agency has publicly named the tools or attackers — the AI attribution remains unconfirmed.</p>]]></description>
-    </item>
-<item>
-      <title>Ex-Anthropic and OpenAI safety staff join Encode to push binding AI limits</title>
-      <link>https://toptech.news/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-13-ex-safety-staff-encode-sb27</guid>
-      <pubDate>Sat, 12 Dec 2026 18:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Gavin Weinberg, formerly at Anthropic, and Jasmine Wang, formerly at OpenAI, have joined the nonprofit Encode to advise lawmakers on technical AI policy, TechCrunch reported Dec 12 PT</a>. Both argue labs locked in a race cannot be relied on to police themselves.</p><p>Encode co-sponsors California SB 27, the Keeping Human Control of AI Act, which would let the state limit compute for frontier research, including recursive self-improvement, and impose a waiting period after a model's weights last change. Weinberg said Claude led about 1% of Anthropic R&amp;D in February and about 26% by August. SB 27 is a proposal, not law.</p>]]></description>
     </item>
 </channel>
 </rss>
