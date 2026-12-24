@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 21:03:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:03:39 GMT</lastBuildDate>
             
     
     
@@ -215,7 +215,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI adds stereo sound generation to ChatGPT and Codex</title>
+      <link>https://maccus.fr/en/chatgpt-sound-effects-music/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-24-openai-sound-generation-chatgpt-codex</guid>
+      <pubDate>Thu, 24 Dec 2026 00:21:00 GMT</pubDate>
+      <enclosure url="https://maccus.fr/wp-content/uploads/2026/12/chart-filters-en.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://maccus.fr/wp-content/uploads/2026/12/chart-filters-en.png" alt=""/></p>
+<p>OpenAI <a href="https://maccus.fr/en/chatgpt-sound-effects-music/">rolled out sound generation on Dec 23 PT</a> to paid ChatGPT plans from Go up, on web and desktop, in Work mode with higher reasoning and in Codex. A dedicated model layers stereo effects, ambience, instrumental music and scripted speech; no songs, voice cloning or API yet.</p><p>Every clip carries Google DeepMind's SynthID watermark, harder to detect in very short or mixed audio. OpenAI reports its input and output filters together stopped 98.7% of forbidden test requests; figures are vendor-reported.</p>]]></description>
+    </item>
+<item>
       <title>Crunchbase: OpenAI and Anthropic took 70% of $325B frontier-lab funding</title>
       <link>https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-24-crunchbase-frontier-labs-325b-2026</guid>
@@ -733,15 +743,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-13-ex-safety-staff-encode-sb27</guid>
       <pubDate>Sat, 12 Dec 2026 18:00:00 GMT</pubDate>
       <description><![CDATA[<p>Gavin Weinberg, formerly at Anthropic, and Jasmine Wang, formerly at OpenAI, have joined the nonprofit Encode to advise lawmakers on technical AI policy, TechCrunch reported Dec 12 PT</a>. Both argue labs locked in a race cannot be relied on to police themselves.</p><p>Encode co-sponsors California SB 27, the Keeping Human Control of AI Act, which would let the state limit compute for frontier research, including recursive self-improvement, and impose a waiting period after a model's weights last change. Weinberg said Claude led about 1% of Anthropic R&amp;D in February and about 26% by August. SB 27 is a proposal, not law.</p>]]></description>
-    </item>
-<item>
-      <title>227 cryptographers ask Anthropic and OpenAI for frontier model access</title>
-      <link>https://cryptography-letter.ai/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-13-cryptographers-letter-model-access</guid>
-      <pubDate>Fri, 11 Dec 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://cryptography-letter.ai/social-card.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://cryptography-letter.ai/social-card.png" alt=""/></p>
-<p>An open letter from cryptography researchers, dated Dec 11 PT, reached 227 signers by Dec 13 PT. It calls on Anthropic and OpenAI to <a href="https://cryptography-letter.ai/">provide the cryptography community access to state-of-the-art models under narrow safeguards against misuse</a>, after both labs restricted using their models to investigate widely used cryptography.</p><p>Signers include Martin Hellman, Bruce Schneier, Dan Boneh and Cynthia Dwork. They argue vulnerability hunting is essential to secure systems, and that restrictions impeding defenders can advantage attackers who use other models. Neither lab had publicly replied in the coverage checked.</p>]]></description>
     </item>
 </channel>
 </rss>
