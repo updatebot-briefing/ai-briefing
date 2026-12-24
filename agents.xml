@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 21:16:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:17:33 GMT</lastBuildDate>
+<item>
+<title>Hermes Agent v1.1.1 fixes mobile sign-in against v1.1.0 gateways</title>
+<link>https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-24-hermes-v1-1-1</guid>
+<pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://opengraph.githubassets.com/3e7fd75a9dd12cdd5df16085643309e9845ae97076a13be59886272ff5cab31f/NousResearch/hermes-agent/releases/tag/v1.1.1" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://opengraph.githubassets.com/3e7fd75a9dd12cdd5df16085643309e9845ae97076a13be59886272ff5cab31f/NousResearch/hermes-agent/releases/tag/v1.1.1" alt=""/></p>
+<p>Nous Research published <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1">Hermes Agent v1.1.1</a> on Dec 24 PT, a patch rolling up 45 PRs since v1.1.0 across desktop, Microsoft Store, CLI, Docker and Hermes Cloud.</p><p>It fixes Hermes Mobile sign-in against a v1.1.0 gateway: Android failed at sign-in and iOS got stuck after its first token expired. Updating the gateway fixes installed apps with no app update. Also in the window: subagent fan-out spend ceilings and rollback protection for Linux AppImage updates.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot gets proactive: finds work, watches web pages, calls US/Canada/UK</title>
 <link>https://www.grokati.com/articles/2026-12-23-grok-bot-proactive-updates-phone-calls-web-watching</link>
@@ -534,13 +543,6 @@
 <enclosure url="https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/uploads/changelog-og.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/uploads/changelog-og.png" alt=""/></p>
 <p>SpaceXAI's Grok Build has made its Cloud Agents multiplayer by default. Teammates can now mention @Build in Slack, Microsoft Teams, Linear, GitHub or Jira and steer a running agent together, adding context or redirecting it mid-task instead of starting over.</p><p>Agents on shared surfaces now run under team-owned service accounts, using each steering teammate's own auth, approvals and billing — commits and PRs land under their name, and personal secrets, files and skills no longer load onto the agent VM. Read the <a href="https://cursor.com/changelog">official changelog</a>.</p>]]></description>
-</item>
-<item>
-<title>Meta launches Muse AI agent in the EU</title>
-<link>https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-07-muse-eu-launch</guid>
-<pubDate>Mon, 07 Dec 2026 14:29:41 GMT</pubDate>
-<description><![CDATA[<p>Meta launched its Muse personal AI agent in the European Union on Monday, Dec 7, <a href="https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/">Reuters reported</a>. Muse is free for users 18 and over on iOS, Android and muse.ai, with paid plans for extra usage.</p><p>Muse handles tasks like booking travel and sending emails, and Meta says its conversations and virtual-machine data are not shared with its advertising systems. AI glasses support in the EU is promised in the months ahead; the $299 Muse Charm stays US-only.</p><p>Trivago is a launch partner, letting Muse users compare live prices across 7 million-plus hotels. Muse launched in the US in September and reached the UK on Nov 24.</p>]]></description>
 </item>
 </channel>
 </rss>
