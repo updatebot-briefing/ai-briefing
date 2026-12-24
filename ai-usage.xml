@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 23 Dec 2026 21:18:13 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:19:30 GMT</lastBuildDate>
+    
     
     
     
@@ -41,6 +42,14 @@
     
     
     <item>
+<title>Claude holiday 2x tested: Ultra ~$22,926/mo API value vs $10,474 ChatGPT Pro</title>
+<link>https://news.czb.com/en/news/bb-384553</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-24-claude-holiday-double-tested</guid>
+<pubDate>Thu, 24 Dec 2026 07:23:00 GMT</pubDate>
+<enclosure url="https://news.czb.com/wp-content/uploads/czb-covers/default/flash-en-6352fb4331.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<img src="https://news.czb.com/wp-content/uploads/czb-covers/default/flash-en-6352fb4331.jpg" alt=""/><p>SemiAnalysis tested Claude's holiday offer and confirmed a genuine full 2x, <a href="https://news.czb.com/en/news/bb-384553">CZB News reported Dec 23 PT</a>. Maxing weekly limits in agent use at Opus 5.6 API prices values $200 Ultra at about $22,926 a month (about 115x its fee), $100 Max at $11,682 and $20 Pro at $2,326.</p><p>At $200, ChatGPT Pro is put at $10,474 and Google AI Ultra at $10,436 a month. The figure is a monthlyized ceiling from the weekly cap; usage counts half toward limits through Jan 3, 4pm PT, after which Ultra falls back to about $11,463.</p>]]></description>
+    </item>
+<item>
 <title>TokenMaxxer Dec 23: Claude Pro ~$1,160/mo API value vs ChatGPT Plus ~$490</title>
 <link>https://icreat.ai/ai-news/items/cvakhncx6xp35dqsjii9cy2gf</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-23-tokenmaxxer-subscription-worth</guid>
