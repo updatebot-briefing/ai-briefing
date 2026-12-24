@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 21:04:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:00:25 GMT</lastBuildDate>
             
     
     
@@ -211,7 +211,15 @@
     
     
     
+    
     <item>
+      <title>Altman proposes federal frontier-AI agency with capability limits</title>
+      <link>https://www.gadgets360.com/ai/news/sam-altman-says-openai-slowed-ai-development-for-safety-calls-for-federal-oversight-12507199</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-24-altman-federal-frontier-agency</guid>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Sam Altman <a href="https://www.gadgets360.com/ai/news/sam-altman-says-openai-slowed-ai-development-for-safety-calls-for-federal-oversight-12507199">proposed on Dec 23 PT</a> a US federal agency focused only on the handful of labs building systems reasonably capable of catastrophic harm, with a dual mandate of safety and abundant access.</p><p>It would set common capability limits, require safety cases to advance beyond them, inspect regulated labs, and eventually limit how smart AI can be relative to people. Altman said OpenAI has substantially slowed capability improvement for safety; this is a proposal, not legislation.</p>]]></description>
+    </item>
+<item>
       <title>Trump undecided on unanimous AI chip export bill, citing chip stocks</title>
       <link>https://nglobenews.com/en/article/us-trump-well-see-ai-chip-export-bill-chip-stocks-2026-12-22/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-23-trump-undecided-ai-chip-export-bill</guid>
@@ -731,15 +739,6 @@
       <enclosure url="https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800" alt=""/></p>
 <p>Google has reportedly suspended work with AI data-labeling startup Mercor, one of its biggest customers, <a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/">TechCrunch reported Dec 12 PT</a> citing Forbes. Sources said the decision was not related to Mercor's China business; Google declined to comment. Unconfirmed.</p><p>Mercor has denied accusations it helped Chinese AI firms distill U.S. models, says China is under 1% of revenue, and told The Economist it is winding down China business. Meta AI chief Alexandr Wang posted approvingly about the pause.</p>]]></description>
-    </item>
-<item>
-      <title>Meta PSIVal: best personal agent passes only 27.6% of months-long scenarios</title>
-      <link>https://research.meta.ai/blog/psival</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-12-meta-psival-personal-agent-benchmark</guid>
-      <pubDate>Fri, 11 Dec 2026 18:06:46 GMT</pubDate>
-      <enclosure url="https://research.meta.ai/articles/psival/hero/blog-header-light-v2.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://research.meta.ai/articles/psival/hero/blog-header-light-v2.webp" alt=""/></p>
-<p>Meta Superintelligence Labs introduced <a href="https://research.meta.ai/blog/psival">PSIVal</a> on Dec 11 PT, a held-out benchmark running personal agents through 37 scenarios over simulated weeks and months across messaging, browsers, home systems and wearables.</p><p>Meta's strongest tested model, Muse Wonder Full, passed 27.6% of rollouts at about $23 each and all five attempts on only 5.4% of scenarios. Results are vendor-reported, cover five Meta models only, and PSIVal has no public download or leaderboard.</p>]]></description>
     </item>
 </channel>
 </rss>
