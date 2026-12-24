@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 21:17:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:16:59 GMT</lastBuildDate>
+<item>
+<title>Grok Bot gets proactive: finds work, watches web pages, calls US/Canada/UK</title>
+<link>https://www.grokati.com/articles/2026-12-23-grok-bot-proactive-updates-phone-calls-web-watching</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-24-grok-bot-proactive-page-watch</guid>
+<pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://www.grokati.com/images/articles/2026-12-23-grok-bot-phone-calls-us-canada-uk.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://www.grokati.com/images/articles/2026-12-23-grok-bot-phone-calls-us-canada-uk.jpg" alt=""/></p>
+<p>SpaceXAI's @bot announced Dec 23 PT that Grok Bot is <a href="https://www.grokati.com/articles/2026-12-23-grok-bot-proactive-updates-phone-calls-web-watching">more proactive</a>: it looks across connected tools, finds work to take on, and asks before it acts.</p><p>It can also watch any web page for changes such as price drops, restocks and open appointments, and make phone calls in all 50 US states, Canada and the UK, including scheduling reservations, staying on hold, and dialing from your own number. No new price or quota was listed.</p>]]></description>
+</item>
 <item>
 <title>First US privacy class action over Muse alleges Signal, health and finance access</title>
 <link>https://www.allthingsmuse.com/articles/ramirez-v-meta-muse-privacy-class-action/</link>
@@ -532,15 +541,6 @@
 <guid isPermaLink="false">updatebot-muse-agents-2026-12-07-muse-eu-launch</guid>
 <pubDate>Mon, 07 Dec 2026 14:29:41 GMT</pubDate>
 <description><![CDATA[<p>Meta launched its Muse personal AI agent in the European Union on Monday, Dec 7, <a href="https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/">Reuters reported</a>. Muse is free for users 18 and over on iOS, Android and muse.ai, with paid plans for extra usage.</p><p>Muse handles tasks like booking travel and sending emails, and Meta says its conversations and virtual-machine data are not shared with its advertising systems. AI glasses support in the EU is promised in the months ahead; the $299 Muse Charm stays US-only.</p><p>Trivago is a launch partner, letting Muse users compare live prices across 7 million-plus hotels. Muse launched in the US in September and reached the UK on Nov 24.</p>]]></description>
-</item>
-<item>
-<title>Grok Build Cloud Agents go multiplayer across Slack, Teams, Jira, Linear and GitHub</title>
-<link>https://cryptobriefing.com/grok-build-agents-multiplayer-collaboration/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-07-grok-build-multiplayer</guid>
-<pubDate>Mon, 07 Dec 2026 19:22:40 GMT</pubDate>
-<enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/07142234/library-grok-build-agents-now-let-whole-teams-steer-the-same-ai-.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/07142234/library-grok-build-agents-now-let-whole-teams-steer-the-same-ai-.jpg" alt=""/></p>
-<p>Grok Build shipped multiplayer Cloud Agents on Dec 7, per its changelog entry “Multiplayer Agents Everywhere you Work”: Cloud Agents are now built for multiplayer teamwork and steering by default, <a href="https://cryptobriefing.com/grok-build-agents-multiplayer-collaboration/">Crypto Briefing reported</a>.</p><p>Teammates can tag @Build in Slack, Microsoft Teams, Linear, GitHub or Jira and steer a running agent in real time, without restarting the session. Agents run under team-owned service accounts, and each steering action is credited and billed to the teammate doing it.</p><p>Team admins must switch the settings on before shared steering works. It is the first major feature under the Grok Build name since Cursor was renamed on Nov 30.</p>]]></description>
 </item>
 </channel>
 </rss>
