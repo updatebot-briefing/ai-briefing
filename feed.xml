@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 21:01:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:02:20 GMT</lastBuildDate>
             
     
     
@@ -220,7 +220,17 @@
     
     
     
+    
     <item>
+      <title>Anthropic closes at record $157.05, near $2.1 trillion</title>
+      <link>https://chipdispatch.com/articles/anthropic-closes-at-record-157-05-as-ai-rebound-continues</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-25-anthropic-record-close-2-1t</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 GMT</pubDate>
+      <enclosure url="https://chipdispatch.com/media/7a/7ae65bb84fd21afa.1280.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://chipdispatch.com/media/7a/7ae65bb84fd21afa.1280.webp" alt=""/></p>
+<p>Anthropic shares <a href="https://chipdispatch.com/articles/anthropic-closes-at-record-157-05-as-ai-rebound-continues">closed Dec 24 PT at a record $157.05</a>, up 2.71% in the shortened Christmas Eve session after a 10.92% rebound the day before, with an intraday high of $161.87. StockAnalysis put the value near $2.15 trillion; other share counts put it closer to $2.10 trillion.</p><p>Volume was about 54% below average and no company announcement explained the move. The next dated test is Jan 5, 2027, when 303 million more shares become eligible for sale, about 2.2% of shares outstanding.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI faces an estimated $90B compute bill in 2027</title>
       <link>https://dealroom.co/news/184655-openai-s-90b-compute-bill-in-2027-ramps-up-ipo-pressure/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-25-openai-90b-compute-bill-2027</guid>
@@ -740,15 +750,6 @@
       <enclosure url="https://www.companieshistory.com/wp-content/uploads/2026/12/Wall-Street-Analysts-Initiate-Anthropic-Coverage-With-Buy-Ratings-Ahead-Of-Lockup-Expiry.jpeg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.companieshistory.com/wp-content/uploads/2026/12/Wall-Street-Analysts-Initiate-Anthropic-Coverage-With-Buy-Ratings-Ahead-Of-Lockup-Expiry.jpeg" alt=""/></p>
 <p>Anthropic collected 22 buy-equivalent analyst ratings and zero sells on Dec 14 PT as post-IPO quiet-period restrictions ended, <a href="https://www.companieshistory.com/wall-street-analysts-initiate-anthropic-coverage-with-buy-ratings-ahead-of-lockup-expiry/">reported Dec 15 PT</a>. Morgan Stanley and TD Cowen set $175 targets versus Friday's $121.64 close.</p><p>Up to 303 million locked-up shares became eligible for sale Dec 15 PT, about 2.2% of shares outstanding. More tranches follow in January and February, while co-founders remain locked up until late 2027.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI launches Skydive voice-controlled computer use</title>
-      <link>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-openai-skydive</guid>
-      <pubDate>Mon, 14 Dec 2026 19:38:11 GMT</pubDate>
-      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024" alt=""/></p>
-<p>OpenAI launched <a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">Skydive</a> on Dec 14 PT, a ChatGPT desktop feature for Mac that lets users control their computer by speaking or typing while the model sees a live screen feed and clicks, types and navigates apps.</p><p>OpenAI says it works 17x faster than its existing computer use, and up to 26x in fastest mode at 300 clicks per minute. It is available to Pro users outside the EEA, UK and Switzerland and Business Premium users worldwide, drawing heavily on usage allowances.</p>]]></description>
     </item>
 </channel>
 </rss>
