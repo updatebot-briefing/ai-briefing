@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 21:04:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:00:22 GMT</lastBuildDate>
             
     
     
@@ -217,7 +217,17 @@
     
     
     
+    
     <item>
+      <title>Trump says he will sign unanimous AI chip export bill</title>
+      <link>https://dailybeltway.com/us-politics/trump-says-hell-sign-ai-chip-export-bill-despite-trade-war-fears/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-25-trump-will-sign-chip-export-bill</guid>
+      <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://dailybeltway.com/wp-content/uploads/2026/12/file-photo-trump-says-hell-sign-ai-chip-export-bill-despite-trade-war-f.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://dailybeltway.com/wp-content/uploads/2026/12/file-photo-trump-says-hell-sign-ai-chip-export-bill-despite-trade-war-f.jpg" alt=""/></p>
+<p>President Trump <a href="https://dailybeltway.com/us-politics/trump-says-hell-sign-ai-chip-export-bill-despite-trade-war-fears/">said Dec 24 PT</a> he will sign the Export Controls Modernization Act (S. 6088), telling NBC News: “I think it’s a bill that can cause lots of problems but I’m going to sign it. I’m not going to do a veto.” That ends days of doubt after he warned it could crash chip stocks and cause a trade war.</p><p>The bill passed the Senate unanimously and the House 331-0. It bars licensing Nvidia’s top Blackwell chips to China, requires 15 days’ notice to Congress for covered chips like the H200, adds tracking, and raises top civil fines to $1.2 million. It is not law until signed; the deadline is Jan 1.</p>]]></description>
+    </item>
+<item>
       <title>Palo Alto Networks to acquire Terra Security; ~$550M reported</title>
       <link>https://www.morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-24-palo-alto-networks-terra-security</guid>
@@ -737,15 +747,6 @@
       <enclosure url="https://opengraph.githubassets.com/fac286b6b5dc9cbff6cb3f72dc8a3b99733655ff561e193fb2a4c2eec0ee3d72/openai/math" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://opengraph.githubassets.com/fac286b6b5dc9cbff6cb3f72dc8a3b99733655ff561e193fb2a4c2eec0ee3d72/openai/math" alt=""/></p>
 <p>OpenAI added 12 manuscripts by an unnamed internal model to its <a href="https://github.com/openai/math">public math repository</a> on Dec 12 PT, claiming proofs of the extended Riemann hypothesis, an explicit abc-conjecture bound, and Schanuel's conjecture. The catalogue now holds 748 manuscripts in 379 families.</p><p>OpenAI calls the collection raw research data, not polished papers: only about 42% of top-line results have Lean formalizations, and unformalized results could have issues. Independent Lean checks reported by Dec 13 PT pass for the headline statements, but human mathematicians must still audit the formal definitions; nothing is peer-reviewed yet.</p>]]></description>
-    </item>
-<item>
-      <title>Maryland declares emergency over suspected AI-linked attacks on unemployment systems</title>
-      <link>https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk?cid=external-feeds_iluminar_meta</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-13-maryland-ai-cyber-emergency</guid>
-      <pubDate>Sat, 12 Dec 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1500480993.jpg?c=16x9&amp;q=w_800,c_fill" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1500480993.jpg?c=16x9&amp;q=w_800,c_fill" alt=""/></p>
-<p>Maryland became the first state to declare an emergency over suspected AI-linked cyberattacks, CNN reported</a>, after unemployment websites in nine states went offline. Gov. Wes Moore signed the emergency Dec 11 PT and deployed National Guard cyber specialists; on Dec 12 PT the Social Security Administration cut its computer connections to state unemployment programs.</p><p>At least 17 states were reportedly targeted in the past week and a federal criminal investigation is under way. Officials believe AI assistance explains the speed and scale, but no agency has publicly named the tools or attackers — the AI attribution remains unconfirmed.</p>]]></description>
     </item>
 </channel>
 </rss>
