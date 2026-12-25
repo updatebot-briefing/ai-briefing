@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 21:02:20 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:02:54 GMT</lastBuildDate>
             
     
     
@@ -221,7 +221,17 @@
     
     
     
+    
     <item>
+      <title>Tencent releases Hy4.1 Flash open weights</title>
+      <link>https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-25-tencent-hy4-1-flash-open-weights</guid>
+      <pubDate>Thu, 24 Dec 2026 06:20:00 GMT</pubDate>
+      <enclosure url="https://neuralbrew.ai/assets/covers/en/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://neuralbrew.ai/assets/covers/en/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license.jpg" alt=""/></p>
+<p>Tencent <a href="https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/">released Hy4.1 Flash open weights on Dec 24 PT</a> in BF16 and INT4: a 220B-parameter multimodal mixture-of-experts model with about 12B active per token and 1M-token context, priced at $0.07/$0.281 per million input/output tokens.</p><p>Arena ranked it #7 among open models on its Agent Arena Index, and Tencent reports 74.9% on OSWorld 2.1, though median cost per task doubled versus Hy4 Flash. The custom Tencent Hy License requires a separate deal for large API hosts; it is not Apache 2.0.</p>]]></description>
+    </item>
+<item>
       <title>Anthropic closes at record $157.05, near $2.1 trillion</title>
       <link>https://chipdispatch.com/articles/anthropic-closes-at-record-157-05-as-ai-rebound-continues</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-25-anthropic-record-close-2-1t</guid>
@@ -741,15 +751,6 @@
       <enclosure url="https://api-docs.deepseek.com/img/deepseek-social-card.jpeg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://api-docs.deepseek.com/img/deepseek-social-card.jpeg" alt=""/></p>
 <p>DeepSeek updated V4.1 Flash to <a href="https://api-docs.deepseek.com/updates/">DeepSeek-V4.1-Flash-1214</a> on Dec 14 PT across web, app and API at unchanged pricing, saying it was jointly trained on NVIDIA and Ascend 950DT GPUs.</p><p>Vendor-reported scores include Terminal-Bench 4.1 at 61.1 and OSWorld V2.1 at 83.3 on an offline subset. Parallel tool calls cut waiting time, and the model adds trained long-horizon computer use with user permission.</p>]]></description>
-    </item>
-<item>
-      <title>Anthropic gets 22 buy ratings as 303M shares unlock</title>
-      <link>https://www.companieshistory.com/wall-street-analysts-initiate-anthropic-coverage-with-buy-ratings-ahead-of-lockup-expiry/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-anthropic-buy-ratings-lockup</guid>
-      <pubDate>Tue, 15 Dec 2026 06:13:14 GMT</pubDate>
-      <enclosure url="https://www.companieshistory.com/wp-content/uploads/2026/12/Wall-Street-Analysts-Initiate-Anthropic-Coverage-With-Buy-Ratings-Ahead-Of-Lockup-Expiry.jpeg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.companieshistory.com/wp-content/uploads/2026/12/Wall-Street-Analysts-Initiate-Anthropic-Coverage-With-Buy-Ratings-Ahead-Of-Lockup-Expiry.jpeg" alt=""/></p>
-<p>Anthropic collected 22 buy-equivalent analyst ratings and zero sells on Dec 14 PT as post-IPO quiet-period restrictions ended, <a href="https://www.companieshistory.com/wall-street-analysts-initiate-anthropic-coverage-with-buy-ratings-ahead-of-lockup-expiry/">reported Dec 15 PT</a>. Morgan Stanley and TD Cowen set $175 targets versus Friday's $121.64 close.</p><p>Up to 303 million locked-up shares became eligible for sale Dec 15 PT, about 2.2% of shares outstanding. More tranches follow in January and February, while co-founders remain locked up until late 2027.</p>]]></description>
     </item>
 </channel>
 </rss>
