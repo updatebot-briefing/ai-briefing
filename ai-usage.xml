@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 21:19:30 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 21:17:19 GMT</lastBuildDate>
+    
     
     
     
@@ -42,6 +43,13 @@
     
     
     <item>
+<title>11 AI subscriptions vs API pay-as-you-go: break-even depends on model tier</title>
+<link>https://feedsmonitor.com/article/i-compared-11-ai-subscriptions-against-api-pay-as-you-go-here-s-the-6ed9387901</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-25-subscription-api-breakeven</guid>
+<pubDate>Fri, 25 Dec 2026 18:47:00 GMT</pubDate>
+<description><![CDATA[<p>A <a href="https://feedsmonitor.com/article/i-compared-11-ai-subscriptions-against-api-pay-as-you-go-here-s-the-6ed9387901">Dec 25 comparison</a> prices 11 paid plans against API pay-as-you-go with fixed token assumptions and list prices checked Dec 15. A default profile costs about $11.30 a month at mid-tier API rates, under ChatGPT Plus at $20.</p><p>At frontier rates the same questions and uploads alone run about $36 a month, so a $20 plan never breaks even. Break-even at mid tier is about 101 long sessions a month for $20 plans and 191 for $30 plans like Grok Premium.</p>]]></description>
+    </item>
+<item>
 <title>Claude holiday 2x tested: Ultra ~$22,926/mo API value vs $10,474 ChatGPT Pro</title>
 <link>https://news.czb.com/en/news/bb-384553</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-24-claude-holiday-double-tested</guid>
