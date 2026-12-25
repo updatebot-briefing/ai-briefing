@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 21:00:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:01:46 GMT</lastBuildDate>
             
     
     
@@ -219,7 +219,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI faces an estimated $90B compute bill in 2027</title>
+      <link>https://dealroom.co/news/184655-openai-s-90b-compute-bill-in-2027-ramps-up-ipo-pressure/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-25-openai-90b-compute-bill-2027</guid>
+      <pubDate>Thu, 24 Dec 2026 05:28:27 GMT</pubDate>
+      <enclosure url="https://sg-imgs.dealroom.co/725ceaecaa6e14522ac9e12f1e8be3dd.jpeg?cs=origin&amp;w=1200&amp;h=630&amp;fit=crop&amp;crop=faces%2Ccenter&amp;q=85" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://sg-imgs.dealroom.co/725ceaecaa6e14522ac9e12f1e8be3dd.jpeg?cs=origin&amp;w=1200&amp;h=630&amp;fit=crop&amp;crop=faces%2Ccenter&amp;q=85" alt=""/></p>
+<p>OpenAI could owe at least $90 billion for computing capacity in 2027 and $120–160 billion in 2028, <a href="https://dealroom.co/news/184655-openai-s-90b-compute-bill-in-2027-ramps-up-ipo-pressure/">according to a The Information analysis</a> of disclosed contracts and past forecasts reported Dec 24 PT. It is an estimate, not an official OpenAI figure; Oracle payments alone start in June 2027 at roughly $25 billion in year one.</p><p>CFO Sarah Friar has cited $130 billion in cash and $105 billion expected 2027 revenue, against projected cash burn of $45 billion this year and $40 billion next. Annualized revenue was about $50 billion at end-November, roughly flat for two months, sharpening IPO pressure.</p>]]></description>
+    </item>
+<item>
       <title>Grok 4.8 becomes the 1.8T looped model, beta after Christmas</title>
       <link>https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-25-grok-4-8-looped-1-8t-beta</guid>
@@ -739,15 +749,6 @@
       <enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024" alt=""/></p>
 <p>OpenAI launched <a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">Skydive</a> on Dec 14 PT, a ChatGPT desktop feature for Mac that lets users control their computer by speaking or typing while the model sees a live screen feed and clicks, types and navigates apps.</p><p>OpenAI says it works 17x faster than its existing computer use, and up to 26x in fastest mode at 300 clicks per minute. It is available to Pro users outside the EEA, UK and Switzerland and Business Premium users worldwide, drawing heavily on usage allowances.</p>]]></description>
-    </item>
-<item>
-      <title>Google launches free proactive Gemini agent</title>
-      <link>https://www.macrumors.com/2026/12/14/gemini-ios-agent/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-google-gemini-agent</guid>
-      <pubDate>Mon, 14 Dec 2026 21:55:00 GMT</pubDate>
-      <enclosure url="https://images.macrumors.com/t/EjJbcRqin3N06CStdPnI70uRFfU=/1920x/article-new/2024/03/google-gemini.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://images.macrumors.com/t/EjJbcRqin3N06CStdPnI70uRFfU=/1920x/article-new/2024/03/google-gemini.jpg" alt=""/></p>
-<p>Google introduced a free Gemini agent</a> on Dec 14 PT in the US, Canada, Australia and South Korea, working through one continuous conversation in an Agent tab and completing background tasks on an isolated virtual machine.</p><p>It gives a morning Gmail and Calendar briefing, flags urgent items, can sign in with permission, shop with Google Pay in the US and call businesses. Gemini Live also gained background multitasking, rolling out worldwide except the UK and EEA.</p>]]></description>
     </item>
 </channel>
 </rss>
