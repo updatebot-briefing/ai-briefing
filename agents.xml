@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 21:18:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:15:22 GMT</lastBuildDate>
+<item>
+<title>SpaceXAI swaps Grok 4.8 to a 1.8T looped model, beta after Christmas</title>
+<link>https://whatisagenticai.net/blog/what-is-grok-4-8/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-25-grok-4-8-looped-switch</guid>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<enclosure url="https://whatisagenticai.net/assets/og/og-what-is-grok-4-8.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://whatisagenticai.net/assets/og/og-what-is-grok-4-8.png" alt=""/></p>
+<p>Elon Musk said Dec 24 PT that SpaceXAI chose a 1.8-trillion-parameter looped model for Grok 4.8, replacing the 1.7T unlooped build, <a href="https://whatisagenticai.net/blog/what-is-grok-4-8/">reports say</a> from his X posts. He said it far outperformed the other model, with no scores published.</p><p>At least a beta is due shortly after Christmas; Grok 4.8 is not publicly released and Grok 4.7 remains newest in official docs. A 3.6T looped model has started training, about 20 days to completion. Grok models power Grok Bot.</p>]]></description>
+</item>
 <item>
 <title>ChatGPT dots may open from Android power button (unconfirmed code)</title>
 <link>https://www.slate.co.il/en/news/2026-12-24-openai-may-open-chatgpt-dots-from-the-power-button</link>
@@ -534,15 +543,6 @@
 <enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=c9492ce8026552458c9397ec7a6f502285896039" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=c9492ce8026552458c9397ec7a6f502285896039" alt=""/></p>
 <p>SpaceXAI shipped Grok Bot 1.9.0 on Dec 8 (including 1.8.0). Products now offer Add to cart, with a Cart button in the chat header listing items by store and checkout handled by the Bot.</p><p>Flight details now spell out bag and change rules, Connect apps shows clearer connection states, and Settings gains Trusted CA certificates for the Bot's computer. Read the <a href="https://grok.com/product/bot/changelog">official changelog</a>.</p>]]></description>
-</item>
-<item>
-<title>Meta brings Muse to CarPlay</title>
-<link>https://www.macrumors.com/2026/12/07/meta-muse-carplay/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-08-muse-carplay</guid>
-<pubDate>Tue, 08 Dec 2026 00:44:00 GMT</pubDate>
-<enclosure url="https://images.macrumors.com/t/qCAxA3zouwE17DFC0eHS5BHljXY=/400x0/article-new/2026/12/meta-muse-carplay.jpg?lossy" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://images.macrumors.com/t/qCAxA3zouwE17DFC0eHS5BHljXY=/400x0/article-new/2026/12/meta-muse-carplay.jpg?lossy" alt=""/></p>
-<p>Meta added CarPlay integration to its Muse app on Dec 7, <a href="https://www.macrumors.com/2026/12/07/meta-muse-carplay/">MacRumors reported</a>. Conversations sync from iPhone, and you can start a new chat or continue one hands-free from the car display.</p><p>Muse cannot control vehicle or iPhone functions, and there is no wake word — you open the app from the CarPlay screen to talk.</p>]]></description>
 </item>
 </channel>
 </rss>
