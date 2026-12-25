@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 21:00:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:00:57 GMT</lastBuildDate>
             
     
     
@@ -218,7 +218,17 @@
     
     
     
+    
     <item>
+      <title>Grok 4.8 becomes the 1.8T looped model, beta after Christmas</title>
+      <link>https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-25-grok-4-8-looped-1-8t-beta</guid>
+      <pubDate>Thu, 24 Dec 2026 22:08:00 GMT</pubDate>
+      <enclosure url="https://forklog.com/wp-content/uploads/img-c2b5fd16802050cc-3223980038037924.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://forklog.com/wp-content/uploads/img-c2b5fd16802050cc-3223980038037924.webp" alt=""/></p>
+<p>Elon Musk <a href="https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/">said Dec 24 PT</a> SpaceXAI will ship its 1.8-trillion-parameter looped model as Grok 4.8, dropping the 1.7T unlooped build named for 4.8 on Dec 18. He said the looped model “far outperformed” it in internal testing; no benchmarks were published.</p><p>The 1.8T model is in reinforcement learning, with at least a beta promised shortly after Christmas and no exact date, price or access list. Musk also said a 3.6T looped model has started training with more unique data, about 20 days to completion.</p>]]></description>
+    </item>
+<item>
       <title>Trump says he will sign unanimous AI chip export bill</title>
       <link>https://dailybeltway.com/us-politics/trump-says-hell-sign-ai-chip-export-bill-despite-trade-war-fears/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-25-trump-will-sign-chip-export-bill</guid>
@@ -738,15 +748,6 @@
       <enclosure url="https://images.macrumors.com/t/EjJbcRqin3N06CStdPnI70uRFfU=/1920x/article-new/2024/03/google-gemini.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://images.macrumors.com/t/EjJbcRqin3N06CStdPnI70uRFfU=/1920x/article-new/2024/03/google-gemini.jpg" alt=""/></p>
 <p>Google introduced a free Gemini agent</a> on Dec 14 PT in the US, Canada, Australia and South Korea, working through one continuous conversation in an Agent tab and completing background tasks on an isolated virtual machine.</p><p>It gives a morning Gmail and Calendar briefing, flags urgent items, can sign in with permission, shop with Google Pay in the US and call businesses. Gemini Live also gained background multitasking, rolling out worldwide except the UK and EEA.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI posts 12 manuscripts claiming extended Riemann, abc and Schanuel proofs</title>
-      <link>https://github.com/openai/math</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-13-openai-math-riemann-abc-schanuel</guid>
-      <pubDate>Sat, 12 Dec 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://opengraph.githubassets.com/fac286b6b5dc9cbff6cb3f72dc8a3b99733655ff561e193fb2a4c2eec0ee3d72/openai/math" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://opengraph.githubassets.com/fac286b6b5dc9cbff6cb3f72dc8a3b99733655ff561e193fb2a4c2eec0ee3d72/openai/math" alt=""/></p>
-<p>OpenAI added 12 manuscripts by an unnamed internal model to its <a href="https://github.com/openai/math">public math repository</a> on Dec 12 PT, claiming proofs of the extended Riemann hypothesis, an explicit abc-conjecture bound, and Schanuel's conjecture. The catalogue now holds 748 manuscripts in 379 families.</p><p>OpenAI calls the collection raw research data, not polished papers: only about 42% of top-line results have Lean formalizations, and unformalized results could have issues. Independent Lean checks reported by Dec 13 PT pass for the headline statements, but human mathematicians must still audit the formal definitions; nothing is peer-reviewed yet.</p>]]></description>
     </item>
 </channel>
 </rss>
