@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 21:15:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:16:11 GMT</lastBuildDate>
+<item>
+<title>Hermes Agent Dec 25 canary fixes desktop theme and AppImage updates</title>
+<link>https://github.com/NousResearch/hermes-agent/releases</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-25-hermes-canary-dec25</guid>
+<pubDate>Fri, 25 Dec 2026 06:46:27 GMT</pubDate>
+<enclosure url="https://opengraph.githubassets.com/c6b90f84567a731dfac1620d98d22016c60bbd2b6aa8d2a0cefa5885ec95b538/NousResearch/hermes-agent" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://opengraph.githubassets.com/c6b90f84567a731dfac1620d98d22016c60bbd2b6aa8d2a0cefa5885ec95b538/NousResearch/hermes-agent" alt=""/></p>
+<p>Nous Research published a Hermes Agent canary on Dec 25 (canary.20261225T064627Z-v1.1.1), per its <a href="https://github.com/NousResearch/hermes-agent/releases">GitHub releases</a>. It is a pre-release, not a stable release; the latest stable remains v1.1.1.</p><p>Changes are small: desktop skin-switch color transitions and focused chat palette timing, a gateway encode-collection fix, and moving no files when finishing an in-app AppImage update.</p>]]></description>
+</item>
 <item>
 <title>SpaceXAI swaps Grok 4.8 to a 1.8T looped model, beta after Christmas</title>
 <link>https://whatisagenticai.net/blog/what-is-grok-4-8/</link>
@@ -534,15 +543,6 @@
 <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png" alt=""/></p>
 <p>Google expanded its Gemini agent for business globally on Dec 9 and introduced minis in preview: specialized coworker agents for repeatable work like onboarding and pipeline reports, no code required, <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Google announced</a>.</p><p>Personal minis act as private extensions of your workflow; team minis coordinate across teammates. Both have their own identity, and team minis get their own Workspace accounts. A consumer personal agent is promised soon.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot 1.9.0: in-chat cart, flight bag and change rules, cleaner Connect apps</title>
-<link>https://grok.com/product/bot/changelog</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-08-grok-bot-1-9-0</guid>
-<pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=c9492ce8026552458c9397ec7a6f502285896039" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=c9492ce8026552458c9397ec7a6f502285896039" alt=""/></p>
-<p>SpaceXAI shipped Grok Bot 1.9.0 on Dec 8 (including 1.8.0). Products now offer Add to cart, with a Cart button in the chat header listing items by store and checkout handled by the Bot.</p><p>Flight details now spell out bag and change rules, Connect apps shows clearer connection states, and Settings gains Trusted CA certificates for the Bot's computer. Read the <a href="https://grok.com/product/bot/changelog">official changelog</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
