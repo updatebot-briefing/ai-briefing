@@ -7,7 +7,14 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 21:16:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:16:46 GMT</lastBuildDate>
+<item>
+<title>Muse Interests cutoff: Dec 22 sign-ups connected automatically</title>
+<link>https://emirhansonmez.medium.com/meta-promised-no-ad-sharing-then-it-built-interests-md-6bd7e9dc0014</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-25-muse-interests-dec22-cutoff</guid>
+<pubDate>Fri, 25 Dec 2026 06:33:01 GMT</pubDate>
+<description><![CDATA[<p>Meta's Muse privacy page, read Dec 25, sets a Dec 22 cutoff for the Interests Connector: earlier sign-ups stay opted out unless they enable it, while sign-ups on or after Dec 22 are connected automatically, <a href="https://emirhansonmez.medium.com/meta-promised-no-ad-sharing-then-it-built-interests-md-6bd7e9dc0014">a Dec 25 analysis reports</a>.</p><p>The Interests.md summary is shared with Facebook and Instagram in the same account and can be inspected under Settings. Meta says it will not personalize ads before Mar 31, 2027; disconnecting stops new sharing, not what was already gathered.</p>]]></description>
+</item>
 <item>
 <title>Hermes Agent Dec 25 canary fixes desktop theme and AppImage updates</title>
 <link>https://github.com/NousResearch/hermes-agent/releases</link>
@@ -534,15 +541,6 @@
 <enclosure url="https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-holiday-update-2026-grok-bots.jpg?quality=82&amp;amp;strip=all" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-holiday-update-2026-grok-bots.jpg?quality=82&amp;amp;strip=all" alt=""/></p>
 <p>Tesla's 2026 Holiday Update, announced Dec 8 and rolling out shortly, lets owners talk to each of their Grok Bots directly from the car and check their status at a glance, <a href="https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/">Electrek reported</a>.</p><p>Grok can also write and send texts for you, and Grok reaches older Intel Model 3 and Model Y cars. Intel Model S and X were not mentioned.</p>]]></description>
-</item>
-<item>
-<title>Google launches Gemini minis, coworker agents with their own Workspace accounts</title>
-<link>https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-09-google-minis</guid>
-<pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
-<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png" alt=""/></p>
-<p>Google expanded its Gemini agent for business globally on Dec 9 and introduced minis in preview: specialized coworker agents for repeatable work like onboarding and pipeline reports, no code required, <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Google announced</a>.</p><p>Personal minis act as private extensions of your workflow; team minis coordinate across teammates. Both have their own identity, and team minis get their own Workspace accounts. A consumer personal agent is promised soon.</p>]]></description>
 </item>
 </channel>
 </rss>
