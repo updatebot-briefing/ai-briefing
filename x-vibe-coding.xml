@@ -7,7 +7,61 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/x-vibe-coding.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 21:23:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:14:42 +0000</lastBuildDate>
+    <item><title>Top 10 vibe coding posts on X, Dec 25 2026</title><link>https://x.com/theo/status/2136532744041607632</link><guid isPermaLink="false">updatebot-xvibecoding-2026-12-25</guid><pubDate>Fri, 25 Dec 2026 21:14:42 +0000</pubDate><enclosure url="https://pbs.twimg.com/media/HaZ7_FQXcAAjvda.jpg" type="image/jpeg" length="0" /><description><![CDATA[<img src="https://pbs.twimg.com/media/HaZ7_FQXcAAjvda.jpg" alt="t3os launch preview" />
+<p>Top 10 vibe coding posts on X from the past 24 hours (Dec 24, 1:00 PM PT to Dec 25, 1:11 PM PT, 2026), led by Theo's t3os launch and covering agent-swarm audits, 100k-run harness benchmarks, MCP-native harnesses, multi-model CLI orchestrators, embedded hardware vibe coding, tailnet subagent forks, verification gates, and Slack-based dev swarms.</p>
+<ol>
+  <li>
+    <p><strong>t3os: an Ubuntu-based headless OS built for coding agents</strong></p>
+    <p>Theo launched t3os, a bash-first headless OS on Ubuntu with dynamic per-thread screens and agent-provisioned images preconfigured with Claude, Codex, and Antigravity auth, GitHub SSH keys, and Tailscale. Based on his evals across over 1 trillion tokens, he reports more than 70% fewer tool-call errors, zero permission errors, up to 2x faster UI tasks, and up to 3x more parallel agents than a similarly spec'd Mac.</p>
+    <p><a href="https://x.com/theo/status/2136532744041607632">@theo on X</a> · 4,954 likes · 187 reposts · 279,343 views</p>
+  </li>
+  <li>
+    <p><strong>Self-audit prompt to cut bureaucracy in agent swarms</strong></p>
+    <p>Garry Tan shared a reusable diagnostic prompt for multi-agent setups: ask your swarm to rate itself from 1 (bureaucratic big tech) to 10 (fastest startup), explain why it is not a 10, and propose concrete fixes. Simple way to surface redundant coordination and approval overhead.</p>
+    <p><a href="https://x.com/garrytan/status/2136540370943246390">@garrytan on X</a> · 240 likes · 11 reposts · 21,864 views</p>
+  </li>
+  <li>
+    <p><strong>Nearly 100,000 runs comparing coding-agent harnesses head to head</strong></p>
+    <p>Garry Tan released a downloadable benchmark dataset of nearly 100,000 runs holding the model and tasks constant while swapping the agent harness, including runs where his own tools lost. Useful for measuring how much performance comes from scaffolding rather than model weights.</p>
+    <p><a href="https://x.com/garrytan/status/2136325718305042594">@garrytan on X</a> · 113 likes · 8 reposts · 9,357 views</p>
+  </li>
+  <li>
+    <p><strong>One year with goose: from MCP agent user to building a custom harness</strong></p>
+    <p>In a full X Article, @hoseongi92 walks through a year of using the open-source goose harness (@goose_oss)—where even built-in developer tools are exposed through MCP alongside AGENTS.md—and how digging into that architecture led to building a custom AI coding agent.</p>
+    <p><a href="https://x.com/hoseongi92/status/2136258693796880849">@hoseongi92 on X</a> · 87 likes · 16 reposts · 40,269 views</p>
+  </li>
+  <li>
+    <p><strong>Three GitHub repos for learning coding-agent harness design</strong></p>
+    <p>Curated three focused references on loops, tools, state, sandboxes, and verification checks: learn-harness-engineering (project-based course), awesome-harness-engineering (patterns and templates), and harness-books (including a Claude Code design guide and Claude Code vs. Codex comparison).</p>
+    <p><a href="https://x.com/Nishan0879/status/2136450640473735667">@Nishan0879 on X</a> · 77 likes · 10 reposts · 2,345 views</p>
+  </li>
+  <li>
+    <p><strong>Jeeves: minimal CLI orchestrator over Rex, Beads, and jj</strong></p>
+    <p>Vedang introduced Jeeves, a thin CLI that glues Rex terminal tabs and custom blocks, Beads (br) for persistent task tracking, and jj for state across claude-code, pi-coding-agent, and agy. His personal stack pairs Gemini 4 Neon (high) as manager, Claude Fable 5.2 (high) as reviewer, and GPT-6.3 Astra (medium) as worker.</p>
+    <p><a href="https://x.com/vedang/status/2136346029419381165">@vedang on X</a> · 37 likes · 2 reposts · 1,938 views</p>
+  </li>
+  <li>
+    <p><strong>ESP-Mosaico brings vibe coding to embedded ESP32 hardware</strong></p>
+    <p>Highlighted Espressif's open-source ESP-Mosaico workspace, which pairs Codex, Claude Code, or Cursor with CLI tools, templates, PC UI preview/simulation, and ESP-IDF integration for the ESP32-S31. Agents can write code, build firmware, simulate, flash real boards, and iterate.</p>
+    <p><a href="https://x.com/Alacritic_Super/status/2136499159306014968">@Alacritic_Super on X</a> · 36 likes · 0 reposts · 2,253 views</p>
+  </li>
+  <li>
+    <p><strong>boat-pool: open-source tailnet VM forks per T3 Code subagent</strong></p>
+    <p>Open-sourced boat-pool (rewritten in Blood) for running T3 Code on Boat: every subagent gets its own isolated fork of a Boat box on Tailscale, and after 5 minutes idle the tool saves a patch back to the Mac and pauses the VM.</p>
+    <p><a href="https://x.com/thimorrowr/status/2136526059898097880">@thimorrowr on X</a> · 25 likes · 1 repost · 1,615 views</p>
+  </li>
+  <li>
+    <p><strong>Verification gates and disjoint ownership for overnight parallel agents</strong></p>
+    <p>Breaks down the common failure modes of running 4 to 5 coding agents in parallel (file clobbering, stubbed tests marked done, silent downgrades, stale auto-memories) and how oh-my-hermes layers completion-integrity gates, disjoint file ownership, model fallback chains, LSP/codegraph scoping, and reviewed MCP memory shared across Hermes, Claude Code, Codex, and Cursor.</p>
+    <p><a href="https://x.com/rlaope/status/2136330699569262688">@rlaope on X</a> · 23 likes · 0 reposts · 1,205 views</p>
+  </li>
+  <li>
+    <p><strong>Running an 8-agent dev team inside a private Slack thread</strong></p>
+    <p>In an X Article, @leon_eatenup replaced five tmux panes with a roughly 1,200-line Python bridge turning a private Slack channel into a multi-agent dev room. Key design choice: separating write access to code from write access to evaluation scripts so a single session cannot talk itself into passing broken benchmarks.</p>
+    <p><a href="https://x.com/leon_eatenup/status/2136515440436552013">@leon_eatenup on X</a> · 19 likes · 1 repost · 1,658 views</p>
+  </li>
+</ol>]]></description></item>
     <item><title>Top 10 vibe coding posts on X, Dec 24 2026</title><link>https://x.com/theo/status/2136019536705200493</link><guid isPermaLink="false">updatebot-xvibecoding-2026-12-24</guid><pubDate>Thu, 24 Dec 2026 21:22:55 +0000</pubDate><enclosure url="https://pbs.twimg.com/media/HaSqSBraQAAtuUG.jpg" type="image/jpeg" length="0" /><description><![CDATA[<img src="https://pbs.twimg.com/media/HaSqSBraQAAtuUG.jpg" alt="Opus 5.6 eval results preview" />
 <p>Top 10 vibe coding posts on X from the past 24 hours (Dec 23, 1:00 PM PT to Dec 24, 1:18 PM PT, 2026), covering eval-driven effort tuning, Claude Code prompt packs, Codex audio workflows, multi-agent CI patterns, and cross-agent verification.</p>
 <ol>
