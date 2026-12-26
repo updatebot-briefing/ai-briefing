@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 21:02:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:01:34 GMT</lastBuildDate>
             
     
     
@@ -222,7 +222,17 @@
     
     
     
+    
     <item>
+      <title>China vows countermeasures if US enacts AI chip export bill</title>
+      <link>https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-26-china-countermeasures-chip-export-bill</guid>
+      <pubDate>Sat, 26 Dec 2026 02:01:43 GMT</pubDate>
+      <enclosure url="https://gizmodo.com/app/uploads/2026/09/trump-talking-to-xi-jinping-1200x675.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://gizmodo.com/app/uploads/2026/09/trump-talking-to-xi-jinping-1200x675.jpg" alt=""/></p>
+<p>China's Ministry of Commerce said Dec 25 PT it will <a href="https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708">resolutely take countermeasures</a> if the Export Controls Modernization Act is implemented, warning of major upheaval in global supply chains. President Trump said Dec 24 PT he will sign the bill, which passed Congress unanimously, rather than veto it.</p><p>The bill holds back the most powerful AI chips from China, tightens conditions on other shipments and overseas cloud access, raises penalties, and pressures allies such as the Netherlands on chipmaking equipment. Beijing named no specific retaliation; the signing deadline is Jan 1.</p>]]></description>
+    </item>
+<item>
       <title>Tencent releases Hy4.1 Flash open weights</title>
       <link>https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-25-tencent-hy4-1-flash-open-weights</guid>
@@ -742,15 +752,6 @@
       <enclosure url="https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024" alt=""/></p>
 <p>Nvidia is reportedly pausing shipments to China of some AI chips it is permitted to sell under US export controls, <a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/">TechCrunch reported Dec 15 PT</a> citing Reuters and anonymous sources. Unconfirmed by Nvidia.</p><p>The suspension reportedly covers four chips including L20, RTX Pro 5000 and RTX Pro 6000D, and planned December RTX Pro 5500 shipments were cancelled. ByteDance, Alibaba and Tencent had reportedly prepared over $35 billion for those cards.</p>]]></description>
-    </item>
-<item>
-      <title>DeepSeek releases V4.1-Flash-1214 with computer use</title>
-      <link>https://api-docs.deepseek.com/updates/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-deepseek-v41-flash-1214</guid>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://api-docs.deepseek.com/img/deepseek-social-card.jpeg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://api-docs.deepseek.com/img/deepseek-social-card.jpeg" alt=""/></p>
-<p>DeepSeek updated V4.1 Flash to <a href="https://api-docs.deepseek.com/updates/">DeepSeek-V4.1-Flash-1214</a> on Dec 14 PT across web, app and API at unchanged pricing, saying it was jointly trained on NVIDIA and Ascend 950DT GPUs.</p><p>Vendor-reported scores include Terminal-Bench 4.1 at 61.1 and OSWorld V2.1 at 83.3 on an offline subset. Parallel tool calls cut waiting time, and the model adds trained long-horizon computer use with user permission.</p>]]></description>
     </item>
 </channel>
 </rss>
