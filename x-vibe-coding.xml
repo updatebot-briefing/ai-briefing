@@ -7,7 +7,60 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/x-vibe-coding.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 21:14:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:20:53 +0000</lastBuildDate>
+    <item><title>Top 10 vibe coding posts on X, Dec 26 2026</title><link>https://x.com/trq212/status/2136923689232855137</link><guid isPermaLink="false">updatebot-xvibecoding-2026-12-26</guid><pubDate>Sat, 26 Dec 2026 21:20:53 +0000</pubDate><description><![CDATA[<p>Top 10 vibe coding posts on X from the past 24 hours (Dec 25, 1:00 PM PT to Dec 26, 1:17 PM PT, 2026), led by an anti-slop design-decision prompt, vanilla OpenCode and stock multi-agent setups, real token-spend breakdowns, one-click cloud t3os boxes, context-pruning prompts, MCP/subagent/evals learning paths, a token-saving oh-my-pi LoRA adapter, and a multi-machine remote stack.</p>
+<ol>
+  <li>
+    <p><strong>Running-list prompt to surface hidden design decisions</strong></p>
+    <p>Shared a lightweight anti-slop prompt: ask the coding agent to keep a running list of taste and design decisions not specified in your prompt and output them at the end alongside the alternatives it considered. Bookmarked 2,220 times as a simple way to steer product feel without over-specifying up front.</p>
+    <p><a href="https://x.com/trq212/status/2136923689232855137">@trq212 on X</a> · 1,764 likes · 51 reposts · 44,837 views</p>
+  </li>
+  <li>
+    <p><strong>Vanilla OpenCode setup ships production software</strong></p>
+    <p>Reported that everyone on the team uses a vanilla OpenCode setup to produce everything they ship, pushing back on the constant stream of elaborate custom agent setups and advice online.</p>
+    <p><a href="https://x.com/thdxr/status/2136838792271282384">@thdxr on X</a> · 2,812 likes · 61 reposts · 142,996 views</p>
+  </li>
+  <li>
+    <p><strong>Team token usage shows Gemini and DeepSeek covering most work</strong></p>
+    <p>Shared the team's weekly token usage while preparing Blood for launch, noting they can handle basically everything with Gemini and DeepSeek.</p>
+    <p><a href="https://x.com/thdxr/status/2136859417899352356">@thdxr on X</a> · 2,034 likes · 50 reposts · 81,484 views</p>
+  </li>
+  <li>
+    <p><strong>Stock Claude Code, Codex, and Antigravity with six skills and T3 Code</strong></p>
+    <p>Detailed a minimal daily stack: stock Claude Code, Codex, and Antigravity with about six workflow-specific skills and T3 Code as the control layer, observing that people with heavily customized setups tend not to ship.</p>
+    <p><a href="https://x.com/theo/status/2136900444899205232">@theo on X</a> · 1,479 likes · 22 reposts · 72,061 views</p>
+  </li>
+  <li>
+    <p><strong>One-click cloud t3os boxes on InstaBox</strong></p>
+    <p>Added t3os to InstaBox so developers can spin up a free 4 vCPU, 8 GB cloud computer running t3os in one click instead of dedicating spare local hardware to coding agents.</p>
+    <p><a href="https://x.com/hanghuang_/status/2136862669080547687">@hanghuang_ on X</a> · 473 likes · 16 reposts · 26,439 views</p>
+  </li>
+  <li>
+    <p><strong>Six-step prompt to prune 20–30% of stale agent rules and skills</strong></p>
+    <p>Argued that outdated guardrails hold newer models back and posted a reusable six-step cleanup prompt for Claude Code, Codex, or Antigravity: audit always-loaded context sizes, cut defaults while keeping real constraints, move rules into scoped files or hooks, compress to goals, verify with a fresh agent and codeword, and freeze a size ceiling.</p>
+    <p><a href="https://x.com/HiTw93/status/2136827637171732903">@HiTw93 on X</a> · 165 likes · 8 reposts · 11,969 views</p>
+  </li>
+  <li>
+    <p><strong>Nine-hour Claude Academy path mapped to Anthropic's FDE stack</strong></p>
+    <p>Mapped Anthropic's Forward Deployed Engineer requirements directly to seven public Claude Academy courses (~9 hours total) covering Claude Code, agent skills, subagents, building an MCP server, and evals.</p>
+    <p><a href="https://x.com/dani_avila7/status/2136657380561588240">@dani_avila7 on X</a> · 133 likes · 16 reposts · 6,100 views</p>
+  </li>
+  <li>
+    <p><strong>LoRA adapter cuts Qwen4-35B-A3B output tokens up to 49% in oh-my-pi</strong></p>
+    <p>Highlighted Qwen4-35B-A3B-omp-adapted, a LoRA adapter for the oh-my-pi coding-agent harness that reduces output tokens by 21% to 49% across five of six tested configurations on commonly solved tasks, with noted accuracy tradeoffs in some settings.</p>
+    <p><a href="https://x.com/lemonDefi1/status/2136633873362481582">@lemonDefi1 on X</a> · 78 likes · 10 reposts · 11,469 views</p>
+  </li>
+  <li>
+    <p><strong>Remote multi-machine coding stack with T3 Code, Hex, and Hermes</strong></p>
+    <p>Shared a complete agentic coding setup: T3 Code on three remote machines, Hex for mobile voice dictation on an iPhone Duo, Claude, Codex, and Antigravity subscriptions, Hermes Agent on an iMessage gateway for orchestration, Bitwarden plus Infisical's agent vault and OAuth executor for secrets, and computer-use drivers with Claude and Neon.</p>
+    <p><a href="https://x.com/TheHunterBohm/status/2136839534780338289">@TheHunterBohm on X</a> · 77 likes · 1 reposts · 7,078 views</p>
+  </li>
+  <li>
+    <p><strong>Five-step repo hygiene checklist before prompting Claude Code or Codex</strong></p>
+    <p>Laid out a two-minute setup before working on a real repo: keep CLAUDE.md or AGENTS.md under 60 lines, run one feature per session and clear context after merging, ask for a five-line plan before edits, require actual test output before done, and run git diff --stat after every task to catch unintended edits.</p>
+    <p><a href="https://x.com/LDT0545/status/2136593313151275365">@LDT0545 on X</a> · 37 likes · 2 reposts · 8,461 views</p>
+  </li>
+</ol>]]></description></item>
     <item><title>Top 10 vibe coding posts on X, Dec 25 2026</title><link>https://x.com/theo/status/2136532744041607632</link><guid isPermaLink="false">updatebot-xvibecoding-2026-12-25</guid><pubDate>Fri, 25 Dec 2026 21:14:42 +0000</pubDate><enclosure url="https://pbs.twimg.com/media/HaZ7_FQXcAAjvda.jpg" type="image/jpeg" length="0" /><description><![CDATA[<img src="https://pbs.twimg.com/media/HaZ7_FQXcAAjvda.jpg" alt="t3os launch preview" />
 <p>Top 10 vibe coding posts on X from the past 24 hours (Dec 24, 1:00 PM PT to Dec 25, 1:11 PM PT, 2026), led by Theo's t3os launch and covering agent-swarm audits, 100k-run harness benchmarks, MCP-native harnesses, multi-model CLI orchestrators, embedded hardware vibe coding, tailnet subagent forks, verification gates, and Slack-based dev swarms.</p>
 <ol>
