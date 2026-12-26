@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 21:17:19 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 21:17:57 GMT</lastBuildDate>
+    
     
     
     
@@ -43,6 +44,14 @@
     
     
     <item>
+<title>T Salon subscription index Dec 26: API value per dollar by plan</title>
+<link>https://www.tsalon.tech/en/reports/ai-subscription-index/</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-26-tsalon-subscription-index</guid>
+<pubDate>Sat, 26 Dec 2026 20:00:00 GMT</pubDate>
+<enclosure url="https://www.tsalon.tech/images/share-logo.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<img src="https://www.tsalon.tech/images/share-logo.jpg" alt=""/><p>The <a href="https://www.tsalon.tech/en/reports/ai-subscription-index/">T Salon AI Coding Subscription Value Index</a>, with a December 26, 2026 pricing snapshot, ranks plans by API-equivalent value per subscription dollar, assuming 85% cache reads over 22 working days. Claude's $200 tier leads at 3.0x-8.7x ($599-$1,730+ a month), then Claude Max $100 at 2.6x-6.5x and ChatGPT Pro $200 at 2.3x-6.0x.</p><p>At $20, Claude Pro and ChatGPT Plus both return an estimated 2.3x-5.8x ($45-$115), and T Salon calls pairing both the best $40 solo stack. Caveat: hidden token ceilings throttle with load, and value drops sharply below a 50% cache-hit rate.</p>]]></description>
+    </item>
+<item>
 <title>11 AI subscriptions vs API pay-as-you-go: break-even depends on model tier</title>
 <link>https://feedsmonitor.com/article/i-compared-11-ai-subscriptions-against-api-pay-as-you-go-here-s-the-6ed9387901</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-25-subscription-api-breakeven</guid>
