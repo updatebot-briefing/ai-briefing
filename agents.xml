@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 21:16:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:15:30 GMT</lastBuildDate>
+<item>
+<title>Tesla holiday update: talk directly to your Grok Bots in the car</title>
+<link>https://stats.tessie.com/versions/2026.45.25.2</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-26-grok-bot-tesla-holiday</guid>
+<pubDate>Sat, 26 Dec 2026 20:00:00 GMT</pubDate>
+<enclosure url="https://assets.tessie.com/release-notes/233cdd10499085c0970baffe7bf2672f.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://assets.tessie.com/release-notes/233cdd10499085c0970baffe7bf2672f.png" alt=""/></p>
+<p>Tesla software 2026.45.25.2, released December 26, 2026 PT and rolling out, adds direct Grok Bot access in the car, per <a href="https://stats.tessie.com/versions/2026.45.25.2">Tessie's release notes</a>. If you have Grok Bots, you can talk to them directly and tap a bot's icon in the status bar to return to it for updates.</p><p>The same holiday update adds Grok text messaging over Bluetooth: Grok can read and send texts when Sync Messages is on, with a wider choice of voices. Tesla says Grok does not store text content unless Save Conversation History is enabled.</p>]]></description>
+</item>
 <item>
 <title>Muse Interests cutoff: Dec 22 sign-ups connected automatically</title>
 <link>https://emirhansonmez.medium.com/meta-promised-no-ad-sharing-then-it-built-interests-md-6bd7e9dc0014</link>
@@ -532,15 +541,6 @@
 <enclosure url="https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?w=1024" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?w=1024" alt=""/></p>
 <p>Meta's Muse agent is now in Messenger chats, in both the standalone app and Facebook, TechCrunch reported Dec 9</a>. It was already in Instagram DMs and WhatsApp, so Muse now spans Meta's messaging services.</p><p>Meta says more than 10 million people use Muse, with shopping the most popular activity so far.</p>]]></description>
-</item>
-<item>
-<title>Tesla Holiday Update lets you talk to each Grok Bot from the car</title>
-<link>https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-09-grok-bot-tesla</guid>
-<pubDate>Tue, 08 Dec 2026 21:07:06 GMT</pubDate>
-<enclosure url="https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-holiday-update-2026-grok-bots.jpg?quality=82&amp;amp;strip=all" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-holiday-update-2026-grok-bots.jpg?quality=82&amp;amp;strip=all" alt=""/></p>
-<p>Tesla's 2026 Holiday Update, announced Dec 8 and rolling out shortly, lets owners talk to each of their Grok Bots directly from the car and check their status at a glance, <a href="https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/">Electrek reported</a>.</p><p>Grok can also write and send texts for you, and Grok reaches older Intel Model 3 and Model Y cars. Intel Model S and X were not mentioned.</p>]]></description>
 </item>
 </channel>
 </rss>
