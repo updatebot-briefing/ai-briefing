@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 21:03:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:04:34 GMT</lastBuildDate>
             
     
     
@@ -226,7 +226,17 @@
     
     
     
+    
     <item>
+      <title>White House reportedly taps Frontier Model Forum as AI safety broker</title>
+      <link>https://dealroom.co/news/184938-white-house-taps-frontier-model-forum-as-ai-safety-broker-nvidia-spacex-/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-26-frontier-model-forum-white-house-broker</guid>
+      <pubDate>Fri, 25 Dec 2026 12:51:25 GMT</pubDate>
+      <enclosure url="https://sg-imgs.dealroom.co/601ad54bcda2b2095f0a58093709c9ed.jpeg?cs=origin&amp;w=1200&amp;h=630&amp;fit=crop&amp;crop=faces%2Ccenter&amp;q=85" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://sg-imgs.dealroom.co/601ad54bcda2b2095f0a58093709c9ed.jpeg?cs=origin&amp;w=1200&amp;h=630&amp;fit=crop&amp;crop=faces%2Ccenter&amp;q=85" alt=""/></p>
+<p>The Trump administration is backing the Frontier Model Forum as a quasi-regulator coordinating how eight AI companies meet the voluntary White House safety accord, <a href="https://dealroom.co/news/184938-white-house-taps-frontier-model-forum-as-ai-safety-broker-nvidia-spacex-/">The Information reported Dec 25 PT</a> — unconfirmed. At the administration's request the forum reportedly retained Simpson Thacher &amp; Bartlett.</p><p>Nvidia and SpaceXAI joined this week, bringing membership to eight. Signatories must retain external assessors by Dec 31 and install minimum internal standards by Jan 31, 2027; the forum has no enforcement power, and an incident-reporting framework is expected in early 2027.</p>]]></description>
+    </item>
+<item>
       <title>SoftBank reportedly pauses SB Energy IPO behind OpenAI Ohio campus</title>
       <link>https://thecitingcompany.com/news/softbank-pauses-sb-energy-ipo-500bn-ohio-openai-campus</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-26-softbank-pauses-sb-energy-ipo</guid>
@@ -744,15 +754,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-16-databricks-4b-236b-valuation</guid>
       <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
       <description><![CDATA[<p>Databricks <a href="https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/">raised $4 billion at a $236 billion valuation</a>, Reuters reported Dec 16 PT, led by TPG and co-led by Clearlake, J.P. Morgan Asset Management and T. Rowe Price.</p><p>The valuation is up 24% from a $5 billion August round at $190 billion. Databricks says its platform is used by more than 20,000 organizations; other coverage puts its revenue run rate above $8 billion.</p>]]></description>
-    </item>
-<item>
-      <title>Google launches Gemini Titanium, its frontier cybersecurity model</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
-      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-16-gemini-titanium</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png" alt=""/></p>
-<p>Google has introduced <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Gemini Titanium</a>, its frontier cybersecurity model, built for end-to-end security-testing workflows across vulnerability discovery, exploitation, penetration testing, patching, reverse engineering, security operations and AI red teaming.</p><p>Google says Titanium scores 92.2% on SEC-bench Pro and 99.2% on SRE-Bench, and that early testers found more than 100 zero-days in 48 hours. Access is limited to vetted partners through the new Fairwind Beacon tier, priced at $6 per million input tokens and $30 per million output tokens.</p>]]></description>
     </item>
 </channel>
 </rss>
