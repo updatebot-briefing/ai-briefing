@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 21:18:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:18:32 GMT</lastBuildDate>
+    
     
     
     
@@ -51,6 +52,14 @@
     
     
     <item>
+      <title>Hacker News top 10 — Sat, Dec 26</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 21:10:39 GMT</pubDate>
+      <enclosure url="https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png" type="image/png" length="0"/>
+      <description><![CDATA[<img src="https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png" alt="Top story preview"/><p>The top 10 stories on the Hacker News front page on Saturday, Dec 26, 2026, in front-page order.</p><ol><li><p><strong><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Frontier AI arrives in laptop-sized open models approximately 11 months later</a></strong> · epoch.ai</p><p>Epoch: laptop-sized open models trail frontier AI by about 11 months.</p><p><a href="https://news.ycombinator.com/item?id=51062875">547 points · 222 comments</a></p></li><li><p><strong><a href="https://ukpirateradio.co.uk/">UK Pirate Radio – the archive of British pirate radio stations</a></strong> · ukpirateradio.co.uk</p><p>An archive of British pirate radio stations.</p><p><a href="https://news.ycombinator.com/item?id=51066416">27 points · 0 comments</a></p></li><li><p><strong><a href="https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial">Pill designed to remove radioactive metals well tolerated in first human trial</a></strong> · michiganmedicine.org</p><p>Pill to remove radioactive metals was well tolerated in first human trial.</p><p><a href="https://news.ycombinator.com/item?id=51055663">173 points · 28 comments</a></p></li><li><p><strong><a href="https://news.ycombinator.com/item?id=51061881">Tell HN: Everyone is building something and no one is using anything</a></strong></p><p>Tell HN: everyone is building something, but few people are using anything.</p><p><a href="https://news.ycombinator.com/item?id=51061881">947 points · 702 comments</a></p></li><li><p><strong><a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">Proxmox VE flaw lets container console users run commands as root on the host</a></strong> · stepsecurity.io</p><p>Proxmox VE flaw could let container console users run commands as host root.</p><p><a href="https://news.ycombinator.com/item?id=51063954">95 points · 28 comments</a></p></li><li><p><strong><a href="https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/">Pebble mosaic found at the school where Aristotle taught Alexander the Great</a></strong> · archaeologymag.com</p><p>Pebble mosaic found at school where Aristotle taught Alexander the Great.</p><p><a href="https://news.ycombinator.com/item?id=51057952">110 points · 16 comments</a></p></li><li><p><strong><a href="https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/">We Built the Saturn V</a></strong> · smithsonianmag.com</p><p>Smithsonian retrospective on building the Saturn V.</p><p><a href="https://news.ycombinator.com/item?id=51032454">54 points · 18 comments</a></p></li><li><p><strong><a href="https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology">The bitter lesson of biology: Compute doesn’t always win</a></strong> · aaronfeller.substack.com</p><p>The bitter lesson of biology: more compute does not always win.</p><p><a href="https://news.ycombinator.com/item?id=51061657">159 points · 195 comments</a></p></li><li><p><strong><a href="https://roughlyhere.com/">Roughly Here: Finds where you are from network delay alone</a></strong> · roughlyhere.com</p><p>Roughly Here estimates where you are from network delay alone.</p><p><a href="https://news.ycombinator.com/item?id=51053815">122 points · 55 comments</a></p></li><li><p><strong><a href="https://namios.dev/#">Simpler, Faster, Alternative to Nix</a></strong> · namios.dev</p><p>NamiOS pitched as a simpler, faster alternative to Nix.</p><p><a href="https://news.ycombinator.com/item?id=51060641">281 points · 139 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Fri, Dec 25</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-25</guid>
