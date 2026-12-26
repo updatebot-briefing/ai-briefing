@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 21:02:22 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:03:12 GMT</lastBuildDate>
             
     
     
@@ -224,7 +224,17 @@
     
     
     
+    
     <item>
+      <title>Amazon reportedly in talks to open store to OpenAI and Meta agents</title>
+      <link>https://dealroom.co/news/184968-amazon-weighs-opening-its-store-to-openai-and-meta-ai-agents/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-26-amazon-talks-openai-meta-shopping-agents</guid>
+      <pubDate>Sat, 26 Dec 2026 05:22:23 GMT</pubDate>
+      <enclosure url="https://sg-imgs.dealroom.co/f9672f8f2f74be73fb8a5a62c9eb9da6.jpeg?cs=origin&amp;w=1200&amp;h=630&amp;fit=crop&amp;crop=faces%2Ccenter&amp;q=85" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://sg-imgs.dealroom.co/f9672f8f2f74be73fb8a5a62c9eb9da6.jpeg?cs=origin&amp;w=1200&amp;h=630&amp;fit=crop&amp;crop=faces%2Ccenter&amp;q=85" alt=""/></p>
+<p>Amazon is in talks to connect its marketplace with AI shopping agents from OpenAI and Meta, the <a href="https://dealroom.co/news/184968-amazon-weighs-opening-its-store-to-openai-and-meta-ai-agents/">Financial Times reported Dec 25 PT</a> — unconfirmed, with no agreement, timeline or terms announced. It would reverse more than a year of Amazon blocking outside bots, including Meta's Muse and OpenAI's Dots.</p><p>Progress is reportedly slow over data sharing, commissions, and control of search and advertising; any Muse deal would need both CEOs' sign-off. Amazon's Dec 21 Instinct integration is the template so far: recommendations outside, checkout on Amazon.</p>]]></description>
+    </item>
+<item>
       <title>Japan approves ¥160 trillion five-year AI and chip plan</title>
       <link>https://aitechnews.digital/story/japan-approves-a-160tn-chip-ai-and-robot-plan-mostly-private-money-cb1c54d15a52/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-26-japan-160tn-ai-chip-plan</guid>
@@ -742,15 +752,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png" alt=""/></p>
 <p>Google <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">introduced Lyria 4</a> on Dec 15, its newest music model, rolling out today in Google Flow Music, the Gemini API and Google AI Studio, and as an early preview in the Gemini app for eligible Google AI Ultra subscribers.</p><p>Lyria 4 plans a timestamped song outline before generating 45-second to five-minute tracks at 48kHz, builds around your own recordings or a hummed melody, and lets you rework a single section, stem or genre without regenerating the rest. It also translates lyrics across languages while keeping the singer's timbre and melody.</p><p>Every generated or edited track carries a SynthID audio watermark. Lyria 4 is also rolling out in YouTube Dream Track for Shorts, with Studio to follow.</p>]]></description>
-    </item>
-<item>
-      <title>UK CMA orders Meta to allow rival AI agents on WhatsApp</title>
-      <link>https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-15-uk-cma-meta-whatsapp-agents</guid>
-      <pubDate>Tue, 15 Dec 2026 12:41:58 GMT</pubDate>
-      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800" alt=""/></p>
-<p>The UK Competition and Markets Authority told Meta to allow third-party AI agents on WhatsApp while its anti-competition probe continues, <a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/">TechCrunch reported Dec 15 PT</a>, after Instinct said it had to stop serving users after Dec 14.</p><p>The CMA said Meta may be preventing consumers accessing competing agents, including against its own Muse. Meta said there is no reason to intervene and that many AI options remain available outside WhatsApp's Business API.</p>]]></description>
     </item>
 </channel>
 </rss>
