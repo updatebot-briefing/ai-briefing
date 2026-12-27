@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 21:03:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:04:08 GMT</lastBuildDate>
             
     
     
@@ -231,7 +231,17 @@
     
     
     
+    
     <item>
+      <title>WSJ: North Korean FaceStealer used US AI tools in $400M crypto theft</title>
+      <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-27-north-korea-facestealer-us-ai</guid>
+      <pubDate>Sat, 26 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?w=1024" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?w=1024" alt=""/></p>
+<p>North Korean hackers used Gemini, Claude, ChatGPT and SpaceXAI's Grok at nearly every stage of the FBI-dubbed FaceStealer operation, <a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/">TechCrunch reported Dec 26 PT</a> from a Wall Street Journal review of the group's server data.</p><p>The FBI links FaceStealer to more than $400 million in stolen crypto and data from more than 1,400 victims, including compromised computers of at least five Binance workers. Fake video calls and classic social engineering remained central; Binance said it had addressed the breaches.</p>]]></description>
+    </item>
+<item>
       <title>Stanford team says Claude Opus silently removed protein sequences</title>
       <link>https://en.cryptonomist.ch/2026/12/26/claude-opus-training-data/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-27-claude-opus-protein-data-deletion</guid>
@@ -751,15 +761,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-16-google-ftc-1b-gemini-children</guid>
       <pubDate>Wed, 16 Dec 2026 18:00:00 GMT</pubDate>
       <description><![CDATA[<p>Google will pay a record $1 billion to settle FTC charges it turned Gemini and Gemini-powered Search on by default for children under 13 without adequate parental notice or consent, the <a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law">FTC announced Dec 16 PT</a>. It is the largest COPPA penalty ever obtained.</p><p>The proposed order requires an AI-free Search Web mode for parents and schools, parental controls to turn Gemini on or off, and deletion of children's personal information collected through Gemini absent consent.</p>]]></description>
-    </item>
-<item>
-      <title>Google releases Gemini Decision 2 at $0.10 per 1M input tokens</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?ref=globalfeed.ai</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-16-gemini-decision-2</guid>
-      <pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup_.width-200.format-webp.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup_.width-200.format-webp.webp" alt=""/></p>
-<p>Google <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?ref=globalfeed.ai">released Gemini Decision 2</a> on Dec 15 PT, a decision model returning probability scores for yes/no, multiple-choice and rubric questions over text, image, audio, video and PDF input.</p><p>Google says it ties for the top Artificial Analysis Decision Index score at 79, up 13 points, with 120-170 ms latency. It is in AI Studio and Gemini for business preview at $0.10 per 1M input tokens, $0 output.</p>]]></description>
     </item>
 </channel>
 </rss>
