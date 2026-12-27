@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 26 Dec 2026 21:17:57 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 21:18:37 GMT</lastBuildDate>
+    
     
     
     
@@ -44,6 +45,14 @@
     
     
     <item>
+<title>ChatGPT Plus vs API Dec 27: overage credits price out at API list</title>
+<link>https://poixeai.github.io/blog/posts/en/chatgpt-plus-vs-api-key/</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-27-chatgpt-plus-vs-api</guid>
+<pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+<enclosure url="https://poixeai.github.io/blog/_astro/gptplus_cover.SiDN121F_Z1a63E1.webp" type="image/webp" length="0"/>
+<description><![CDATA[<img src="https://poixeai.github.io/blog/_astro/gptplus_cover.SiDN121F_Z1a63E1.webp" alt=""/><p>A <a href="https://poixeai.github.io/blog/posts/en/chatgpt-plus-vs-api-key/">Dec 27 comparison</a> prices ChatGPT Plus ($20) against API pay-as-you-go after December's shared ChatGPT/Codex allowance: Plus needs room in both five-hour and weekly windows, with OpenAI estimating 17-180 GPT-6.2 Sol messages per five hours.</p><p>Overage credits work out to 25 per dollar, exactly API list price (about $0.04 a credit, derived, not published), so they are not a discount. Note the author's relay sells tokens 20% under list; $20 there buys about 6.25M Sol tokens. Plus gets no API credits; Pro tiers do.</p>]]></description>
+    </item>
+<item>
 <title>T Salon subscription index Dec 26: API value per dollar by plan</title>
 <link>https://www.tsalon.tech/en/reports/ai-subscription-index/</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-26-tsalon-subscription-index</guid>
