@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 21:16:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:17:30 GMT</lastBuildDate>
+<item>
+<title>Hermes Agent Dec 27 canary recovers older sessions; machine profiles added</title>
+<link>https://github.com/NousResearch/hermes-agent/releases</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-27-hermes-canary-dec27</guid>
+<pubDate>Sun, 27 Dec 2026 14:44:31 GMT</pubDate>
+<enclosure url="https://opengraph.githubassets.com/54d85ee7e2f11695fcbc173fb6a0d8dcad565d630fc639d481662b8dfce479a1/NousResearch/hermes-agent" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://opengraph.githubassets.com/54d85ee7e2f11695fcbc173fb6a0d8dcad565d630fc639d481662b8dfce479a1/NousResearch/hermes-agent" alt=""/></p>
+<p>Nous Research published Hermes Agent canary.20261227T064431Z-v1.1.1 on Dec 27, a pre-release on stable v1.1.1, per its <a href="https://github.com/NousResearch/hermes-agent/releases">GitHub releases</a>. Fixes keep recovery for sessions older builds rotated during compaction, and keep the provider visible to plan models during a pause; web and inbox reads get faster.</p><p>The Dec 26 evening canary added machine profiles: tell the agent each local or SSH machine's hardware and what you keep it for. Desktop smoke tests passed on macOS and Windows.</p>]]></description>
+</item>
 <item>
 <title>Musk shares Grok 4.8 chart: 56.8 vs Gemini Neon 59.4, beta still pending</title>
 <link>https://folkbench.com/en/blog/grok-4-8-release-date-benchmarks</link>
@@ -532,15 +541,6 @@
 <enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=6cb98f33651b237fe819de639af018159c2d9ab3" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=6cb98f33651b237fe819de639af018159c2d9ab3" alt=""/></p>
 <p>SpaceXAI shipped Grok Bot 1.11.1 on Dec 11. On macOS, Point and Chat opens from the menu bar or a keyboard shortcut, so you can point a Bot at anything on screen and ask or start work in context.</p><p>Pages can now include interactive street maps for places, spots and routes, and you can ask a Bot in chat to turn purchase auto-approve on or off — or say “pay now, auto approve” to approve an order on the spot. A Bot can also edit a named Google Slides deck in place.</p><p>The team audit log now records when a guardrail or hook blocks or pauses an agent’s action. Read the official changelog</a>.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot 1.10.2: Settings redesign, check-ins, and Team Bots</title>
-<link>https://grok.com/product/bot/changelog</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-11-grok-bot-1-10-2</guid>
-<pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=6cb98f33651b237fe819de639af018159c2d9ab3" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=6cb98f33651b237fe819de639af018159c2d9ab3" alt=""/></p>
-<p>SpaceXAI shipped Grok Bot 1.10.2 on Dec 10. Team Bots can now be shared with another team in your organization or with the whole organization, and you can give a Bot standing instructions for the messages it starts on its own — what to raise, what to skip, how often, and the tone.</p><p>Settings opens in a larger window with fewer pages, background helpers send short progress updates instead of staying quiet, and a Bot checks whether you already have an account before signing in somewhere new. Read the <a href="https://grok.com/product/bot/changelog">official changelog</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
