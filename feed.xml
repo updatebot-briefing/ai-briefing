@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 21:00:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:01:25 GMT</lastBuildDate>
             
     
     
@@ -228,7 +228,17 @@
     
     
     
+    
     <item>
+      <title>Musk shares Grok 4.8 internal score of 56.8, sixth on his chart</title>
+      <link>https://teslanorth.com/2026/12/27/musk-grok-4-8-benchmark-scores-preview/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-27-grok-4-8-internal-score-56-8</guid>
+      <pubDate>Sun, 27 Dec 2026 05:07:00 GMT</pubDate>
+      <enclosure url="https://cdn.teslanorth.com/wp-content/uploads/2026/10/elon-musk-spacex-q3-2026-earnings-call-special-committees-1200x675.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://cdn.teslanorth.com/wp-content/uploads/2026/10/elon-musk-spacex-q3-2026-earnings-call-special-committees-1200x675.jpg" alt=""/></p>
+<p>Elon Musk <a href="https://teslanorth.com/2026/12/27/musk-grok-4-8-benchmark-scores-preview/">shared early Grok 4.8 scores Dec 26 PT</a>: the 1.8T looped model scored 56.8 on the Artificial Analysis Intelligence Index in SpaceXAI's internal runs, up from 34.4 for Grok 4.7 and sixth on his chart, behind Claude Opus 5.6 (65.2) and Gemini 4 Neon (59.4).</p><p>Musk said many improvements have been made since, and a 500B “Baby Grok” scored 46.7. These are Musk's figures, not a public Artificial Analysis listing; no beta date, price or API details were given beyond “shortly after Christmas.”</p>]]></description>
+    </item>
+<item>
       <title>DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon</title>
       <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-27-deepmind-gemini-cryptanalysis-safeguards</guid>
@@ -750,13 +760,6 @@
       <enclosure url="https://substackcdn.com/image/fetch/$s_!_Y-2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe53b6bfc-dfe4-4284-9a36-c27a1541b91c_2172x724.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!_Y-2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe53b6bfc-dfe4-4284-9a36-c27a1541b91c_2172x724.png" alt=""/></p>
 <p>OpenAI CEO Sam Altman and president Greg Brockman pitched Congress and the Trump administration on Dec 15 PT on a <a href="https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control">new federal AI agency</a> for the most powerful systems, paired with an international body for common safety standards.</p><p>The agency would set capability limits with safety checkpoints, inspect development directly or via independent experts, and require developers falling short to fix risks before proceeding. It is a proposal only: no bill, agency home, funding model or covered-system definition yet.</p>]]></description>
-    </item>
-<item>
-      <title>Five US states sue frontier AI labs, seeking halt without safety oversight</title>
-      <link>https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-16-five-states-sue-frontier-labs</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Attorneys general of Kentucky, New Mexico, New Hampshire, Louisiana and Rhode Island sued major US and Chinese AI companies</a> on Dec 16 PT in Rhode Island federal court, Reuters reported, targeting OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba and DeepSeek.</p><p>Rather than damages, they seek an injunction halting development and release of high-risk models until independent monitors verify they are reasonably safe, with third-party access to internal processes and limits on recursive self-improvement. The complaint calls frontier development an abnormally dangerous activity.</p>]]></description>
     </item>
 </channel>
 </rss>
