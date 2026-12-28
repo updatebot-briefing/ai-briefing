@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:21:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:21:50 GMT</lastBuildDate>
 
     
     
@@ -98,7 +98,17 @@
     
     
     
+    
     <item>
+      <title>Humanoid to test 16-hour robot workdays at two Schaeffler plants in Germany</title>
+      <link>https://modernrobotics.co.uk/articles/europe-humanoid-race-humanoid-schaeffler-reuters-factory-bet</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-23-humanoid-schaeffler-16hour</guid>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://modernrobotics.co.uk/img/story-images/europe-humanoid-race-wide.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://modernrobotics.co.uk/img/story-images/europe-humanoid-race-wide.jpg" alt="" /></p>
+<p>Reuters reported Dec. 23 that London-based Humanoid begins deployments at two German Schaeffler sites in January 2027, aiming to show its wheeled robots can work reliably 16 hours a day for three to six months, <a href="https://modernrobotics.co.uk/articles/europe-humanoid-race-humanoid-schaeffler-reuters-factory-bet">Modern Robotics reports</a>.</p><p>That endurance is a trial target, not a proven result. Schaeffler's longer programme targets 1,000 to 2,000 robots by 2032; no January unit count was given.</p>]]></description>
+    </item>
+<item>
       <title>Figure puts 400 Figure 03 robots on dish duty in The Loop fleet-learning lab</title>
       <link>https://roboticaguide.com/figure-the-loop-400-robots-fleet-reinforcement-learning/</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-22-figure-the-loop-400</guid>
@@ -622,15 +632,6 @@
       <enclosure url="https://theroboticsmedia.com/storage/articles/covers/2026/11/z3NGDkkKkrKrDcQyO9YT1IUT.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://theroboticsmedia.com/storage/articles/covers/2026/11/z3NGDkkKkrKrDcQyO9YT1IUT.jpg" alt="" /></p>
 <p>Houston startup Persona AI has shipped second-generation bipedal welding robots to South Korea to train alongside expert welders at HD Hyundai Robotics, targeting commercial deployment by year-end. The robots passed enterprise-grade quality validation in September.</p><p>The current generation, built in May, carries a 15 kg wire-feeder assembly designed for shipyard infrastructure built for human welders. Persona AI raised $25 million in pre-seed funding, with RTX Ventures among its backers.</p><p><a href="https://theroboticsmedia.com/article/persona-ai-welding-humanoids-korea-hd-hyundai">The Robotics Media</a></p>]]></description>
-    </item>
-<item>
-      <title>Rain halts HONOR D1 Flash's planned run at the Milan Half Marathon</title>
-      <link>https://robotsbeat.com/honor-d1-flash-milan-half-marathon-rain-demo/</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-22-honor-d1-flash-milan-rain</guid>
-      <pubDate>Sun, 22 Nov 2026 15:26:46 GMT</pubDate>
-      <enclosure url="https://robotsbeat.com/wp-content/uploads/2026/11/honor-d1-flash-milan-running-demo-1200x800-1.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://robotsbeat.com/wp-content/uploads/2026/11/honor-d1-flash-milan-running-demo-1200x800-1.jpg" alt="" /></p>
-<p>Heavy rain stopped HONOR's planned humanoid running demo at the Milan Half Marathon on Nov. 22. D1 Flash was due to run a 1.5 km exhibition in a dedicated lane, outside the official rankings, but missed the start while the human races went ahead.</p><p>Corriere della Sera reported the stop was precautionary, with no rescheduled date given and no damage established. D1 Flash won the Beijing humanoid half-marathon in 50:26 earlier this year.</p>]]></description>
     </item>
 </channel>
 </rss>
