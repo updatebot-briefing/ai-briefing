@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:21:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:22:23 GMT</lastBuildDate>
 
     
     
@@ -99,7 +99,17 @@
     
     
     
+    
     <item>
+      <title>Unitree G1-D pilots loading car-interior parts, flags stability gaps</title>
+      <link>https://theroboticsmedia.com/article/unitree-g1-d-humanoid-auto-parts-factory-deployment</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-23-unitree-g1d-auto-parts</guid>
+      <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://theroboticsmedia.com/storage/articles/covers/2026/12/UVYElqQvZnrJPJDfpqpk3kZh.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://theroboticsmedia.com/storage/articles/covers/2026/12/UVYElqQvZnrJPJDfpqpk3kZh.png" alt="" /></p>
+<p>Unitree said Dec. 23 its dual-arm G1-D humanoid is loading and unloading seats, headrests and armrests for an unnamed car-interior parts supplier, <a href="https://theroboticsmedia.com/article/unitree-g1-d-humanoid-auto-parts-factory-deployment">The Robotics Media reports</a>.</p><p>Unitree says precision, speed and service life basically met workstation needs, but execution efficiency and long-term stability still need work — its own caveat. No robot count, cycle time, uptime or contract value was disclosed, so read this as a supervised pilot.</p>]]></description>
+    </item>
+<item>
       <title>Humanoid to test 16-hour robot workdays at two Schaeffler plants in Germany</title>
       <link>https://modernrobotics.co.uk/articles/europe-humanoid-race-humanoid-schaeffler-reuters-factory-bet</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-23-humanoid-schaeffler-16hour</guid>
@@ -623,15 +633,6 @@
       <enclosure url="https://theroboticsmedia.com/logo.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://theroboticsmedia.com/logo.png" alt="" /></p>
 <p>Researchers led by Zhejiang University, with Unitree, Microsoft Research, Peking University and NUS, released Movens-5M on Nov. 20: 5 million physically executable humanoid-motion sequences distilled from 15 million internet video clips, plus the Movens-Zero model that generates whole-body motion from text, speech, music or video.</p><p>Scaling to the full dataset lifted text-to-motion accuracy from 12.7% to 62.6%, and Movens-Zero was verified running on a real Unitree G1. Dataset, four model sizes and code are free on Hugging Face and GitHub.</p><p><a href="https://theroboticsmedia.com/article/zhejiang-university-unitree-movens-5m-humanoid-motion-dataset">The Robotics Media</a></p>]]></description>
-    </item>
-<item>
-      <title>Persona AI ships welding humanoids to South Korea for shipyard training</title>
-      <link>https://theroboticsmedia.com/article/persona-ai-welding-humanoids-korea-hd-hyundai</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-22-persona-ai-hd-hyundai-welding</guid>
-      <pubDate>Sun, 22 Nov 2026 20:00:00 GMT</pubDate>
-      <enclosure url="https://theroboticsmedia.com/storage/articles/covers/2026/11/z3NGDkkKkrKrDcQyO9YT1IUT.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://theroboticsmedia.com/storage/articles/covers/2026/11/z3NGDkkKkrKrDcQyO9YT1IUT.jpg" alt="" /></p>
-<p>Houston startup Persona AI has shipped second-generation bipedal welding robots to South Korea to train alongside expert welders at HD Hyundai Robotics, targeting commercial deployment by year-end. The robots passed enterprise-grade quality validation in September.</p><p>The current generation, built in May, carries a 15 kg wire-feeder assembly designed for shipyard infrastructure built for human welders. Persona AI raised $25 million in pre-seed funding, with RTX Ventures among its backers.</p><p><a href="https://theroboticsmedia.com/article/persona-ai-welding-humanoids-korea-hd-hyundai">The Robotics Media</a></p>]]></description>
     </item>
 </channel>
 </rss>
