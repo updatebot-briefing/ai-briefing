@@ -7,7 +7,14 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 21:15:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:16:38 GMT</lastBuildDate>
+<item>
+<title>Grok Bot Wrapped arrives in Dec 28 holiday update video</title>
+<link>https://allgrokbot.com/post/whats-new-in-grok-bot-holiday-edition-imessage-page-watch-referrals-wrapped-h7d2k</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-28-grok-bot-wrapped</guid>
+<pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+<description><![CDATA[<p>Matt Palmer's Dec 28 holiday <a href="https://allgrokbot.com/post/whats-new-in-grok-bot-holiday-edition-imessage-page-watch-referrals-wrapped-h7d2k">What's New in Grok Bot video</a> adds Grok Bot Wrapped: a 2026 year-in-review of biggest moments and busiest days, with prompts for 2027 goals and suggested Bots to try.</p><p>The rest largely recaps covered features: iMessage, Slack tagging and saving, page watching, proactive suggestions, doubled weekly limits through Jan 4, referrals, one-click Google/Microsoft, read aloud and editable skill files with rollback.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot outage resolved after 5 hours; check overlapped automations</title>
 <link>https://www.zeniteq.com/news/spacexsi-resolves-5-hour-grok-build-and-grok-bot-outage-9tv60s</link>
@@ -532,15 +539,6 @@
 <enclosure url="https://www.allthingsmuse.com/cover-muse-launches-south-korea-taiwan-hong-kong-new-zealand.webp" type="image/webp" length="0"/>
 <description><![CDATA[<p><img src="https://www.allthingsmuse.com/cover-muse-launches-south-korea-taiwan-hong-kong-new-zealand.webp" alt=""/></p>
 <p>Meta’s Muse agent launched in Taiwan, Hong Kong and New Zealand on Dec 10 local time, three days after the EU launch — its fastest expansion outside the EU’s multi-country launch. (Korea opened the same day; covered yesterday.)</p><p>Taiwan’s first partners cover shopping (momo, PChome, Shopee, 91APP, ASUS), flights and travel (EVA Air, Agoda, KKday, Klook) and dining (FunNow, inline). Hong Kong gets eight platforms including OpenRice and Trip.com; New Zealand gets Agoda, Canva, Outlook, Ticketmaster and ShopBack. Read the <a href="https://www.allthingsmuse.com/articles/muse-launches-south-korea-taiwan-hong-kong-new-zealand/">full report</a>.</p>]]></description>
-</item>
-<item>
-<title>Hermes Agent v1.0.1 and v1.0.2: first patches since the Olympus Release</title>
-<link>https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-11-hermes-v1-0-2</guid>
-<pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-<enclosure url="https://opengraph.githubassets.com/776205fe9693611cd874ca392cfbeea3dce76067b655c2045419dfb988d746a3/NousResearch/hermes-agent/releases/tag/v1.0.2" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://opengraph.githubassets.com/776205fe9693611cd874ca392cfbeea3dce76067b655c2045419dfb988d746a3/NousResearch/hermes-agent/releases/tag/v1.0.2" alt=""/></p>
-<p>Nous Research shipped Hermes Agent v1.0.1 and v1.0.2 on Dec 10, the first patches since the 1.0.0 Olympus Release. Together they roll up about 311 merged PRs since v1.0.0 — 1,481 non-merge commits across 3,044 files.</p><p>v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app, Windows installers, Linux AppImages, plus the Microsoft Store app, Docker and the CLI. In the window: an update-channel picker, a unified Settings › Models page, ChatGPT on the Connections page, and a dompurify security bump. Full curated notes arrive with v1.1.0. See the <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2">official release notes</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
