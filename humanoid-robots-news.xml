@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:22:23 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:23:09 GMT</lastBuildDate>
 
     
     
@@ -100,7 +100,17 @@
     
     
     
+    
     <item>
+      <title>UBTECH says 5,000th cumulative industrial humanoid built in Liuzhou</title>
+      <link>https://therobotdaily.com/ubtech-5000th-industrial-humanoid-walker-s3</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-26-ubtech-5000th-industrial</guid>
+      <pubDate>Sat, 26 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://therobotdaily.com/og-ubtech-5000th-industrial-humanoid-walker-s3.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://therobotdaily.com/og-ubtech-5000th-industrial-humanoid-walker-s3.jpg" alt="" /></p>
+<p>UBTECH says cumulative production of its industrial humanoids passed 5,000 units on Dec. 26, with a Walker S3 as the milestone unit at its Liuzhou factory, <a href="https://therobotdaily.com/ubtech-5000th-industrial-humanoid-walker-s3">The Robot Daily reports</a>.</p><p>The pooled count covers the Walker S series plus wheeled Cruzr S2 and Cruzr Y1 — a company production claim, not deliveries. UBTECH gave no model breakdown or figure for units delivered, installed or still working at customers. Its plant is built for 10,000+ units a year.</p>]]></description>
+    </item>
+<item>
       <title>Unitree G1-D pilots loading car-interior parts, flags stability gaps</title>
       <link>https://theroboticsmedia.com/article/unitree-g1-d-humanoid-auto-parts-factory-deployment</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-23-unitree-g1d-auto-parts</guid>
@@ -624,15 +634,6 @@
       <enclosure url="https://robotsbeat.com/wp-content/uploads/2026/11/figure-f03-humanoid-robots-f1-las-vegas-t-mobile-1200x800-1.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://robotsbeat.com/wp-content/uploads/2026/11/figure-f03-humanoid-robots-f1-las-vegas-t-mobile-1200x800-1.jpg" alt="" /></p>
 <p>Figure's F.03 humanoids showed up at the Las Vegas Grand Prix with T-Mobile, wearing branded race jerseys and posing with fans trackside. Founder Brett Adcock shared new footage of the appearance on Nov. 22.</p><p>The pair announced their partnership on Nov. 20; the tie-up already covers eSIM connectivity and tests of running parts of Figure's Helix AI on network-edge infrastructure. Figure disclosed no fleet size, control mode or tasks for the race-week appearance.</p><p><a href="https://robotsbeat.com/figure-f03-humanoid-robots-f1-las-vegas-t-mobile/">RobotsBeat</a></p>]]></description>
-    </item>
-<item>
-      <title>Zhejiang University and Unitree open-source Movens-5M motion dataset</title>
-      <link>https://theroboticsmedia.com/article/zhejiang-university-unitree-movens-5m-humanoid-motion-dataset</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-23-movens-5m-unitree</guid>
-      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
-      <enclosure url="https://theroboticsmedia.com/logo.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://theroboticsmedia.com/logo.png" alt="" /></p>
-<p>Researchers led by Zhejiang University, with Unitree, Microsoft Research, Peking University and NUS, released Movens-5M on Nov. 20: 5 million physically executable humanoid-motion sequences distilled from 15 million internet video clips, plus the Movens-Zero model that generates whole-body motion from text, speech, music or video.</p><p>Scaling to the full dataset lifted text-to-motion accuracy from 12.7% to 62.6%, and Movens-Zero was verified running on a real Unitree G1. Dataset, four model sizes and code are free on Hugging Face and GitHub.</p><p><a href="https://theroboticsmedia.com/article/zhejiang-university-unitree-movens-5m-humanoid-motion-dataset">The Robotics Media</a></p>]]></description>
     </item>
 </channel>
 </rss>
