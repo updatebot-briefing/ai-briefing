@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 21:01:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:01:52 GMT</lastBuildDate>
             
     
     
@@ -233,7 +233,15 @@
     
     
     
+    
     <item>
+      <title>Trump won't sign AI chip export bill; it becomes law anyway</title>
+      <link>https://www.usatoday.com/story/news/politics/2026/12/27/trump-ai-chip-export-bill-law-china/93373715007/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-28-trump-chip-bill-unsigned-law</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>President Trump said Dec 27 PT he will not sign the Export Controls Modernization Act of 2026 but will let it move forward, <a href="https://www.usatoday.com/story/news/politics/2026/12/27/trump-ai-chip-export-bill-law-china/93373715007/">USA Today reported</a> — reversing his Dec 24 PT pledge to sign. With no veto, it becomes law without his signature, reported as Jan 1.</p><p>Congress passed it unanimously. It bans exports of the most advanced AI chips to China for at least 18 months and requires location-verification safeguards. Beijing reiterated Dec 28 PT that it will take countermeasures, CNN reported.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI claims full Birch and Swinnerton-Dyer proof; unverified</title>
       <link>https://github.com/openai/math/pull/11</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-28-openai-full-bsd-claim</guid>
@@ -755,15 +763,6 @@
       <enclosure url="https://research.meta.ai/articles/introducing-muse-image-and-video-2/social/muse-video2-image2-social-v1.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://research.meta.ai/articles/introducing-muse-image-and-video-2/social/muse-video2-image2-social-v1.webp" alt=""/></p>
 <p>Meta has <a href="https://research.meta.ai/blog/muse-video2-and-image2">launched Muse Video 2 and Muse Image 2</a> on Dec 16 PT, calling them its most capable models for creating and editing video and images. They are rolling out in Muse and Meta AI, upgrading Instagram, Edits and WhatsApp, and available to developers through the Meta Model API.</p><p>Muse Video 2 generates clips up to 30 seconds with synchronized audio, extends clips carrying motion, lighting and audio forward, and assembles multi-scene stories from one request using image, video or audio references. Muse Image 2 improves image generation and editing realism. API pricing is $0.08 per second of video and $0.01 per image; generated media carries Meta's Content Seal watermark.</p>]]></description>
-    </item>
-<item>
-      <title>Google launches Gemini Live 1 and Gemini Live Duplex 1, its first full-duplex voice model</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
-      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-16-gemini-live-duplex-1</guid>
-      <pubDate>Wed, 16 Dec 2026 20:43:51 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png" alt=""/></p>
-<p>Google has launched <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Gemini Live 1 and Gemini Live Duplex 1</a> on Dec 16 PT, its next real-time audio-visual conversation models, built on an upgraded Gemini 4 Live foundation. Duplex 1 is Google's first full-duplex model: it can see, listen and talk at the same time, with active-listening cues and proactive interruption.</p><p>Google says Duplex 1 debuts at #1 on the Artificial Analysis Speech-to-Speech Index, with Live 1 at #3; Live 1 targets production voice agents across 70+ languages and 2,000+ voices. Both are in Google AI Studio and the Live Interactions API today, and Live 1 is rolling out in Gemini Live on mobile.</p>]]></description>
     </item>
 </channel>
 </rss>
