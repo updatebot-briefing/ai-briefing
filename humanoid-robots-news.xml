@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:23:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:25:04 GMT</lastBuildDate>
 
     
     
@@ -101,7 +101,17 @@
     
     
     
+    
     <item>
+      <title>Mujin raises $168M Series D extension for MujinOS physical AI</title>
+      <link>https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-22-mujin-168m-series-d</guid>
+      <pubDate>Tue, 22 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://framerusercontent.com/images/MHOQ3rzQV4E5PZkI5191KmzvSFk.png?width=1600&amp;height=900" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://framerusercontent.com/images/MHOQ3rzQV4E5PZkI5191KmzvSFk.png?width=1600&amp;height=900" alt="" /></p>
+<p>Mujin announced Dec. 22 a $168 million Series D extension — $70 million equity plus $98 million debt — bringing cumulative financing to $579 million, <a href="https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation">the company said</a>.</p><p>Equity backers include DENSO. Mujin will advance MujinOS, its platform coordinating robots, material handling and storage across factories and warehouses. Note most of the headline is debt, and no valuation was disclosed.</p>]]></description>
+    </item>
+<item>
       <title>UBTECH says 5,000th cumulative industrial humanoid built in Liuzhou</title>
       <link>https://therobotdaily.com/ubtech-5000th-industrial-humanoid-walker-s3</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-26-ubtech-5000th-industrial</guid>
@@ -625,15 +635,6 @@
       <enclosure url="https://aiagentupdate.com/assets/memes/musk-ai5-optimus-2026-11-23.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://aiagentupdate.com/assets/memes/musk-ai5-optimus-2026-11-23.webp" alt="" /></p>
 <p>Elon Musk said on X on Sunday, Nov. 22, that Tesla's next-generation AI5 chip will go to the Optimus humanoid first, with cars staying on the current AI4 computer. He also said AI4 now costs twice as much, blaming memory and storage price rises.</p><p>The direction is not new — Musk pointed to AI5 in Optimus around April 2027 on the October earnings call — but this is the first flat statement with no AI5 date for cars. All of Sunday's claims are Musk's own X posts, not filings or Tesla statements.</p><p><a href="https://aiagentupdate.com/post/musk-ai5-optimus-2026-11-23">AI Agent Update</a></p>]]></description>
-    </item>
-<item>
-      <title>Figure F.03 humanoids appear at F1 Las Vegas with T-Mobile</title>
-      <link>https://robotsbeat.com/figure-f03-humanoid-robots-f1-las-vegas-t-mobile/</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-23-figure-f03-f1-las-vegas</guid>
-      <pubDate>Mon, 23 Nov 2026 13:09:01 GMT</pubDate>
-      <enclosure url="https://robotsbeat.com/wp-content/uploads/2026/11/figure-f03-humanoid-robots-f1-las-vegas-t-mobile-1200x800-1.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://robotsbeat.com/wp-content/uploads/2026/11/figure-f03-humanoid-robots-f1-las-vegas-t-mobile-1200x800-1.jpg" alt="" /></p>
-<p>Figure's F.03 humanoids showed up at the Las Vegas Grand Prix with T-Mobile, wearing branded race jerseys and posing with fans trackside. Founder Brett Adcock shared new footage of the appearance on Nov. 22.</p><p>The pair announced their partnership on Nov. 20; the tie-up already covers eSIM connectivity and tests of running parts of Figure's Helix AI on network-edge infrastructure. Figure disclosed no fleet size, control mode or tasks for the race-week appearance.</p><p><a href="https://robotsbeat.com/figure-f03-humanoid-robots-f1-las-vegas-t-mobile/">RobotsBeat</a></p>]]></description>
     </item>
 </channel>
 </rss>
