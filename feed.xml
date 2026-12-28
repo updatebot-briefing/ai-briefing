@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 21:01:52 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:02:26 GMT</lastBuildDate>
             
     
     
@@ -234,7 +234,17 @@
     
     
     
+    
     <item>
+      <title>China submits 81-article draft AI law for first review</title>
+      <link>https://technode.global/2026/12/28/china-draft-ai-law-first-review/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-28-china-draft-ai-law-first-review</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://technode.global/wp-content/uploads/2026/12/0iv9lmpdn0.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://technode.global/wp-content/uploads/2026/12/0iv9lmpdn0.jpg" alt=""/></p>
+<p>China submitted a draft artificial intelligence law to the NPC Standing Committee for first review on Dec 28 PT, <a href="https://technode.global/2026/12/28/china-draft-ai-law-first-review/">TechNode reported</a> via Reuters and Xinhua. It would create tiered AI regulation and legal liability for failing safety obligations.</p><p>The draft has six chapters and 81 articles, but the full text, category definitions, penalties and effective date are unpublished. A first review starts deliberation; it is not law yet. The session runs through Dec 31 PT.</p>]]></description>
+    </item>
+<item>
       <title>Trump won't sign AI chip export bill; it becomes law anyway</title>
       <link>https://www.usatoday.com/story/news/politics/2026/12/27/trump-ai-chip-export-bill-law-china/93373715007/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-28-trump-chip-bill-unsigned-law</guid>
@@ -754,15 +764,6 @@
       <enclosure url="https://media.nature.com/lw767/magazine-assets/d41586-026-04156-y/d41586-026-04156-y_54110522.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://media.nature.com/lw767/magazine-assets/d41586-026-04156-y/d41586-026-04156-y_54110522.jpg" alt=""/></p>
 <p>Anthropic launched <a href="https://www.nature.com/articles/d41586-026-04156-y">Claude Conjectures</a> on Dec 17 PT, an open catalog of several hundred biology claims surfaced by thousands of Claude agents mining public genomic and protein-structure data. Anthropic is offering up to $100 million in grants for outside scientists to test them.</p><p>The entries include possible genetic codes read in eight or 16 letters, natural CRISPR-like gene editors, an overlooked human-brain gene and possible shark smell receptors. Anthropic stresses these are conjectures, not proven findings: a handful have preliminary biochemical support, none is confirmed in a living organism, and some will prove false.</p>]]></description>
-    </item>
-<item>
-      <title>Meta launches Muse Video 2 and Muse Image 2</title>
-      <link>https://research.meta.ai/blog/muse-video2-and-image2</link>
-      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-16-muse-video-2-image-2</guid>
-      <pubDate>Wed, 16 Dec 2026 22:01:58 GMT</pubDate>
-      <enclosure url="https://research.meta.ai/articles/introducing-muse-image-and-video-2/social/muse-video2-image2-social-v1.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://research.meta.ai/articles/introducing-muse-image-and-video-2/social/muse-video2-image2-social-v1.webp" alt=""/></p>
-<p>Meta has <a href="https://research.meta.ai/blog/muse-video2-and-image2">launched Muse Video 2 and Muse Image 2</a> on Dec 16 PT, calling them its most capable models for creating and editing video and images. They are rolling out in Muse and Meta AI, upgrading Instagram, Edits and WhatsApp, and available to developers through the Meta Model API.</p><p>Muse Video 2 generates clips up to 30 seconds with synchronized audio, extends clips carrying motion, lighting and audio forward, and assembles multi-scene stories from one request using image, video or audio references. Muse Image 2 improves image generation and editing realism. API pricing is $0.08 per second of video and $0.01 per image; generated media carries Meta's Content Seal watermark.</p>]]></description>
     </item>
 </channel>
 </rss>
