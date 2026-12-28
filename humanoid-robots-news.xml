@@ -6,7 +6,7 @@
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/humanoid-robots-news.xml" rel="self" type="application/rss+xml"/>
     <description>Daily high-signal humanoid robot news: launches, deployments, funding, notable demos and robot foundation models. One item per story.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:10:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:21:01 GMT</lastBuildDate>
 
     
     
@@ -97,7 +97,17 @@
     
     
     
+    
     <item>
+      <title>Figure puts 400 Figure 03 robots on dish duty in The Loop fleet-learning lab</title>
+      <link>https://roboticaguide.com/figure-the-loop-400-robots-fleet-reinforcement-learning/</link>
+      <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-22-figure-the-loop-400</guid>
+      <pubDate>Tue, 22 Dec 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://roboticaguide.com/wp-content/uploads/2026/12/figure-the-loop-400-robots-fleet-reinforcement-learning.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://roboticaguide.com/wp-content/uploads/2026/12/figure-the-loop-400-robots-fleet-reinforcement-learning.jpg" alt="" /></p>
+<p>Figure introduced <a href="https://roboticaguide.com/figure-the-loop-400-robots-fleet-reinforcement-learning/">The Loop</a> on Dec. 22, a research facility where the company says 400 Figure 03 robots wash dishes and load dishwashers around the clock at mock kitchen stations.</p><p>Every five minutes the fleet uploads successes and failures; Figure says it fine-tunes its largest Helix models and pushes updated policies back over the air. No success rate, intervention rate, location or learning curve was published, so this is a research fleet, not a customer deployment.</p>]]></description>
+    </item>
+<item>
       <title>Unitree open-sources RobotSkills so AI agents can drive its humanoids from written instructions</title>
       <link>https://humanoidbeat.com/news/unitree-robotskills-open-source-r1-a7-d-ten-skills-chess-sandwich-painting-no-training</link>
       <guid isPermaLink="false">updatebot-muse-humanoid-2026-12-12-unitree-robotskills-open-source</guid>
@@ -621,15 +631,6 @@
       <enclosure url="https://robotsbeat.com/wp-content/uploads/2026/11/honor-d1-flash-milan-running-demo-1200x800-1.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://robotsbeat.com/wp-content/uploads/2026/11/honor-d1-flash-milan-running-demo-1200x800-1.jpg" alt="" /></p>
 <p>Heavy rain stopped HONOR's planned humanoid running demo at the Milan Half Marathon on Nov. 22. D1 Flash was due to run a 1.5 km exhibition in a dedicated lane, outside the official rankings, but missed the start while the human races went ahead.</p><p>Corriere della Sera reported the stop was precautionary, with no rescheduled date given and no damage established. D1 Flash won the Beijing humanoid half-marathon in 50:26 earlier this year.</p>]]></description>
-    </item>
-<item>
-      <title>Dozens of AgiBot G2 humanoids reportedly working Lens Technology phone test lines</title>
-      <link>https://robottoday.com/industry-briefing/agibot-g2-robots-reportedly-handle-devices-on-lens-technology-smartphone-test-lines/18648</link>
-      <guid isPermaLink="false">updatebot-muse-humanoid-2026-11-22-agibot-g2-lens-technology</guid>
-      <pubDate>Sun, 22 Nov 2026 07:10:41 GMT</pubDate>
-      <enclosure url="https://robottoday.com/uploads/2026/11/7263383577575403.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://robottoday.com/uploads/2026/11/7263383577575403.png" alt="" /></p>
-<p>Dozens of AgiBot G2 humanoids are reported to be operating on Lens Technology's smartphone test lines, loading devices and interacting with MMI, ANT and CAM test equipment.</p><p>The deployment is unconfirmed: neither AgiBot nor Lens Technology has confirmed it, and the reports give no performance data, deployment date or rollout plans. Lens also assembles AgiBot humanoids.</p>]]></description>
     </item>
 </channel>
 </rss>
