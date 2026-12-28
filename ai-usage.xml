@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 27 Dec 2026 21:18:37 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 21:20:12 GMT</lastBuildDate>
+    
     
     
     
@@ -45,6 +46,13 @@
     
     
     <item>
+<title>ChatGPT Plus vs Claude Pro Dec 28: same $20/$100, different usage pools</title>
+<link>https://medium.com/@dkswogus9901/chatgpt-plus-vs-claude-pro-pricing-what-0-20-and-100-plans-actually-include-in-january-2027-64bc7ffa1151</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-28-chatgpt-plus-vs-claude-pro</guid>
+<pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+<description><![CDATA[<p>A <a href="https://medium.com/@dkswogus9901/chatgpt-plus-vs-claude-pro-pricing-what-0-20-and-100-plans-actually-include-in-january-2027-64bc7ffa1151">Dec 28 comparison</a> checked official pricing and help pages: ChatGPT Plus ($20) shares one five-hour plus weekly allowance with Codex (18-150 GPT-6.3 Astra local messages per five hours estimated), while Claude Pro ($20, or $17/mo annual) pools chat, Claude Code and Duet.</p><p>At $100, ChatGPT Pro 100 drops the five-hour limit for a weekly pool; Claude Max keeps it with 5x Pro usage. Both add $100/mo in API credits that cannot pay for chat or coding limits. Claude's holiday half-count usage runs to Jan 3, 4 PM PT for eligible accounts.</p>]]></description>
+    </item>
+<item>
 <title>ChatGPT Plus vs API Dec 27: overage credits price out at API list</title>
 <link>https://poixeai.github.io/blog/posts/en/chatgpt-plus-vs-api-key/</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-27-chatgpt-plus-vs-api</guid>
