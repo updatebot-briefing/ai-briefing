@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 21:19:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:23:59 GMT</lastBuildDate>
+    
     
     
     
@@ -53,6 +54,13 @@
     
     
     <item>
+      <title>Hacker News top 10 — Mon, Dec 28</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 21:10:20 GMT</pubDate>
+      <description><![CDATA[<p>The top 10 stories on the Hacker News front page on Monday, Dec 28, 2026, in front-page order.</p><ol><li><p><strong><a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/">Linux man-pages are no longer maintained due to lack of funding</a></strong> · lwn.net</p><p>Linux man-pages maintenance halted for lack of funding</p><p><a href="https://news.ycombinator.com/item?id=51093501">199 points · 102 comments</a></p></li><li><p><strong><a href="https://de-claude.net/">Time to DeClaude</a></strong> · de-claude.net</p><p>Time to DeClaude: a call to step back from Claude</p><p><a href="https://news.ycombinator.com/item?id=51093837">160 points · 25 comments</a></p></li><li><p><strong><a href="https://publicdomainreview.org/features/entering-the-public-domain/2027/">What will enter the public domain in 2027?</a></strong> · publicdomainreview.org</p><p>What will enter the public domain in 2027</p><p><a href="https://news.ycombinator.com/item?id=51092981">131 points · 24 comments</a></p></li><li><p><strong><a href="https://github.com/LayoutXML/Umber-Finch-check">Check if Claude's trojan ran on your device</a></strong> · github.com</p><p>Checker for whether Claude's trojan ran on your device</p><p><a href="https://news.ycombinator.com/item?id=51093851">114 points · 23 comments</a></p></li><li><p><strong><a href="https://github.com/fournarin/claymation">Claymation with Three.js</a></strong> · github.com</p><p>Claymation rendered with Three.js</p><p><a href="https://news.ycombinator.com/item?id=51090336">447 points · 83 comments</a></p></li><li><p><strong><a href="https://lava.security/blog/ansible-galaxy-compromise">Major breach of Ansible's official registry</a></strong> · lava.security</p><p>Major breach of Ansible's official registry</p><p><a href="https://news.ycombinator.com/item?id=51090466">309 points · 72 comments</a></p></li><li><p><strong><a href="https://lamaterial.com/p/x2-six-flags-investigation">Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders</a></strong> · lamaterial.com</p><p>Regulators blamed Six Flags coaster brain injuries on riders</p><p><a href="https://news.ycombinator.com/item?id=51093891">28 points · 2 comments</a></p></li><li><p><strong><a href="https://www.openssh.org/releasenotes.html">OpenSSH 10.7</a></strong> · openssh.org</p><p>OpenSSH 10.7 released</p><p><a href="https://news.ycombinator.com/item?id=51087429">452 points · 116 comments</a></p></li><li><p><strong><a href="https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875">Mosquito biting preferences at a large music festival</a></strong> · journals.plos.org</p><p>Mosquito biting preferences at a large music festival</p><p><a href="https://news.ycombinator.com/item?id=51092939">39 points · 28 comments</a></p></li><li><p><strong><a href="https://max.engineer/miyoo-flip-crpgs">Old cRPGs on a Cheap Plastic Handheld</a></strong> · max.engineer</p><p>Old cRPGs on a cheap plastic handheld</p><p><a href="https://news.ycombinator.com/item?id=51093092">31 points · 15 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Sun, Dec 27</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-27</guid>
