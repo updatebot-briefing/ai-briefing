@@ -7,7 +7,14 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 21:18:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:19:23 GMT</lastBuildDate>
+<item>
+<title>OpenClaw 2026.12.22: subagent recovery, Dec 31 plugin API deadline</title>
+<link>https://openclaw-hub.com/blog/release-v2026.12.22</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-28-openclaw-2026-12-22</guid>
+<pubDate>Mon, 28 Dec 2026 05:32:38 GMT</pubDate>
+<description><![CDATA[<p>OpenClaw <a href="https://openclaw-hub.com/blog/release-v2026.12.22">v2026.12.22</a> shipped Dec 27 PT. Subagents mid-run when the Gateway restarts now resume and deliver results, recurring automations no longer skip jobs due during startup, and one-time reminders fire in the timezone you set.</p><p>Warning for custom plugins: 40-plus plugin SDK sync APIs have a final compatibility date of Dec 31, 2026 and are removed in the first January 2027 stable release. Stock installs are unaffected.</p>]]></description>
+</item>
 <item>
 <title>Muse @muse.ai email activation reported Dec 28 (unconfirmed)</title>
 <link>https://iaenunminuto.com/en/news/2026-12-28-meta-muse-ai-agent-email-addresses/</link>
@@ -530,15 +537,6 @@
 <enclosure url="https://news.sulat.com/wp-content/uploads/2026/12/hero-devin-bots-outposts-glass-logo-machines.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://news.sulat.com/wp-content/uploads/2026/12/hero-devin-bots-outposts-glass-logo-machines.jpg" alt=""/></p>
 <p>Cognition said Dec 11 that Devin Bots can now control a machine you own — a laptop, GPU box or Modal container — once you ask a Bot to set up an outpost, <a href="https://news.sulat.com/2026/12/12/devin-bots-outposts/">Sulat reported Dec 12</a>. Outposts existed for regular Devin sessions; Bots getting them is the change.</p><p>Planning stays in Devin Cloud while commands, file edits and repo access run on your machine as an unprivileged user, dialing out over HTTPS with no inbound ports. Caution from the docs: anyone who can message a Bot can run commands without approval on any outpost it can use.</p>]]></description>
-</item>
-<item>
-<title>Meta removes Instinct and Twin from WhatsApp Dec 14 as Muse tops 35M downloads</title>
-<link>https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-12-instinct-whatsapp-cutoff</guid>
-<pubDate>Fri, 11 Dec 2026 21:39:08 GMT</pubDate>
-<enclosure url="https://www.pymnts.com/wp-content/uploads/2026/12/Meta-WhatsApp.jpeg" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://www.pymnts.com/wp-content/uploads/2026/12/Meta-WhatsApp.jpeg" alt=""/></p>
-<p>Meta is removing personal agent Instinct from WhatsApp in most markets on Dec 14, staying only in Europe, Brazil and Turkey where regulators acted, <a href="https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/">PYMNTS reported Dec 11</a>. Twin faces the same cutoff. Instinct has launched US RCS, an Android app and iOS early access, and remains on Telegram and Signal.</p><p>Meta cited its ban on general-purpose assistants on the WhatsApp Business API. The UK CMA opened an investigation Dec 9 and is inclined to impose interim measures. Sensor Tower estimates Muse at over 35 million downloads and 6.9 million daily users, with growth slowing in North America.</p>]]></description>
 </item>
 </channel>
 </rss>
