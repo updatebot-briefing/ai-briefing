@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 21:16:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:16:38 GMT</lastBuildDate>
+<item>
+<title>Hermes Agent Dec 29 canary: Codex WebSocket reuse, login-preview and proxy fixes</title>
+<link>https://github.com/NousResearch/hermes-agent/releases</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-29-hermes-canary-dec29</guid>
+<pubDate>Tue, 29 Dec 2026 06:47:13 GMT</pubDate>
+<enclosure url="https://opengraph.githubassets.com/889d96a0dc863d9b6cfa7a046c42c3fa5350cb318f96c4c1df9a3ddd5248b758/NousResearch/hermes-agent" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://opengraph.githubassets.com/889d96a0dc863d9b6cfa7a046c42c3fa5350cb318f96c4c1df9a3ddd5248b758/NousResearch/hermes-agent" alt=""/></p>
+<p>Nous Research published the <a href="https://github.com/NousResearch/hermes-agent/releases">Hermes Agent canary.20261229T064713Z-v1.1.2</a> pre-release on Dec 28 PT (Dec 29 UTC). ChatGPT-login Codex requests now keep one WebSocket and send only new items, and the plugin catalog adds dozens of entries, including agent-monitor and my-inbox.</p><p>Stability fixes stop the login preview from probing in the background, make proxy failures distinguish network-down from quota-exhausted before recording, keep brief quota holds from ending tasks, and stop truncated responses counting as proof of completion.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot 1.16.1 reportedly being prepared, four under-the-hood fixes (unconfirmed)</title>
 <link>https://botworksjapan.com/en/rumors/grok-bot-1-16-1-rollout-report</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://www.globaleconomictimes.kr/news/data/2026/12/13/p1065579210492083_695_thum.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://www.globaleconomictimes.kr/news/data/2026/12/13/p1065579210492083_695_thum.png" alt=""/></p>
 <p>Naver is preparing a standalone personal AI agent called Bird, with a launch before year-end and possibly as early as next week, industry insiders said Dec 11, <a href="https://www.globaleconomictimes.kr/article/1065579210492083">Global Economic Times reported Dec 13</a>.</p><p>Bird will link Naver Shopping, Pay, Maps, Place and Reservation through APIs for proactive task execution, and use computer-using-agent technology in an isolated browser for tasks outside Naver's own services.</p><p>It enters a crowded Korean market against OpenAI Dots, Meta Muse and local agent Pickle, ahead of Dec 15 "AI for All" launches from SK Telecom, Kakao and KT.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot can now book restaurant reservations in one click</title>
-<link>https://teslanorth.com/2026/12/12/grok-bot-restaurant-reservations/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-13-grok-bot-restaurant-reservations</guid>
-<pubDate>Sat, 12 Dec 2026 21:38:00 GMT</pubDate>
-<enclosure url="https://cdn.teslanorth.com/wp-content/uploads/2026/11/grok-bot-sphere-1200x675.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://cdn.teslanorth.com/wp-content/uploads/2026/11/grok-bot-sphere-1200x675.jpg" alt=""/></p>
-<p>SpaceXAI announced on Dec 12 from the official Grok Bot account on X that Grok Bot can now see live restaurant availability, show photos, reviews and open times, and book reservations in one click, <a href="https://teslanorth.com/2026/12/12/grok-bot-restaurant-reservations/">TeslaNorth reported</a>.</p><p>The demo shows three San Francisco spots with a table for two around 7:30, each as a card with cuisine, price range, neighbourhood and rating, plus Reserve and Directions buttons. Tapping Reserve lines up the table and shows a confirmation.</p><p>SpaceXAI did not say which reservation services sit behind the feature, or which cities are covered beyond the San Francisco example.</p>]]></description>
 </item>
 </channel>
 </rss>
