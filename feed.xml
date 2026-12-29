@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 21:04:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:00:30 GMT</lastBuildDate>
             
     
     
@@ -238,7 +238,17 @@
     
     
     
+    
     <item>
+      <title>Attacker copied Gemini 4 Hydrogen and Carbon code, Google says</title>
+      <link>https://securityreview.com/news/google-says-attacker-stole-code-from-gemini-4-hydrogen-and-carbon-in-cloud</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-29-google-gemini-4-code-copied-breach</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://securityreview.com/media/features/art_5b3d1596113cbff4-1-hero.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://securityreview.com/media/features/art_5b3d1596113cbff4-1-hero.webp" alt=""/></p>
+<p>Google said Dec 29 PT an attacker exploited a vulnerability involving an employee credential on Dec 24–25 PT to enter a standalone cloud testing environment and copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, <a href="https://securityreview.com/news/google-says-attacker-stole-code-from-gemini-4-hydrogen-and-carbon-in-cloud">Security Review reported</a>. Alphabet filed the incident with the SEC as material.</p><p>Google says access is blocked, it is working with law enforcement, and it found no sign of model tampering or access to customer, user or training data. It has not said how much code was taken or whether model weights were included.</p>]]></description>
+    </item>
+<item>
       <title>Mistral confirms Vibe sandbox breach; rotate credentials</title>
       <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-28-mistral-vibe-sandbox-breach</guid>
@@ -758,15 +768,6 @@
       <enclosure url="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/perplexity-ai/hydra-1-flash.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/perplexity-ai/hydra-1-flash.png" alt=""/></p>
 <p>Perplexity released <a href="https://huggingface.co/perplexity-ai/hydra-1-flash">Hydra 1 Flash</a> on Dec 16 PT, a 321B-parameter mixture-of-experts model (8 of 288 experts active per token) post-trained from GLM-5.3-Flash with large-scale asynchronous reinforcement learning for single- and multi-agent web research. Weights are MIT-licensed on Hugging Face.</p><p>Perplexity says peer agents share weights, search and run code in a sandbox, and coordinate over a shared message board. On Vals AI's Legal Research Bench v2 it ranks as the top open-weight model as of Dec 16 PT at 55.77% and $0.09 per task, versus 47.60% at $0.23 for the base model; other capability figures are vendor-reported.</p>]]></description>
-    </item>
-<item>
-      <title>House Democrats unveil AI Bill of Rights with mandatory pre-release review</title>
-      <link>https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-17-house-democrats-ai-bill-of-rights</guid>
-      <pubDate>Thu, 17 Dec 2026 16:25:07 GMT</pubDate>
-      <enclosure url="https://images.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt1aa06b47adbf89c0/6b240e8829b87ca2e6fc57e0/capitol-building-top-us-012425.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://images.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt1aa06b47adbf89c0/6b240e8829b87ca2e6fc57e0/capitol-building-top-us-012425.jpg" alt=""/></p>
-<p>House Democrats released a 10-point <a href="https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress">AI Bill of Rights</a> for the 120th Congress, reported Dec 17 PT, outlining their regulatory agenda as they assume power in January. Speaker-designee Hakeem Jeffries said the House will vote on a resolution containing it early in the session.</p><p>The lead point calls for a mandatory, time-bound federal review before frontier models are deployed, regulation of recursive self-improvement, independent testing and audits, continuous monitoring, and immediate disclosure of serious security incidents. It also covers data centers, worker protections, children, privacy and civil rights. It is a framework, not yet legislation.</p>]]></description>
     </item>
 </channel>
 </rss>
