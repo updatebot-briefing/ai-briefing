@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 21:00:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:01:05 GMT</lastBuildDate>
             
     
     
@@ -239,7 +239,17 @@
     
     
     
+    
     <item>
+      <title>Musk: Grok 4.8 is private beta only, no public date</title>
+      <link>https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-29-grok-4-8-private-beta-only</guid>
+      <pubDate>Tue, 29 Dec 2026 00:39:00 GMT</pubDate>
+      <enclosure url="https://testedintelligence.com/wp-content/uploads/2026/12/xai.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://testedintelligence.com/wp-content/uploads/2026/12/xai.png" alt=""/></p>
+<p>Elon Musk said Dec 28 PT Grok 4.8 is <a href="https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/">“just beta testing within SpaceX, Tesla and trusted partners,”</a> replying to a Polymarket post that put 90% odds on a Dec 29 public release. He named no partners and gave no wider-access date.</p><p>That narrows his earlier promise of at least a beta shortly after Christmas: there is still no public model card, API identifier or price, so Grok 4.7 remains the newest publicly usable Grok.</p>]]></description>
+    </item>
+<item>
       <title>Attacker copied Gemini 4 Hydrogen and Carbon code, Google says</title>
       <link>https://securityreview.com/news/google-says-attacker-stole-code-from-gemini-4-hydrogen-and-carbon-in-cloud</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-29-google-gemini-4-code-copied-breach</guid>
@@ -759,15 +769,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png" alt=""/></p>
 <p>Google has launched <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium</a>, a new model built for speed, efficiency and high-volume tasks, replacing Gemini Hydrogen just over a month after its debut. It is rolling out today in the Gemini API, Google AI Studio, Antigravity, Gemini for business and the Gemini app, and to AI Pro and Ultra subscribers in Search AI Mode.</p><p>Google says Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens, with a 1 million-token context window at $1.50 per million input tokens and $7.50 per million output tokens.</p>]]></description>
-    </item>
-<item>
-      <title>Perplexity releases Hydra 1 Flash, a 321B open-weight research model</title>
-      <link>https://huggingface.co/perplexity-ai/hydra-1-flash</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-17-perplexity-hydra-1-flash</guid>
-      <pubDate>Thu, 17 Dec 2026 04:00:00 GMT</pubDate>
-      <enclosure url="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/perplexity-ai/hydra-1-flash.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/perplexity-ai/hydra-1-flash.png" alt=""/></p>
-<p>Perplexity released <a href="https://huggingface.co/perplexity-ai/hydra-1-flash">Hydra 1 Flash</a> on Dec 16 PT, a 321B-parameter mixture-of-experts model (8 of 288 experts active per token) post-trained from GLM-5.3-Flash with large-scale asynchronous reinforcement learning for single- and multi-agent web research. Weights are MIT-licensed on Hugging Face.</p><p>Perplexity says peer agents share weights, search and run code in a sandbox, and coordinate over a shared message board. On Vals AI's Legal Research Bench v2 it ranks as the top open-weight model as of Dec 16 PT at 55.77% and $0.09 per task, versus 47.60% at $0.23 for the base model; other capability figures are vendor-reported.</p>]]></description>
     </item>
 </channel>
 </rss>
