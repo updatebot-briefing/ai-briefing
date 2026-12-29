@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 21:23:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:18:41 GMT</lastBuildDate>
+    
     
     
     
@@ -54,6 +55,14 @@
     
     
     <item>
+      <title>Hacker News top 10 — Tue, Dec 29</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 21:10:28 GMT</pubDate>
+      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg" alt="Top story preview"/><p>The top 10 stories on the Hacker News front page on Tuesday, Dec 29, 2026, in front-page order.</p><ol><li><p><strong><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a></strong> · blog.google</p><p>Google discloses unauthorized exfiltration from a testing environment</p><p><a href="https://news.ycombinator.com/item?id=51104011">1314 points · 691 comments</a></p></li><li><p><strong><a href="https://wakefield.co/research/glibc-local-privilege-escalation">A 26-year-old glibc bug that gives you root without a password</a></strong> · wakefield.co</p><p>26-year-old glibc bug gives root without a password</p><p><a href="https://news.ycombinator.com/item?id=51109070">168 points · 35 comments</a></p></li><li><p><strong><a href="https://380kv.eu/">Europe's Electricity, Live</a></strong> · 380kv.eu</p><p>Live map of Europe's electricity grid and generation</p><p><a href="https://news.ycombinator.com/item?id=51106419">409 points · 170 comments</a></p></li><li><p><strong><a href="https://github.com/simeronAI/marlin">Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</a></strong> · github.com</p><p>Marlin-4B: 2.6 GB model claims to beat larger Mistral and Gemma</p><p><a href="https://news.ycombinator.com/item?id=51105330">359 points · 95 comments</a></p></li><li><p><strong><a href="https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/">Six Polls Say Americans Have Lost Confidence in Food Safety</a></strong> · marlerblog.com</p><p>Six polls say Americans have lost confidence in food safety</p><p><a href="https://news.ycombinator.com/item?id=51109633">30 points · 6 comments</a></p></li><li><p><strong><a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">Sony updates PlayStation privacy policy with AI rules users can't opt out of</a></strong> · notebookcheck.net</p><p>Sony PlayStation privacy update adds AI rules with no opt-out</p><p><a href="https://news.ycombinator.com/item?id=51102198">670 points · 368 comments</a></p></li><li><p><strong><a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">ConfusedTCP: Linux remote kernel memory corruption on default configuration</a></strong> · openwall.com</p><p>ConfusedTCP: Linux remote kernel memory corruption, default config</p><p><a href="https://news.ycombinator.com/item?id=51109304">35 points · 7 comments</a></p></li><li><p><strong><a href="https://osano.ai/words/anthropic-is-evil">Anthropic: The Terrible, Horrible, No Good, Bad Company</a></strong> · osano.ai</p><p>Critique calling Anthropic a terrible, horrible, no good company</p><p><a href="https://news.ycombinator.com/item?id=51107845">433 points · 189 comments</a></p></li><li><p><strong><a href="https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal">We have forgotten that privacy is a means, not a goal [video]</a></strong> · media.ccc.de</p><p>CCC talk: privacy is a means, not a goal [video]</p><p><a href="https://news.ycombinator.com/item?id=51108394">51 points · 12 comments</a></p></li><li><p><strong><a href="https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch">Building language models from scratch [video]</a></strong> · media.ccc.de</p><p>CCC talk: building language models from scratch [video]</p><p><a href="https://news.ycombinator.com/item?id=51106023">191 points · 19 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Mon, Dec 28</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-28</guid>
