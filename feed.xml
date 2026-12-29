@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 21:01:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:02:44 GMT</lastBuildDate>
             
     
     
@@ -241,7 +241,17 @@
     
     
     
+    
     <item>
+      <title>Anthropic says it is deleting Claude fraud-test data; mobile code too</title>
+      <link>https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-29-anthropic-deleting-claude-fraud-test-data</guid>
+      <pubDate>Tue, 29 Dec 2026 16:40:00 GMT</pubDate>
+      <enclosure url="https://www.engadget.com/img/gallery/anthropic-removes-device-fingerprinting-code-from-claude-apps-following-public-backlash/l-intro-1798562369.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.engadget.com/img/gallery/anthropic-removes-device-fingerprinting-code-from-claude-apps-following-public-backlash/l-intro-1798562369.jpg" alt=""/></p>
+<p>Anthropic published its own account Dec 29 PT of the hidden Claude device check: the fraud-prevention test ran Dec 15–27 PT on fewer than 10% of Free, Pro, Max and Ultra desktop accounts, and <a href="https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/">Engadget reported</a> similar code was in the iOS and Android apps.</p><p>Anthropic says it collected device and network details, not chats or documents, admits the code could access more than the test needed, and is deleting the collected information. Updating Claude Desktop removes the inactive code; mobile removal comes in a future update.</p>]]></description>
+    </item>
+<item>
       <title>OpenAI's full BSD proof passes all 88 outside computer checks</title>
       <link>https://austinbuhltech.com/blog/all-88-checks-passed/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-29-openai-bsd-proof-88-checks-pass</guid>
@@ -761,15 +771,6 @@
       <enclosure url="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" alt=""/></p>
 <p>Mistral <a href="https://mistral.ai/news/mistral-5/">previewed Mistral 5 Nano and Flash</a> on Dec 17 PT, open-weight models built with Nvidia and the Nemotron Coalition. Nano is 95B parameters with 7B active and runs on a single Hopper GPU; Flash is 422B with 24B active.</p><p>Mistral says Flash scores 40.4 on the Artificial Analysis Intelligence Index, with both models in the top five open-weight models. Preview API pricing is $0.21/$0.60 per million input/output tokens for Flash and half that for Nano, under a modified MIT license.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI launches GPT-Live-1.2 with full-duplex video</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2/</link>
-      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-18-gpt-live-1-2</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" alt=""/></p>
-<p>OpenAI has launched <a href="https://openai.com/index/introducing-gpt-live-1-2/">GPT-Live-1.2</a>, its newest voice model with native full-duplex video, so ChatGPT can listen, speak and see at the same time. It is now the default voice model for Plus, Pro, Business and Enterprise users, with live video and screen sharing on iOS and Android; Free and Go users get GPT-Live-1.2 Quip.</p><p>The model also powers voice in Codex and calls with Dots, adds 15 new voices (41 total across 11 languages), and is available to developers in the OpenAI API with full-duplex video.</p>]]></description>
     </item>
 </channel>
 </rss>
