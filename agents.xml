@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 21:16:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:17:13 GMT</lastBuildDate>
+<item>
+<title>Five personal agents priced Dec 29: Muse and Gemini free, Duet and Dots $20, Grok Bot $30</title>
+<link>https://claude-reset.org/en/blog/five-ai-agents-two-free-muse-and-gemini-start-at-0-duet-and-dots-at-20-grok-bot-at-30/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-29-five-agents-prices</guid>
+<pubDate>Tue, 29 Dec 2026 10:17:26 GMT</pubDate>
+<enclosure url="https://claude-reset.org/media/blog/five-ai-agents-two-free-muse-and-gemini-start-at-0-duet-and-dots-at-20-grok.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://claude-reset.org/media/blog/five-ai-agents-two-free-muse-and-gemini-start-at-0-duet-and-dots-at-20-grok.png" alt=""/></p>
+<p>A <a href="https://claude-reset.org/en/blog/five-ai-agents-two-free-muse-and-gemini-start-at-0-duet-and-dots-at-20-grok-bot-at-30/">Dec 29 comparison of Claude Duet, ChatGPT dots, Meta Muse, the Gemini agent and Grok Bot</a> puts the entry ladder at free for Muse and Gemini, $20 a month for Duet (Claude Pro) and dots (ChatGPT Plus), and $30 for Grok Bot Premium. Country, account type and reachable apps rule out most options before features matter.</p><p>Duet is the office-work pick (QuickBooks, Stripe, Slack), dots reach 4,000+ apps for existing ChatGPT payers, Muse suits Meta-platform sellers, Gemini calls local businesses in three countries, and Grok Bot runs several role-separated Bots sharing one cloud computer.</p>]]></description>
+</item>
 <item>
 <title>Hermes Agent Dec 29 canary: Codex WebSocket reuse, login-preview and proxy fixes</title>
 <link>https://github.com/NousResearch/hermes-agent/releases</link>
@@ -528,15 +537,6 @@
 <guid isPermaLink="false">updatebot-muse-breaking-2026-12-15-muse-windows-app</guid>
 <pubDate>Tue, 15 Dec 2026 17:22:00 GMT</pubDate>
 <description><![CDATA[<p>Meta released the official Muse app for Windows on December 15, 2026 through the Microsoft Store, announced by Meta AI chief Alexandr Wang. It runs on Windows 10 version 19041.0 or higher and Windows 11, in countries where Muse is already available, per <a href="https://www.neowin.net/news/meta-brings-its-popular-muse-personal-ai-agent-to-windows/">Neowin</a>.</p><p>Muse still executes tasks inside its Secure VM cloud computer, so work continues after the app closes or the PC shuts down. Note the Store downloads a small installer you must launch manually to finish setup.</p>]]></description>
-</item>
-<item>
-<title>Naver to launch personal AI agent Bird as standalone app, possibly next week</title>
-<link>https://www.globaleconomictimes.kr/article/1065579210492083</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-13-naver-bird</guid>
-<pubDate>Sun, 13 Dec 2026 02:14:11 GMT</pubDate>
-<enclosure url="https://www.globaleconomictimes.kr/news/data/2026/12/13/p1065579210492083_695_thum.png" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://www.globaleconomictimes.kr/news/data/2026/12/13/p1065579210492083_695_thum.png" alt=""/></p>
-<p>Naver is preparing a standalone personal AI agent called Bird, with a launch before year-end and possibly as early as next week, industry insiders said Dec 11, <a href="https://www.globaleconomictimes.kr/article/1065579210492083">Global Economic Times reported Dec 13</a>.</p><p>Bird will link Naver Shopping, Pay, Maps, Place and Reservation through APIs for proactive task execution, and use computer-using-agent technology in an isolated browser for tasks outside Naver's own services.</p><p>It enters a crowded Korean market against OpenAI Dots, Meta Muse and local agent Pickle, ahead of Dec 15 "AI for All" launches from SK Telecom, Kakao and KT.</p>]]></description>
 </item>
 </channel>
 </rss>
