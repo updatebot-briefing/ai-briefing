@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 21:15:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:16:03 GMT</lastBuildDate>
+<item>
+<title>Grok Bot 1.16.1 reportedly being prepared, four under-the-hood fixes (unconfirmed)</title>
+<link>https://botworksjapan.com/en/rumors/grok-bot-1-16-1-rollout-report</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-29-grok-bot-1-16-1-rumor</guid>
+<pubDate>Tue, 29 Dec 2026 17:37:28 GMT</pubDate>
+<enclosure url="https://botworksjapan.com/og/en-rumors-grok-bot-1-16-1-rollout-report.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://botworksjapan.com/og/en-rumors-grok-bot-1-16-1-rollout-report.jpg" alt=""/></p>
+<p>Unconfirmed: an X post on Dec 29 PT says SpaceXAI is preparing Grok Bot 1.16.1, based on unofficial app analysis, and <a href="https://botworksjapan.com/en/rumors/grok-bot-1-16-1-rollout-report/">BotWorks Japan notes it is not on the official changelog</a> as of 9:25 AM PT Dec 29. It does not say the version has reached users.</p><p>The four reported changes are Mac overlay windows skipping the Window menu, local computer-use sessions clearing their preview endpoint on stop, image decoding in a hidden window, and billing handling saved-card auto top-up being off. Treat all of it as a rumor until SpaceXAI lists 1.16.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot holiday roundup: 27 updates, proactive tasks, Slack @Bot, 2x limits to Jan 4</title>
 <link>https://www.tao.media/grok-bot-rounds-up-27-updates-from-proactive-tasks-to-slack-collaboration/</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://cdn.teslanorth.com/wp-content/uploads/2026/11/grok-bot-sphere-1200x675.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://cdn.teslanorth.com/wp-content/uploads/2026/11/grok-bot-sphere-1200x675.jpg" alt=""/></p>
 <p>SpaceXAI announced on Dec 12 from the official Grok Bot account on X that Grok Bot can now see live restaurant availability, show photos, reviews and open times, and book reservations in one click, <a href="https://teslanorth.com/2026/12/12/grok-bot-restaurant-reservations/">TeslaNorth reported</a>.</p><p>The demo shows three San Francisco spots with a table for two around 7:30, each as a card with cuisine, price range, neighbourhood and rating, plus Reserve and Directions buttons. Tapping Reserve lines up the table and shows a confirmation.</p><p>SpaceXAI did not say which reservation services sit behind the feature, or which cities are covered beyond the San Francisco example.</p>]]></description>
-</item>
-<item>
-<title>Hermes Agent v1.0.3: 372-PR patch, live voice engines, self-resuming goals</title>
-<link>https://github.com/NousResearch/hermes-agent/releases</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-12-hermes-v1-0-3</guid>
-<pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
-<enclosure url="https://opengraph.githubassets.com/c42116476f5e70d8f0fedda38cc0bc2a5627163c722e81ec6bcd70504f75efb2/NousResearch/hermes-agent" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://opengraph.githubassets.com/c42116476f5e70d8f0fedda38cc0bc2a5627163c722e81ec6bcd70504f75efb2/NousResearch/hermes-agent" alt=""/></p>
-<p>Nous Research shipped Hermes Agent v1.0.3 on Dec 12, a patch rolling up about 372 merged PRs since v1.0.2 — 1,660 non-merge commits across 2,366 files — for desktop, Microsoft Store, CLI, Docker and Hermes Cloud, per the <a href="https://github.com/NousResearch/hermes-agent/releases">official release notes</a>.</p><p>In the window: Gemini Transcribe 1 speech-to-text, ElevenLabs Realtime and Grok live voice, GPT-Live on a ChatGPT sign-in, goals that re-check their blocker and resume themselves, and GPT-6.3 Astra in the OpenRouter and Nous Portal pickers. Windows Store users on v1.0.0–v1.0.2 need a manual gateway stop to update; full curated notes ship with v1.1.0.</p>]]></description>
 </item>
 </channel>
 </rss>
