@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 21:02:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:03:34 GMT</lastBuildDate>
             
     
     
@@ -242,7 +242,17 @@
     
     
     
+    
     <item>
+      <title>Moore Threads unveils S6000 GPU and 100,000-GPU cluster design</title>
+      <link>https://chipdispatch.com/articles/moore-threads-unveils-s6000-training-gpu-100k-gpu-cluster</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-29-moore-threads-s6000-100k-gpu-plan</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://chipdispatch.com/media/88/88bbfa6fc321c284.1280.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://chipdispatch.com/media/88/88bbfa6fc321c284.1280.webp" alt=""/></p>
+<p>Moore Threads introduced the MTT S6000 training GPU, MTT T1000 inference chip and a cluster design scaling to 100,000 GPUs at its Beijing developer conference Dec 29 PT, <a href="https://chipdispatch.com/articles/moore-threads-unveils-s6000-training-gpu-100k-gpu-cluster">Chip Dispatch reported</a>. The company says the design can support models with 10 trillion parameters.</p><p>Its exchange filing is the caveat: the products are in technical and order talks with customers and have not yet generated sales revenue, and the 100,000-GPU design still needs commercial validation. No prices or delivery dates were announced.</p>]]></description>
+    </item>
+<item>
       <title>Anthropic says it is deleting Claude fraud-test data; mobile code too</title>
       <link>https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-29-anthropic-deleting-claude-fraud-test-data</guid>
@@ -762,15 +772,6 @@
       <enclosure url="https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800" alt=""/></p>
 <p>Thinking Machines Lab released a limited preview of <a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/">Inkling Interaction</a> on Dec 17 PT, a voice, video and screen-sharing model that listens and responds at the same time and hands harder tasks to background agents while conversation continues.</p><p>The roughly 410B-parameter model is in a free US web demo (six minutes, up to 15 times a day); developers join an API waitlist. By the company's benchmarks it scores 86.9 on a speech-to-speech index, narrowly ahead of Gemini 4 Live at 86.6.</p>]]></description>
-    </item>
-<item>
-      <title>Mistral previews Mistral 5 Nano and Flash open-weight models</title>
-      <link>https://mistral.ai/news/mistral-5/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-18-mistral-5-nano-flash</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:06 GMT</pubDate>
-      <enclosure url="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" alt=""/></p>
-<p>Mistral <a href="https://mistral.ai/news/mistral-5/">previewed Mistral 5 Nano and Flash</a> on Dec 17 PT, open-weight models built with Nvidia and the Nemotron Coalition. Nano is 95B parameters with 7B active and runs on a single Hopper GPU; Flash is 422B with 24B active.</p><p>Mistral says Flash scores 40.4 on the Artificial Analysis Intelligence Index, with both models in the top five open-weight models. Preview API pricing is $0.21/$0.60 per million input/output tokens for Flash and half that for Nano, under a modified MIT license.</p>]]></description>
     </item>
 </channel>
 </rss>
