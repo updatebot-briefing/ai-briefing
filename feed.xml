@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 21:01:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:01:55 GMT</lastBuildDate>
             
     
     
@@ -240,7 +240,17 @@
     
     
     
+    
     <item>
+      <title>OpenAI's full BSD proof passes all 88 outside computer checks</title>
+      <link>https://austinbuhltech.com/blog/all-88-checks-passed/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-29-openai-bsd-proof-88-checks-pass</guid>
+      <pubDate>Tue, 29 Dec 2026 06:46:00 GMT</pubDate>
+      <enclosure url="https://austinbuhltech.com/social-open-graph.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://austinbuhltech.com/social-open-graph.png" alt=""/></p>
+<p>MIT mathematician Andrew Sutherland updated his verification page Dec 28 PT: <a href="https://austinbuhltech.com/blog/all-88-checks-passed/">all 88 computer checks passed</a> across the eleven formal statements in OpenAI’s claimed full Birch and Swinnerton-Dyer proof. Nine needed two author patches so Lean’s kernel could finish; the statements were unchanged.</p><p>That is strong machine verification of the formal statements, not peer review of the 2,478 pages and not proof the formal statements match the human conjecture. No human reading of the manuscripts has been reported yet.</p>]]></description>
+    </item>
+<item>
       <title>Musk: Grok 4.8 is private beta only, no public date</title>
       <link>https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-29-grok-4-8-private-beta-only</guid>
@@ -760,15 +770,6 @@
       <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" alt=""/></p>
 <p>OpenAI has launched <a href="https://openai.com/index/introducing-gpt-live-1-2/">GPT-Live-1.2</a>, its newest voice model with native full-duplex video, so ChatGPT can listen, speak and see at the same time. It is now the default voice model for Plus, Pro, Business and Enterprise users, with live video and screen sharing on iOS and Android; Free and Go users get GPT-Live-1.2 Quip.</p><p>The model also powers voice in Codex and calls with Dots, adds 15 new voices (41 total across 11 languages), and is available to developers in the OpenAI API with full-duplex video.</p>]]></description>
-    </item>
-<item>
-      <title>Google launches Gemini Helium, replacing Hydrogen as its fast model</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
-      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-18-gemini-helium</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png" alt=""/></p>
-<p>Google has launched <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium</a>, a new model built for speed, efficiency and high-volume tasks, replacing Gemini Hydrogen just over a month after its debut. It is rolling out today in the Gemini API, Google AI Studio, Antigravity, Gemini for business and the Gemini app, and to AI Pro and Ultra subscribers in Search AI Mode.</p><p>Google says Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens, with a 1 million-token context window at $1.50 per million input tokens and $7.50 per million output tokens.</p>]]></description>
     </item>
 </channel>
 </rss>
