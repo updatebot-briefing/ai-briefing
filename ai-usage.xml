@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 28 Dec 2026 21:20:12 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:17:49 GMT</lastBuildDate>
+    
     
     
     
@@ -46,6 +47,14 @@
     
     
     <item>
+<title>Claude Pro $59 API value per $1 vs Google AI Pro $26 and ChatGPT Plus $23, Priors data</title>
+<link>https://pivotnews.ai/five/claude-pro-returns-more-than-twice-the-api-value-of-rival</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-29-claude-pro-api-value</guid>
+<pubDate>Tue, 29 Dec 2026 05:07:01 GMT</pubDate>
+<enclosure url="https://media.pivotnews.ai/topics/five/2026-12-29/604006dc-30da-42e3-89ff-6b272d873714-og-1798520820822.png" type="image/png" length="0"/>
+<description><![CDATA[<img src="https://media.pivotnews.ai/topics/five/2026-12-29/604006dc-30da-42e3-89ff-6b272d873714-og-1798520820822.png" alt=""/><p>Priors tracking data charted by Adam Holter puts <a href="https://pivotnews.ai/five/claude-pro-returns-more-than-twice-the-api-value-of-rival">Claude Pro at $59 of Opus 5.5 API usage per $1</a> of its $20 fee when pushed to normal limits, versus $26 for Google AI Pro on Gemini 4 Neon and $23 for ChatGPT Plus on GPT-6.3 Astra (an early estimate). Monthly, that is about $1,180 versus $520 and $460.</p><p>At $100 the gap narrows: Claude Max $57 per $1, ChatGPT Pro 100 $52, Google still $26 until its $200 tier. Caveats: API dollars are not finished tasks, the multiplier needs near-cap use, and bundles like Google storage are not counted.</p>]]></description>
+    </item>
+<item>
 <title>ChatGPT Plus vs Claude Pro Dec 28: same $20/$100, different usage pools</title>
 <link>https://medium.com/@dkswogus9901/chatgpt-plus-vs-claude-pro-pricing-what-0-20-and-100-plans-actually-include-in-january-2027-64bc7ffa1151</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-28-chatgpt-plus-vs-claude-pro</guid>
