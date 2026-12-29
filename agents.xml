@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 21:19:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:15:29 GMT</lastBuildDate>
+<item>
+<title>Grok Bot holiday roundup: 27 updates, proactive tasks, Slack @Bot, 2x limits to Jan 4</title>
+<link>https://www.tao.media/grok-bot-rounds-up-27-updates-from-proactive-tasks-to-slack-collaboration/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-29-grok-bot-27-updates</guid>
+<pubDate>Tue, 29 Dec 2026 02:00:02 GMT</pubDate>
+<enclosure url="https://storage.ghost.io/c/78/0b/780ba906-b1a7-4bf0-873c-bdd5c32e5331/content/images/size/w1200/2026/12/grok-bot-27-updates-1228-hero.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://storage.ghost.io/c/78/0b/780ba906-b1a7-4bf0-873c-bdd5c32e5331/content/images/size/w1200/2026/12/grok-bot-27-updates-1228-hero.png" alt=""/></p>
+<p>SpaceXAI field engineer Kiara shared a “Merry Grokmas” roundup for the week of Dec 28 PT, gathering <a href="https://www.tao.media/grok-bot-rounds-up-27-updates-from-proactive-tasks-to-slack-collaboration/">27 Grok Bot updates and tips</a>: bots spot work across connected tools and ask before acting, apps connect from inside chat with @, and bots watch web pages for price drops or restocks.</p><p>Slack tagging @Bot brings in your own bot, desktop skill files persist with rollback, and Point and Chat stays on top. Individual plans keep doubled weekly usage limits through Jan 4, 2027, alongside iMessage, CarPlay, phone calls in the US, Canada and UK, and 150+ new connectors.</p>]]></description>
+</item>
 <item>
 <title>OpenClaw 2026.12.22: subagent recovery, Dec 31 plugin API deadline</title>
 <link>https://openclaw-hub.com/blog/release-v2026.12.22</link>
@@ -528,15 +537,6 @@
 <enclosure url="https://opengraph.githubassets.com/c42116476f5e70d8f0fedda38cc0bc2a5627163c722e81ec6bcd70504f75efb2/NousResearch/hermes-agent" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://opengraph.githubassets.com/c42116476f5e70d8f0fedda38cc0bc2a5627163c722e81ec6bcd70504f75efb2/NousResearch/hermes-agent" alt=""/></p>
 <p>Nous Research shipped Hermes Agent v1.0.3 on Dec 12, a patch rolling up about 372 merged PRs since v1.0.2 — 1,660 non-merge commits across 2,366 files — for desktop, Microsoft Store, CLI, Docker and Hermes Cloud, per the <a href="https://github.com/NousResearch/hermes-agent/releases">official release notes</a>.</p><p>In the window: Gemini Transcribe 1 speech-to-text, ElevenLabs Realtime and Grok live voice, GPT-Live on a ChatGPT sign-in, goals that re-check their blocker and resume themselves, and GPT-6.3 Astra in the OpenRouter and Nous Portal pickers. Windows Store users on v1.0.0–v1.0.2 need a manual gateway stop to update; full curated notes ship with v1.1.0.</p>]]></description>
-</item>
-<item>
-<title>Devin Bots can now run sessions on machines you own via outposts</title>
-<link>https://news.sulat.com/2026/12/12/devin-bots-outposts/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-12-devin-bots-outposts</guid>
-<pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
-<enclosure url="https://news.sulat.com/wp-content/uploads/2026/12/hero-devin-bots-outposts-glass-logo-machines.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://news.sulat.com/wp-content/uploads/2026/12/hero-devin-bots-outposts-glass-logo-machines.jpg" alt=""/></p>
-<p>Cognition said Dec 11 that Devin Bots can now control a machine you own — a laptop, GPU box or Modal container — once you ask a Bot to set up an outpost, <a href="https://news.sulat.com/2026/12/12/devin-bots-outposts/">Sulat reported Dec 12</a>. Outposts existed for regular Devin sessions; Bots getting them is the change.</p><p>Planning stays in Devin Cloud while commands, file edits and repo access run on your machine as an unprivileged user, dialing out over HTTPS with no inbound ports. Caution from the docs: anyone who can message a Bot can run commands without approval on any outpost it can use.</p>]]></description>
 </item>
 </channel>
 </rss>
