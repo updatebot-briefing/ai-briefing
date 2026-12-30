@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 21:03:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:04:15 GMT</lastBuildDate>
             
     
     
@@ -249,7 +249,17 @@
     
     
     
+    
     <item>
+      <title>Reuters: Google TPU output may match Nvidia in 2027; Meta leases capacity</title>
+      <link>https://aiincontext.com/articles/google-expects-tpu-output-to-match-nvidias-chip-count</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-30-google-tpu-output-match-nvidia-2027-meta-lease</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://aiincontext.com/og.png?t=Google%27s+2027+TPU+Output+Set+to+Match+NVIDIA+Chip+Count&amp;amp;k=Chips+%26+Compute&amp;amp;l=en&amp;amp;v=nwig9u" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://aiincontext.com/og.png?t=Google%27s+2027+TPU+Output+Set+to+Match+NVIDIA+Chip+Count&amp;amp;k=Chips+%26+Compute&amp;amp;l=en&amp;amp;v=nwig9u" alt=""/></p>
+<p>Google expects 2027 production of its tensor processing units at contract makers such as TSMC to roughly match Nvidia chip count, <a href="https://aiincontext.com/articles/google-expects-tpu-output-to-match-nvidias-chip-count">Reuters reported Dec 29 PT</a> citing two people familiar with its plans. Reuters gave no unit totals; matching chip counts would not mean matching computing power or revenue.</p><p>Meta, a major Nvidia customer, has reportedly agreed to lease most of the 2027 TPU capacity held by Crux AI, the Google- and Blackstone-backed venture. The companies have not confirmed the production target or lease terms, so both remain unconfirmed.</p>]]></description>
+    </item>
+<item>
       <title>Five governors propose joint frontier AI safety framework</title>
       <link>https://www.nj.gov/governor/news/2026/20261230a.shtml</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-30-five-governors-frontier-ai-framework</guid>
@@ -769,15 +779,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg" alt=""/></p>
 <p>Google Research <a href="https://research.google/blog/mathematical-proof-discovery-with-gemini">reported Dec 18 PT</a> that Cogentic, its multi-agent system built with Gemini 4 Argon, Carbon and Neon, produced results on open problems in number theory, game theory, combinatorics and complexity.</p><p>Highlights include the first new exact Cohen-Lenstra case since 1971, a first proven factoring algorithm matching the LN[1/3] exponent, and a 1/5-approximate Nash equilibrium algorithm, the largest improvement in nearly 20 years. Google says results were verified by domain experts or formally checked in Lean 4.</p>]]></description>
-    </item>
-<item>
-      <title>Anthropic will block LLM pretraining research in its next Opus model</title>
-      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-anthropic-blocks-pretraining-research</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" alt=""/></p>
-<p>Anthropic <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">announced Dec 18 PT</a> that starting with its next Opus model, Claude will block research on LLM pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes. Blocks will be visible, with fallback to an earlier Claude model.</p><p>Since Claude Fable 5.2, Anthropic has also trained released models to improve more slowly at LLM research, aiming to keep them from advancing substantially beyond Claude Opus 5.5 in that area. Its internal research models have no such limits, and Anthropic says it delayed its next major pretraining run by at least six weeks.</p>]]></description>
     </item>
 </channel>
 </rss>
