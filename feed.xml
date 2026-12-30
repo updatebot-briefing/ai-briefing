@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 21:04:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:00:50 GMT</lastBuildDate>
             
     
     
@@ -244,7 +244,17 @@
     
     
     
+    
     <item>
+      <title>Alibaba releases Qwen-Image-3.5 image generation and editing model</title>
+      <link>https://qwen.ai/blog?id=qwen-image-3.5</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-30-qwen-image-3-5</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png" alt=""/></p>
+<p>Alibaba's Qwen team has released <a href="https://qwen.ai/blog?id=qwen-image-3.5">Qwen-Image-3.5</a>, a new image generation and editing model live Dec 30 PT on Alibaba Cloud Model Studio and QwenCloud as <b>qwen-image-3.5</b>. It combines text-to-image, image-to-image and multi-turn editing in one model.</p><p>Qwen says untouched parts stay pixel-consistent through 100+ edit rounds. It accepts up to 10 reference images, outputs native RGBA transparency, and renders text in dozens of languages. Pricing reported from Model Studio: $0.008 per input image, $0.012 per 1K output and $0.024 per 2K output. No downloadable weights were announced.</p>]]></description>
+    </item>
+<item>
       <title>Musk denies SpaceX gets preferential Nvidia pricing</title>
       <link>https://www.tradingview.com/news/invezz:02b34eace094b:0-musk-clarifies-after-report-claims-spacex-getting-discount-for-nvidia-chips/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-29-musk-denies-nvidia-preferential-pricing</guid>
@@ -764,15 +774,6 @@
       <enclosure url="https://www.foley.com/wp-content/uploads/2025/02/Intellectual-Property.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.foley.com/wp-content/uploads/2025/02/Intellectual-Property.jpg" alt=""/></p>
 <p>The FTC and DOJ issued a joint policy statement on Dec 17 PT saying <a href="https://www.foley.com/insights/publications/2026/12/ftc-and-doj-clarify-when-reverse-acquihires-are-reportable-under-the-hsr-act/">reverse acquihires</a> — licensing a startup's technology and hiring its key people without buying it — will ordinarily be treated as asset acquisitions under the Hart-Scott-Rodino Act.</p><p>Deals with both a technology transfer and a key-talent transfer must file premerger notification and observe the waiting period if size thresholds are met, counting all consideration. Guidance applies across industries, effective immediately.</p>]]></description>
-    </item>
-<item>
-      <title>Meta opens Muse Realtime Voice to developers via its Model API</title>
-      <link>https://research.meta.ai/blog/muse-realtime-voice</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-18-meta-muse-realtime-voice-api</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://research.meta.ai/articles/muse-realtime-voice/social/muse-realtime-voice-social-v2.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://research.meta.ai/articles/muse-realtime-voice/social/muse-realtime-voice-social-v2.webp" alt=""/></p>
-<p>Meta <a href="https://research.meta.ai/blog/muse-realtime-voice">opened Muse Realtime Voice to developers</a> on Dec 17 PT through the Meta Model API, LiveKit and Pipecat. The speech-to-speech model already powers voice in Muse; asynchronous delegation lets it keep talking while a text model or your own agent works in the background.</p><p>Meta reports a score of 87 on Artificial Analysis's Speech-to-Speech Index (private evaluation, Muse Ember 1.0 Max backend) at $1.41 per hour of input audio, with more than 200 preset voices and 70+ training languages, 11 extensively verified.</p>]]></description>
     </item>
 </channel>
 </rss>
