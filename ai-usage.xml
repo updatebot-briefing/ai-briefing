@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 29 Dec 2026 21:17:49 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:19:49 GMT</lastBuildDate>
+    
     
     
     
@@ -47,6 +48,14 @@
     
     
     <item>
+<title>Tokemon logs: Claude Pro 65x API value vs Google AI Pro 25x and ChatGPT Plus 24x at $20</title>
+<link>https://carteakey.dev/blog/agents/ai-subscription-api-forensics/</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-30-tokemon-20-plans</guid>
+<pubDate>Tue, 29 Dec 2026 20:00:00 GMT</pubDate>
+<enclosure url="https://img.carteakey.dev/carteakey/posts/ai-subscription-api-forensics/tokemon-available-now.webp" type="image/webp" length="0"/>
+<description><![CDATA[<img src="https://img.carteakey.dev/carteakey/posts/ai-subscription-api-forensics/tokemon-available-now.webp" alt=""/><p>An independent check from one user's own Tokemon usage logs, corrected Dec 29, puts a maxed Claude Pro plan at about 65x its $20 fee in API value (about $1,310 a month), versus 25x for Google AI Pro (about $490) and 24x for ChatGPT Plus on GPT-6.3 Astra (about $475), <a href="https://carteakey.dev/blog/agents/ai-subscription-api-forensics/">Carteakey reports</a>. Google AI Ultra 5x at $99.99 came in at 23x.</p><p>Caveats are explicit: samples are two or three full weekly windows, Claude's true range is 32x-75x, the 65x excludes the holiday half-count promotion (roughly 95x-115x while it lasts to Jan 3), and Opus versus Astra API prices make it not like-for-like. It broadly matches the Priors figures reported yesterday.</p>]]></description>
+    </item>
+<item>
 <title>Claude Pro $59 API value per $1 vs Google AI Pro $26 and ChatGPT Plus $23, Priors data</title>
 <link>https://pivotnews.ai/five/claude-pro-returns-more-than-twice-the-api-value-of-rival</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-29-claude-pro-api-value</guid>
