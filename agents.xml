@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 21:16:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:17:02 GMT</lastBuildDate>
+<item>
+<title>Five Hermes security advisories published overnight, all already patched, none hits v1.1.2</title>
+<link>https://raziel.news/en/2026/12/five-holes-in-thirty-six-minutes-the-night-of-the-hermes-advisories/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-30-hermes-advisories</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+<enclosure url="https://raziel.news/images/og/v4/en/2026-12-30-hermes-advisory-dashboard.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://raziel.news/images/og/v4/en/2026-12-30-hermes-advisory-dashboard.png" alt=""/></p>
+<p>GitHub published five hermes-agent security advisories between 3:46 and 4:23 PM PT Dec 29, <a href="https://raziel.news/en/2026/12/five-holes-in-thirty-six-minutes-the-night-of-the-hermes-advisories/">Raziel.news reports</a>. The worst, GHSA-hg2m-hp4w-q3cf (8.8, CVE-2026-153027), let a crafted dashboard chat link write into the active terminal and launch a shell command with one click, in versions 0.18.0 to 0.23.3.</p><p>All five are already closed, patched between 0.23.4 and 1.1.0, and none affects current stable v1.1.2. The others cover a Kanban workspace bootstrap file, session recovery, and two plugin-isolation escapes. If you run an older Hermes, updating is the fix.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot 1.17.0 reportedly rolling out on desktop, hidden Mad Max teammate (unconfirmed)</title>
 <link>https://botworksjapan.com/en/rumors/grok-bot-1-17-0-rollout-report</link>
@@ -530,15 +539,6 @@
 <enclosure url="https://aiaulis.com/assets/jako/0b10bb79aa4408af.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://aiaulis.com/assets/jako/0b10bb79aa4408af.png" alt=""/></p>
 <p>Hermes Agent v1.0.4 can pass video and audio to GPT-6.3 Astra, Nous Research's Teknium wrote on X on Dec 14; the model interprets sound effects and movement, <a href="https://aiaulis.com/en/juttu/nous-research-s-hermes-agent-now-passes-video-and-audio-to-gpt-6-3-08b62cc2a388/">AI Aulis reported Dec 15</a>. The quality claim is the company's own and the v1.0.4 notes do not mention the feature.</p><p>Video is sampled into frames with FFmpeg and its audio sent separately on the Codex Responses route. Separately, the Dec 15 canary adds Icarus, a Hermes Labs companion for Desktop, per the <a href="https://github.com/NousResearch/hermes-agent/releases">official releases</a>.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot 1.11.3: Bots build and publish web apps, Outlook routines, X Premium computer</title>
-<link>https://grok.com/product/bot/changelog</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-15-grok-bot-1-11-3</guid>
-<pubDate>Mon, 14 Dec 2026 21:02:00 GMT</pubDate>
-<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=0344f66a232b54abb2276351c1c2865fd4667ec1" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=0344f66a232b54abb2276351c1c2865fd4667ec1" alt=""/></p>
-<p>SpaceXAI shipped Grok Bot 1.11.3 on Dec 14. Bots can build and publish web apps from chat, with a Publish card, an App secrets card and an Apps section in the Library, per the <a href="https://grok.com/product/bot/changelog">official changelog</a>.</p><p>Routines can now start as soon as new mail reaches a connected Outlook account, OneNote connects for reading and writing notebooks, and a personal Bot can keep its own skills without a team.</p><p>People on X Premium now get a Bot computer and routines with a weekly allowance, upgrading to SuperGrok when they reach it.</p>]]></description>
 </item>
 </channel>
 </rss>
