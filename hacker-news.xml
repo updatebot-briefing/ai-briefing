@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 21:18:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:20:30 GMT</lastBuildDate>
+    
     
     
     
@@ -55,6 +56,13 @@
     
     
     <item>
+      <title>Hacker News top 10 — Wed, Dec 30</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 21:10:10 GMT</pubDate>
+      <description><![CDATA[<p>The top 10 stories on the Hacker News front page on Wednesday, Dec 30, 2026, in front-page order.</p><ol><li><p><strong><a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html">RSS is the best social media network/platform/protocol</a></strong> · chrs.wales</p><p>Case for RSS as an open social media platform</p><p><a href="https://news.ycombinator.com/item?id=51123718">119 points · 34 comments</a></p></li><li><p><strong><a href="https://ladybird.org/posts/windows-alpha/">Ladybird is now available for Windows</a></strong> · ladybird.org</p><p>Ladybird browser now available for Windows (alpha)</p><p><a href="https://news.ycombinator.com/item?id=51120999">663 points · 310 comments</a></p></li><li><p><strong><a href="https://www.jonathanlhuang.com/llms/">How LLMs work, an intuitive and visual guide</a></strong> · jonathanlhuang.com</p><p>Intuitive, visual guide to how LLMs work</p><p><a href="https://news.ycombinator.com/item?id=51120884">466 points · 93 comments</a></p></li><li><p><strong><a href="https://news.ycombinator.com/item?id=51090202">Ask HN: Is requiring Full Disk Access for a coding test normal now?</a></strong></p><p>Ask HN: Is Full Disk Access for a coding test normal?</p><p><a href="https://news.ycombinator.com/item?id=51090202">1030 points · 697 comments</a></p></li><li><p><strong><a href="https://github.com/xraymemory/shrooms.md">Shrooms.md – recreational drugs for your agent</a></strong> · github.com</p><p>Shrooms.md: recreational drugs for your AI agent</p><p><a href="https://news.ycombinator.com/item?id=51120843">248 points · 76 comments</a></p></li><li><p><strong><a href="https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/">Hollowing out the entirety of society and economy</a></strong> · hidde.blog</p><p>Hollowing out the entirety of society and economy</p><p><a href="https://news.ycombinator.com/item?id=51121966">87 points · 27 comments</a></p></li><li><p><strong><a href="https://chuck.is/usb-c/">Down the USB-C rabbit hole</a></strong> · chuck.is</p><p>Down the USB-C rabbit hole</p><p><a href="https://news.ycombinator.com/item?id=51121362">221 points · 125 comments</a></p></li><li><p><strong><a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html">SpaceX covertly used Anthropic AI to train Grok</a></strong> · nytimes.com</p><p>NYT: SpaceX covertly used Anthropic AI to train Grok</p><p><a href="https://news.ycombinator.com/item?id=51121955">315 points · 208 comments</a></p></li><li><p><strong><a href="https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/">My Dinner with Rasputin (1924)</a></strong> · longreads.com</p><p>My Dinner with Rasputin (1924) longread</p><p><a href="https://news.ycombinator.com/item?id=51122861">26 points · 3 comments</a></p></li><li><p><strong><a href="https://yalereview.org/article/yiyun-li-past-imperfect">Past Imperfect: The art of telling the full story</a></strong> · yalereview.org</p><p>Past Imperfect: the art of telling the full story</p><p><a href="https://news.ycombinator.com/item?id=51122943">19 points · 4 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Tue, Dec 29</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-29</guid>
