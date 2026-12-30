@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 21:17:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:18:44 GMT</lastBuildDate>
+<item>
+<title>Kakao Hearts personal agent enters closed beta inside KakaoTalk, confirms before sending or paying</title>
+<link>https://aiseeker.dev/en/agents/kakao-hearts-kakaotalk-agent-closed-beta/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-30-kakao-hearts-beta</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+<enclosure url="https://aiseeker.dev/og/en/kakao-hearts-kakaotalk-agent-closed-beta.png" type="image/png" length="0"/>
+<description><![CDATA[<p><img src="https://aiseeker.dev/og/en/kakao-hearts-kakaotalk-agent-closed-beta.png" alt=""/></p>
+<p>Kakao began a closed beta of Hearts, its personal agent inside KakaoTalk, on Dec 29 Korea time, <a href="https://aiseeker.dev/en/agents/kakao-hearts-kakaotalk-agent-closed-beta/">AI Seeker reports</a>. Selected testers are admitted in stages via the Kanana Tips channel; pre-registering does not guarantee a place. Hearts is the renamed Kanana Space shown in October, summoned by a two-finger swipe or a fixed button.</p><p>It summarises unread chats, drafts and sends replies, searches old conversations, manages schedules, recommends gifts and arranges KakaoPay transfers. Sending a message, marking chats read, VoiceTalk calls and money transfers all need user confirmation. No price or firm launch date; reports point to the first half of 2027.</p>]]></description>
+</item>
 <item>
 <title>Hermes Agent Dec 30 canary: pick a project from the new-chat composer, Matrix E2EE fallback</title>
 <link>https://github.com/nousresearch/hermes-agent/releases</link>
@@ -532,13 +541,6 @@
 <enclosure url="https://chipdispatch.com/media/81/817d365e64efd157.1280.webp" type="image/webp" length="0"/>
 <description><![CDATA[<p><img src="https://chipdispatch.com/media/81/817d365e64efd157.1280.webp" alt=""/></p>
 <p>Florida Attorney General James Uthmeier subpoenaed Meta on Dec 14 over Muse, citing reports of unauthorized access to private messages and disclosure of personal information, Chip Dispatch reported Dec 15</a>. No copy, document list or deadline was published; a subpoena is not a finding of wrongdoing.</p><p>Florida joins a Montana-led multistate probe into contacts, minors and age verification. Meta said safety is a priority, citing employee testing, agentic red teaming and a private bug bounty.</p>]]></description>
-</item>
-<item>
-<title>UK CMA orders Meta to let rival AI agents back on WhatsApp</title>
-<link>https://www.techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-15-muse-cma-whatsapp-order</guid>
-<pubDate>Mon, 14 Dec 2026 17:30:00 GMT</pubDate>
-<description><![CDATA[<p>Britain's Competition and Markets Authority issued interim directions on Dec 14 requiring Meta to let third-party general-purpose AI assistants and agents message UK (+44) WhatsApp users on terms no less favourable than other businesses had on Dec 8, <a href="https://www.techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea/">TechRepublic reported</a>.</p><p>Meta has five working days to rewrite its WhatsApp Business Platform terms, must not enforce the restriction meanwhile, and must report compliance within 15 working days. It is a safeguard, not a finding that Meta broke the law.</p><p>The probe, opened Dec 9, examines restricting rivals while promoting Meta's own Muse, launched in the UK Nov 23.</p>]]></description>
 </item>
 </channel>
 </rss>
