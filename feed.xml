@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 21:04:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:05:04 GMT</lastBuildDate>
             
     
     
@@ -250,7 +250,17 @@
     
     
     
+    
     <item>
+      <title>Meta AI chief Alexandr Wang apologizes after leaked recording</title>
+      <link>https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk?cid=external-feeds_iluminar_meta</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-30-meta-alexandr-wang-apology-leaked-recording</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/alexandr-wang-meta-ai-chief-apology-leaked-audio.jpg?ve=1&amp;amp;tl=1" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/alexandr-wang-meta-ai-chief-apology-leaked-audio.jpg?ve=1&amp;amp;tl=1" alt=""/></p>
+<p>Meta chief AI officer Alexandr Wang apologized Dec 29 PT after the New York Times reported a leaked 45-minute recording from a private summer founders retreat in which he disparaged human intelligence and predicted AI will beat people at building businesses, <a href="https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk?cid=external-feeds_iluminar_meta">CNN reported</a>.</p><p>Wang called his language totally dumb and wrong, but said he was asked to explore provocative scenarios and the excerpts were taken out of context. Host Greenoaks backed that account and said the off-record session was recorded without permission.</p>]]></description>
+    </item>
+<item>
       <title>Reuters: Google TPU output may match Nvidia in 2027; Meta leases capacity</title>
       <link>https://aiincontext.com/articles/google-expects-tpu-output-to-match-nvidias-chip-count</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-30-google-tpu-output-match-nvidia-2027-meta-lease</guid>
@@ -770,15 +780,6 @@
       <enclosure url="https://gizmodo.com/app/uploads/2026/10/Google-DeepMind-1200x675.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://gizmodo.com/app/uploads/2026/10/Google-DeepMind-1200x675.jpg" alt=""/></p>
 <p>Neel Nanda, who led Google DeepMind's interpretability team for three years, resigned Dec 18 PT and warned frontier labs risk causing “some AI Chernobyl” — a dramatic incident that turns public and regulatory opinion sharply against them, Gizmodo reported</a> citing The Guardian and AP.</p><p>Nanda said he is not a whistleblower exposing secret harm at Google, but that the industry is moving too fast for safety and interpretability to keep up. He is joining METR, the AI risk-evaluation nonprofit; Google declined to comment.</p>]]></description>
-    </item>
-<item>
-      <title>Google's Cogentic reports proofs across eight open math problems</title>
-      <link>https://research.google/blog/mathematical-proof-discovery-with-gemini</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-google-cogentic-math-proofs</guid>
-      <pubDate>Fri, 18 Dec 2026 19:40:00 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg" alt=""/></p>
-<p>Google Research <a href="https://research.google/blog/mathematical-proof-discovery-with-gemini">reported Dec 18 PT</a> that Cogentic, its multi-agent system built with Gemini 4 Argon, Carbon and Neon, produced results on open problems in number theory, game theory, combinatorics and complexity.</p><p>Highlights include the first new exact Cohen-Lenstra case since 1971, a first proven factoring algorithm matching the LN[1/3] exponent, and a 1/5-approximate Nash equilibrium algorithm, the largest improvement in nearly 20 years. Google says results were verified by domain experts or formally checked in Lean 4.</p>]]></description>
     </item>
 </channel>
 </rss>
