@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 21:15:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:16:12 GMT</lastBuildDate>
+<item>
+<title>Grok Bot 1.17.0 reportedly rolling out on desktop, hidden Mad Max teammate (unconfirmed)</title>
+<link>https://botworksjapan.com/en/rumors/grok-bot-1-17-0-rollout-report</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-30-grok-bot-1-17-0-rumor</guid>
+<pubDate>Wed, 30 Dec 2026 03:06:00 GMT</pubDate>
+<enclosure url="https://botworksjapan.com/og/en-rumors-grok-bot-1-17-0-rollout-report.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://botworksjapan.com/og/en-rumors-grok-bot-1-17-0-rollout-report.jpg" alt=""/></p>
+<p>Unconfirmed: X posts on Dec 29-30 PT say Grok Bot 1.17.0 for desktop is rolling out, and <a href="https://botworksjapan.com/en/rumors/grok-bot-1-17-0-rollout-report/">BotWorks Japan notes it is not on the official changelog</a> as of 9:35 AM PT Dec 30; the newest listed desktop release is still 1.14.0 from Dec 20. A separate leak claims Grok 4.8 now appears in Grok Bot's model list, also unconfirmed.</p><p>Unofficial app analysis lists 15 changes, led by a hidden “New teammate (Mad Max)” option said to be off by default, team bots only, and capped, with its purpose unknown. The rest are under-the-hood items like Sheets batch writes, keyed-hash Contacts sync in testing, and browser-tab access prompts during calls.</p>]]></description>
+</item>
 <item>
 <title>Muse download share doubles to 8% of five AI assistants, Similarweb via Stock Market Nerd</title>
 <link>https://www.tao.media/meta-muse-doubles-download-share-to-8-percent-among-five-ai-assistants/</link>
@@ -530,15 +539,6 @@
 <enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=0344f66a232b54abb2276351c1c2865fd4667ec1" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=0344f66a232b54abb2276351c1c2865fd4667ec1" alt=""/></p>
 <p>SpaceXAI shipped Grok Bot 1.11.3 on Dec 14. Bots can build and publish web apps from chat, with a Publish card, an App secrets card and an Apps section in the Library, per the <a href="https://grok.com/product/bot/changelog">official changelog</a>.</p><p>Routines can now start as soon as new mail reaches a connected Outlook account, OneNote connects for reading and writing notebooks, and a personal Bot can keep its own skills without a team.</p><p>People on X Premium now get a Bot computer and routines with a weekly allowance, upgrading to SuperGrok when they reach it.</p>]]></description>
-</item>
-<item>
-<title>Google launches free Gemini agent: one proactive thread, background errands in isolated VMs</title>
-<link>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-15-google-gemini-agent</guid>
-<pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png" alt=""/></p>
-<p>Google introduced the new Gemini agent on Dec 14, rolling out free in the US, Canada, Australia and South Korea across Android, iOS, web, macOS and Windows, <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">Google announced</a>. More countries follow early next year.</p><p>Quick questions, plans and background errands live in one continuous conversation in a new Agent tab, with a morning rundown and nudges only when something matters. Background web work runs in hardware-isolated virtual machines; sending messages or buying needs voice or one-tap approval.</p><p>Gemini Live also gained agentic hand-offs globally in 70+ languages, powered by Gemini 4 Live.</p>]]></description>
 </item>
 </channel>
 </rss>
