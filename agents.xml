@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 21:17:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:15:18 GMT</lastBuildDate>
+<item>
+<title>Muse download share doubles to 8% of five AI assistants, Similarweb via Stock Market Nerd</title>
+<link>https://www.tao.media/meta-muse-doubles-download-share-to-8-percent-among-five-ai-assistants/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-30-muse-download-share</guid>
+<pubDate>Wed, 30 Dec 2026 19:36:58 GMT</pubDate>
+<enclosure url="https://storage.ghost.io/c/78/0b/780ba906-b1a7-4bf0-873c-bdd5c32e5331/content/images/2026/12/meta-muse-download-share-1230-01-five-assistants.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://storage.ghost.io/c/78/0b/780ba906-b1a7-4bf0-873c-bdd5c32e5331/content/images/2026/12/meta-muse-download-share-1230-01-five-assistants.jpg" alt=""/></p>
+<p>Meta Muse took 8% of worldwide iPhone and Android downloads across ChatGPT, Gemini, Claude, Grok and Muse in the four weeks ending Dec 27, double its 4% share a month earlier, <a href="https://www.tao.media/meta-muse-doubles-download-share-to-8-percent-among-five-ai-assistants/">Tao Media reports Dec 30 PT</a> from a Stock Market Nerd chart using Similarweb data. That is share of new installs in the window, not of installed users.</p><p>The climb followed December launches in Brazil, the EU and India; Citi/Sensor Tower estimates put about 70% of new downloads since Nov 1 outside North America, with December daily users averaging 9.17 million. These are third-party estimates, not Meta figures.</p>]]></description>
+</item>
 <item>
 <title>Five personal agents priced Dec 29: Muse and Gemini free, Duet and Dots $20, Grok Bot $30</title>
 <link>https://claude-reset.org/en/blog/five-ai-agents-two-free-muse-and-gemini-start-at-0-duet-and-dots-at-20-grok-bot-at-30/</link>
@@ -530,13 +539,6 @@
 <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png" alt=""/></p>
 <p>Google introduced the new Gemini agent on Dec 14, rolling out free in the US, Canada, Australia and South Korea across Android, iOS, web, macOS and Windows, <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">Google announced</a>. More countries follow early next year.</p><p>Quick questions, plans and background errands live in one continuous conversation in a new Agent tab, with a morning rundown and nudges only when something matters. Background web work runs in hardware-isolated virtual machines; sending messages or buying needs voice or one-tap approval.</p><p>Gemini Live also gained agentic hand-offs globally in 70+ languages, powered by Gemini 4 Live.</p>]]></description>
-</item>
-<item>
-<title>Meta launches Muse app for Windows through the Microsoft Store</title>
-<link>https://www.neowin.net/news/meta-brings-its-popular-muse-personal-ai-agent-to-windows/</link>
-<guid isPermaLink="false">updatebot-muse-breaking-2026-12-15-muse-windows-app</guid>
-<pubDate>Tue, 15 Dec 2026 17:22:00 GMT</pubDate>
-<description><![CDATA[<p>Meta released the official Muse app for Windows on December 15, 2026 through the Microsoft Store, announced by Meta AI chief Alexandr Wang. It runs on Windows 10 version 19041.0 or higher and Windows 11, in countries where Muse is already available, per <a href="https://www.neowin.net/news/meta-brings-its-popular-muse-personal-ai-agent-to-windows/">Neowin</a>.</p><p>Muse still executes tasks inside its Secure VM cloud computer, so work continues after the app closes or the PC shuts down. Note the Store downloads a small installer you must launch manually to finish setup.</p>]]></description>
 </item>
 </channel>
 </rss>
