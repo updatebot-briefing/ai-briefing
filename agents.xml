@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 21:17:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:17:52 GMT</lastBuildDate>
+<item>
+<title>Hermes Agent Dec 30 canary: pick a project from the new-chat composer, Matrix E2EE fallback</title>
+<link>https://github.com/nousresearch/hermes-agent/releases</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-30-hermes-canary-dec30</guid>
+<pubDate>Wed, 30 Dec 2026 06:47:14 GMT</pubDate>
+<enclosure url="https://opengraph.githubassets.com/1efb2a33a4c26ef17ce79f8a1fcdd8e9b2efe526ffd1ed644dd6a7be0f55c3ef/NousResearch/hermes-agent" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://opengraph.githubassets.com/1efb2a33a4c26ef17ce79f8a1fcdd8e9b2efe526ffd1ed644dd6a7be0f55c3ef/NousResearch/hermes-agent" alt=""/></p>
+<p>Nous Research published the <a href="https://github.com/nousresearch/hermes-agent/releases">Hermes Agent canary.20261230T064714Z-v1.1.2</a> pre-release on Dec 29 PT (Dec 30 UTC). Desktop new chats can choose, create or open a project right from the composer, with fixes so a pick in another window does not change this window's draft and a send waits for the project just picked.</p><p>Also in: GPT models work through many similar files faster, a Matrix end-to-end-encryption backend option with a fail-closed libolm fallback, F11 fullscreen on Windows and Linux, and subagent stop-reason and missed-steer reporting fixes. Desktop smoke tests passed on macOS and Windows.</p>]]></description>
+</item>
 <item>
 <title>Five Hermes security advisories published overnight, all already patched, none hits v1.1.2</title>
 <link>https://raziel.news/en/2026/12/five-holes-in-thirty-six-minutes-the-night-of-the-hermes-advisories/</link>
@@ -530,15 +539,6 @@
 <guid isPermaLink="false">updatebot-muse-agents-2026-12-15-muse-cma-whatsapp-order</guid>
 <pubDate>Mon, 14 Dec 2026 17:30:00 GMT</pubDate>
 <description><![CDATA[<p>Britain's Competition and Markets Authority issued interim directions on Dec 14 requiring Meta to let third-party general-purpose AI assistants and agents message UK (+44) WhatsApp users on terms no less favourable than other businesses had on Dec 8, <a href="https://www.techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea/">TechRepublic reported</a>.</p><p>Meta has five working days to rewrite its WhatsApp Business Platform terms, must not enforce the restriction meanwhile, and must report compliance within 15 working days. It is a safeguard, not a finding that Meta broke the law.</p><p>The probe, opened Dec 9, examines restricting rivals while promoting Meta's own Muse, launched in the UK Nov 23.</p>]]></description>
-</item>
-<item>
-<title>Hermes Agent passes video and audio to GPT-6.3 Astra; canary adds Icarus</title>
-<link>https://aiaulis.com/en/juttu/nous-research-s-hermes-agent-now-passes-video-and-audio-to-gpt-6-3-08b62cc2a388/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-15-hermes-video-audio-icarus</guid>
-<pubDate>Tue, 15 Dec 2026 05:04:12 GMT</pubDate>
-<enclosure url="https://aiaulis.com/assets/jako/0b10bb79aa4408af.png" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://aiaulis.com/assets/jako/0b10bb79aa4408af.png" alt=""/></p>
-<p>Hermes Agent v1.0.4 can pass video and audio to GPT-6.3 Astra, Nous Research's Teknium wrote on X on Dec 14; the model interprets sound effects and movement, <a href="https://aiaulis.com/en/juttu/nous-research-s-hermes-agent-now-passes-video-and-audio-to-gpt-6-3-08b62cc2a388/">AI Aulis reported Dec 15</a>. The quality claim is the company's own and the v1.0.4 notes do not mention the feature.</p><p>Video is sampled into frames with FFmpeg and its audio sent separately on the Codex Responses route. Separately, the Dec 15 canary adds Icarus, a Hermes Labs companion for Desktop, per the <a href="https://github.com/NousResearch/hermes-agent/releases">official releases</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
