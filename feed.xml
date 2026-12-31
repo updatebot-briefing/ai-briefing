@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 21:01:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:01:40 GMT</lastBuildDate>
             
     
     
@@ -255,7 +255,15 @@
     
     
     
+    
     <item>
+      <title>DeepSeek open-weight model tops CyberWarBench with 23-cent break-in</title>
+      <link>https://aitechnews.digital/story/deepseek-s-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in-c1780a4d7bab/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-31-deepseek-cyberwarbench-23-cent-break-in</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[<p>DeepSeek-V4.1-Flash-1214, an MIT-licensed open-weight model released Dec 14 PT, topped CyberWarBench attack scores at 33.43 of 100, ahead of Qwen4 Max at 28.22, <a href="https://aitechnews.digital/story/deepseek-s-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in-c1780a4d7bab/">TechRadar coverage reported Dec 30 PT</a>. One run crossed a simulated company network to its deployment server for 23 cents in about 24 minutes; three of five attempts succeeded.</p><p>Thirteen frontier models, including OpenAI and Anthropic models, refused to attack, and the small Linux-only test networks had planted flaws. Results are from Thoughtful Lab and have not been independently verified.</p>]]></description>
+    </item>
+<item>
       <title>Anthropic foiled hacking attempts around time of Google Gemini breach</title>
       <link>https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-31-anthropic-foils-hacking-attempts-gemini-breach</guid>
@@ -773,15 +781,6 @@
       <enclosure url="https://launchkudos.com/media/375dbe72fbd2e6b97587.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://launchkudos.com/media/375dbe72fbd2e6b97587.webp" alt=""/></p>
 <p>Anthropic's plan to block LLM pretraining research in its next Opus model drew a <a href="https://launchkudos.com/news/anthropic-research-block-backlash-declaude-aftermath">#declaude backlash Dec 19-20 PT</a>, with Yann LeCun posting 'Time to declaude' and Hugging Face's Clem Delangue, Epic's Tim Sweeney and Nvidia's AI account criticizing the internal-models exemption as anti-competitive.</p><p>One count of 374 comments found 291 against and 8 for; a 'MIT + No Claude' licence passed 3,000 GitHub stars in under a day. No verified cancellation total exists, and Anthropic had not changed its announcement as of early Dec 20 PT.</p>]]></description>
-    </item>
-<item>
-      <title>Sworn declarations allege OpenAI and Anthropic bent safety rules to ship</title>
-      <link>https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-20-npr-sworn-declarations-safety</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png" alt=""/></p>
-<p><a href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety">NPR reported Dec 19 PT</a> on 16 sworn declarations from former OpenAI and Anthropic staff filed in the four-state attorneys-general suit. Mrinank Sharma alleges Anthropic narrowed its Opus 4 weight-security standard about eight days before release, dropping sophisticated-insider protections.</p><p>Former OpenAI researcher Tomek Korbak alleges safety staff were asked to retroactively justify launches and frame misalignment evidence more positively. These are plaintiffs' allegations, not court findings; Anthropic disputes them and OpenAI did not answer NPR's questions. Responses to the injunction request are due Dec 30 PT.</p>]]></description>
     </item>
 </channel>
 </rss>
