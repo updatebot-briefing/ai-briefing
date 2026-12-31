@@ -13,7 +13,7 @@
 <link>https://ai.lounge.ai/p/launch-aeon-a-free-ai-workspace-that-runs-on-your-own-dec-31-2026</link>
 <guid isPermaLink="false">updatebot-muse-agents-2026-12-31-aeon-local-agent</guid>
 <pubDate>Thu, 31 Dec 2026 07:19:03 GMT</pubDate>
-<description><![CDATA[<p>AEON, a free AI workspace that runs on your own computer, launched Dec 31, its solo Los Angeles developer Cris says in the launch post</a>. It offers agents with memory, a plain-English terminal, and a Second Brain that answers from your own files and shows its sources.</p><p>It runs a local model or your own cloud key; a Local only mode keeps every model call on the machine, per the maker (unconfirmed by independent testing). The core is free, optional add-on blocks are one-time priced, it has run on Windows, macOS and Linux, and Node.js is required.</p>]]></description>
+<description><![CDATA[<p>AEON, a free AI workspace that runs on your own computer, launched Dec 31, its solo Los Angeles developer Cris says in the <a href="https://ai.lounge.ai/p/launch-aeon-a-free-ai-workspace-that-runs-on-your-own-dec-31-2026">launch post</a>. It offers agents with memory, a plain-English terminal, and a Second Brain that answers from your own files and shows its sources.</p><p>It runs a local model or your own cloud key; a Local only mode keeps every model call on the machine, per the maker (unconfirmed by independent testing). The core is free, optional add-on blocks are one-time priced, it has run on Windows, macOS and Linux, and Node.js is required.</p>]]></description>
 </item>
 <item>
 <title>German consumer group formally warns Meta over Muse terms: consent, fees, age checks</title>
@@ -22,7 +22,7 @@
 <pubDate>Thu, 31 Dec 2026 06:35:00 GMT</pubDate>
 <enclosure url="https://softwaredevelopment.hu/articles/meta-muse-terms-germany/share.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://softwaredevelopment.hu/articles/meta-muse-terms-germany/share.jpg" alt=""/></p>
-<p>The Lower Saxony consumer advice center sent Meta Platforms Ireland a formal warning over Muse’s terms, announced Dec 28 and reported Dec 31</a>. It lists six problems, led by third-party consent: users must ensure everyone whose data Muse may process, such as email senders, has agreed.</p><p>Also flagged: fees Meta may introduce at any time, age estimation without stated method, broad rights over user content, Meta’s discretion to monitor or interrupt the agent, and a missing German legal notice on muse.ai. No court has ruled, no deadline was given, and no Meta response was found as of Dec 30.</p>]]></description>
+<p>The Lower Saxony consumer advice center sent Meta Platforms Ireland a formal warning over Muse’s terms, announced Dec 28 and <a href="https://softwaredevelopment.hu/articles/meta-muse-terms-germany/">reported Dec 31</a>. It lists six problems, led by third-party consent: users must ensure everyone whose data Muse may process, such as email senders, has agreed.</p><p>Also flagged: fees Meta may introduce at any time, age estimation without stated method, broad rights over user content, Meta’s discretion to monitor or interrupt the agent, and a missing German legal notice on muse.ai. No court has ruled, no deadline was given, and no Meta response was found as of Dec 30.</p>]]></description>
 </item>
 <item>
 <title>Hermes Agent Dec 31 canary: short chats save memory facts, Ask Hermes on stuck errors</title>
@@ -31,7 +31,7 @@
 <pubDate>Thu, 31 Dec 2026 06:47:42 GMT</pubDate>
 <enclosure url="https://opengraph.githubassets.com/5344b86278194d2d9cd5c6e179992e3c9c5677f69b5894eacdc81e5c931914f5/NousResearch/hermes-agent" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://opengraph.githubassets.com/5344b86278194d2d9cd5c6e179992e3c9c5677f69b5894eacdc81e5c931914f5/NousResearch/hermes-agent" alt=""/></p>
-<p>Nous Research published the Hermes Agent canary.20261231T064742Z-v1.1.2</a> pre-release on Dec 30 PT (Dec 31 UTC). A short chat can now save a plain fact to memory, with guards: no facts when MEMORY.md is off, and skip-plugin, custom-prompt and compacted chats are respected.</p><p>Desktop adds Ask Hermes on errors with no fix button, search inside Library text files on request, sign-in popups and new tabs in the in-app Browser, and keeping the file editor open after save. Desktop smoke tests passed on macOS and Windows.</p>]]></description>
+<p>Nous Research published the <a href="https://github.com/nousresearch/hermes-agent/releases">Hermes Agent canary.20261231T064742Z-v1.1.2</a> pre-release on Dec 30 PT (Dec 31 UTC). A short chat can now save a plain fact to memory, with guards: no facts when MEMORY.md is off, and skip-plugin, custom-prompt and compacted chats are respected.</p><p>Desktop adds Ask Hermes on errors with no fix button, search inside Library text files on request, sign-in popups and new tabs in the in-app Browser, and keeping the file editor open after save. Desktop smoke tests passed on macOS and Windows.</p>]]></description>
 </item>
 <item>
 <title>Grok Bot merchant portal opens: claim your site, add a catalog, allow signed requests</title>
@@ -40,7 +40,7 @@
 <pubDate>Wed, 30 Dec 2026 22:01:00 GMT</pubDate>
 <enclosure url="https://grok.com/bot-shopping-partner/opengraph-image.png?opengraph-image.3w95cb9pngkzj.png?dpl=c29ab188ce81ae598c08d804acdafbf6376282b5" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://grok.com/bot-shopping-partner/opengraph-image.png?opengraph-image.3w95cb9pngkzj.png?dpl=c29ab188ce81ae598c08d804acdafbf6376282b5" alt=""/></p>
-<p>SpaceXAI opened a Grok Bot merchant program on Dec 30 PT: the @bot account invited stores, product makers and dev tools to let Grok Bot browse their sites and add a catalog so it can bring them customers, via the official Merchants page</a>. Owners sign in to the merchant portal with a work email and claim their site.</p><p>Grok Bot signs requests with Web Bot Auth (Signature-Agent cursorusercontent.com), so sites can allowlist it in their CDN or bot manager and tell it from scrapers; checkout runs through the merchant’s own flow. No fee, commission, approval criteria or countries are stated.</p>]]></description>
+<p>SpaceXAI opened a Grok Bot merchant program on Dec 30 PT: the @bot account invited stores, product makers and dev tools to let Grok Bot browse their sites and add a catalog so it can bring them customers, via the <a href="https://grok.com/bot-shopping-partner">official Merchants page</a>. Owners sign in to the merchant portal with a work email and claim their site.</p><p>Grok Bot signs requests with Web Bot Auth (Signature-Agent cursorusercontent.com), so sites can allowlist it in their CDN or bot manager and tell it from scrapers; checkout runs through the merchant’s own flow. No fee, commission, approval criteria or countries are stated.</p>]]></description>
 </item>
 <item>
 <title>Grok Bot rolling out slowly to $8 X Plus plan, staff confirm, down from $30 entry</title>
@@ -49,7 +49,7 @@
 <pubDate>Thu, 31 Dec 2026 17:00:00 GMT</pubDate>
 <enclosure url="https://cdn.teslanorth.com/wp-content/uploads/2026/12/grok-bot-iphone-home-screen-widget.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://cdn.teslanorth.com/wp-content/uploads/2026/12/grok-bot-iphone-home-screen-widget.jpg" alt=""/></p>
-<p>Grok Bot, which has needed the $30-a-month Premium plan, is being rolled out slowly to the $8 X Plus plan, Tesla North reports Dec 31 PT</a>. A user found it working on Plus on Wednesday night, and X product engineer Mridul Singhai replied on Dec 31: “It’s being rolled out slowly.”</p><p>Caveats: official help pages still said Plus and Free do not include it early Thursday, with no date for everyone or word on whether it stays. Premium carries four times Plus usage, so the cheaper plan could run out sooner; weekly limits on individual plans are doubled through Jan 4.</p>]]></description>
+<p>Grok Bot, which has needed the $30-a-month Premium plan, is being rolled out slowly to the $8 X Plus plan, <a href="https://teslanorth.com/2026/12/31/grok-bot-x-subscription-plus-rollout/">Tesla North reports Dec 31 PT</a>. A user found it working on Plus on Wednesday night, and X product engineer Mridul Singhai replied on Dec 31: “It’s being rolled out slowly.”</p><p>Caveats: official help pages still said Plus and Free do not include it early Thursday, with no date for everyone or word on whether it stays. Premium carries four times Plus usage, so the cheaper plan could run out sooner; weekly limits on individual plans are doubled through Jan 4.</p>]]></description>
 </item>
 <item>
 <title>Kakao Hearts personal agent enters closed beta inside KakaoTalk, confirms before sending or paying</title>
