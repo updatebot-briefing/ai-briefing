@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 21:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:01:05 GMT</lastBuildDate>
             
     
     
@@ -254,7 +254,15 @@
     
     
     
+    
     <item>
+      <title>Anthropic foiled hacking attempts around time of Google Gemini breach</title>
+      <link>https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-31-anthropic-foils-hacking-attempts-gemini-breach</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Anthropic detected and foiled attempts to break into its systems similar to those Google disclosed, a source familiar with the matter told <a href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/">Reuters Dec 30 PT</a>. Anthropic found no indication anything was stolen and no impact to source code, customer or employee data, models or model weights.</p><p>Google said an attacker stole Gemini 4 Hydrogen and Carbon code on Dec 24-25 PT. Reuters could not establish whether the same actor targeted Anthropic, so any link between the attempts remains unconfirmed.</p>]]></description>
+    </item>
+<item>
       <title>NYT: SpaceX covertly used Claude to train Grok; Musk disputes framing</title>
       <link>https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-31-spacex-claude-distillation-grok-nyt</guid>
@@ -774,15 +782,6 @@
       <enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png" alt=""/></p>
 <p><a href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety">NPR reported Dec 19 PT</a> on 16 sworn declarations from former OpenAI and Anthropic staff filed in the four-state attorneys-general suit. Mrinank Sharma alleges Anthropic narrowed its Opus 4 weight-security standard about eight days before release, dropping sophisticated-insider protections.</p><p>Former OpenAI researcher Tomek Korbak alleges safety staff were asked to retroactively justify launches and frame misalignment evidence more positively. These are plaintiffs' allegations, not court findings; Anthropic disputes them and OpenAI did not answer NPR's questions. Responses to the injunction request are due Dec 30 PT.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI: researchers identified agents' key research decisions 51% of the time</title>
-      <link>https://openai.com/index/human-oversight-of-ai-research/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-openai-human-oversight-ai-research</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
-<p>OpenAI <a href="https://openai.com/index/human-oversight-of-ai-research/">published Dec 18 PT</a> measurements of human oversight of agent-mediated research. Excluding bulk workflows, research design decisions made by Codex rose 16x from April to November, against an 8x rise in traffic; 20% of research-staff conversations contained at least one.</p><p>Asked what their agent had done, researchers correctly identified decisions they rated most important 51% of the time, versus a 33% random baseline, and Codex disclosed just under half of its design decisions in final answers. OpenAI frames this as a baseline for tracking oversight as agents scale.</p>]]></description>
     </item>
 </channel>
 </rss>
