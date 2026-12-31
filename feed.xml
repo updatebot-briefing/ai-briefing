@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 21:02:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:30:14 GMT</lastBuildDate>
             
     
     
@@ -257,7 +257,17 @@
     
     
     
+    
     <item>
+      <title>SpaceXAI officially launches Grok 5 beta: Ultra subscribers in now, API $2/$6 half off in beta</title>
+      <link>https://spacexsi.com/news/grok-5</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-31-grok-5-beta-launch-ultra</guid>
+      <pubDate>Thu, 31 Dec 2026 22:35:14 GMT</pubDate>
+      <enclosure url="https://spacexsi.com/images/news-covers/cards/grok-5.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://spacexsi.com/images/news-covers/cards/grok-5.png" alt=""/></p>
+<p>SpaceXAI has <a href="https://spacexsi.com/news/grok-5">officially launched Grok 5 in beta</a> on Dec. 31 PT, expanding beyond the select users reported Dec. 30. Ultra subscribers have access now, <a href="https://9to5mac.com/2026/12/31/grok-5-beta-access/">9to5Mac reports</a>; others can apply to join, and enterprise customers go through their account team.</p><p>Grok 5 is a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens. It scores 60 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61). API pricing is $2 per million input tokens and $6 per million output, half off during the beta with higher usage limits; 1M-token long context comes later at 3x standard price. SpaceXAI says Grok Bot turns run 25-40% faster, with first responses about 60% faster.</p>]]></description>
+    </item>
+<item>
       <title>Nvidia ends 2026 down about 28% as chip rivals and export law loom</title>
       <link>https://moneymorning.com/2026/12/31/magnificent-7-weekly-report-december-31-2026</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-31-nvidia-ends-2026-down-28-chip-rivals</guid>
@@ -773,15 +783,6 @@
       <enclosure url="https://img-cdn.publive.online/fit-in/1200x675/dq/media/media_files/2026/12/10/chip1-2026-12-10-14-41-11.jpeg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://img-cdn.publive.online/fit-in/1200x675/dq/media/media_files/2026/12/10/chip1-2026-12-10-14-41-11.jpeg" alt=""/></p>
 <p>The US Bureau of Industry and Security <a href="https://www.dqindia.com/semiconductors/bis-amends-export-administration-regulations-ear-by-adding-47-entities-to-the-entity-list-12931034">added 47 entities to the Entity List effective Dec 18 PT</a>, largely over diversion of advanced semiconductors, AI servers and remote compute to unauthorized end users. Listings span 12 destinations, concentrated in Singapore, Taiwan and Malaysia.</p><p>Each listed entity now needs a licence for all items subject to US export rules, reviewed under a presumption of denial. Shipments already en route on Dec 18 may proceed if completed by Jan 19, 2027 PT; a listing is an administrative determination, not a court verdict.</p>]]></description>
-    </item>
-<item>
-      <title>Prime Intellect releases INTELLECT-4, a 284B MIT open-weight agent model</title>
-      <link>https://gpujournal.ai/story/prime-intellect-intellect-4-open-weights-dec-19</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-20-prime-intellect-intellect-4</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://gpujournal.ai/assets/img/intellect-4-dec-19.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://gpujournal.ai/assets/img/intellect-4-dec-19.jpg" alt=""/></p>
-<p>Prime Intellect <a href="https://gpujournal.ai/story/prime-intellect-intellect-4-open-weights-dec-19">released INTELLECT-4 on Dec 18 PT</a>, a 284B-parameter mixture-of-experts model with 13B active parameters, 1M-token context and MIT-licensed weights, post-trained from DeepSeek-V4-Flash-Base as a recursive language model for long-running agents.</p><p>Its RL run took 1,130 steps over 9.5 days on 456 B200 GPUs with over 5M rollouts, and the training stack is open-sourced alongside. Benchmarks are maker-reported with harnesses not held constant; hosted pricing is reported at $0.10/$0.40 per million input/output tokens.</p>]]></description>
     </item>
 </channel>
 </rss>
