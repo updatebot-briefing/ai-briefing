@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 21:05:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:30:16 GMT</lastBuildDate>
             
     
     
@@ -251,7 +251,17 @@
     
     
     
+    
     <item>
+      <title>SpaceXAI opens Grok 5 beta to select users, Musk says it beats public frontier models on some engineering tests</title>
+      <link>https://cryptobriefing.com/musk-grok-5-beta-select-users/</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-30-grok-5-beta-select-users</guid>
+      <pubDate>Thu, 31 Dec 2026 01:01:00 GMT</pubDate>
+      <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/30200746/library-musk-says-grok-5-beta-beats-public-frontier-models-on-so.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/30200746/library-musk-says-grok-5-beta-beats-public-frontier-models-on-so.jpg" alt=""/></p>
+<p>Elon Musk said Dec 30 PT that SpaceXAI has <a href="https://cryptobriefing.com/musk-grok-5-beta-select-users/">opened Grok 5 beta usage to a select number of users</a> for feedback on rough edges. It is the first official confirmation of the Grok 5 name and of access beyond internal testing.</p><p>Musk claims the model exceeds all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks; no scores, benchmark names, public release date, pricing or API listing were announced, so that claim is unconfirmed independently. Grok 4.7 remains the public flagship. <a href="https://elonmade.com/news/grok-5-beta-select-users/">Elonmade</a> reports the same post.</p>]]></description>
+    </item>
+<item>
       <title>Meta AI chief Alexandr Wang apologizes after leaked recording</title>
       <link>https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk?cid=external-feeds_iluminar_meta</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-30-meta-alexandr-wang-apology-leaked-recording</guid>
@@ -771,15 +781,6 @@
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-nvidia-nemotron-cascade-3</guid>
       <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
       <description><![CDATA[<p>Nvidia <a href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/">released Nemotron-Labs Cascade-3</a> on Dec 18 PT, an open-weight 30B mixture-of-experts model with about 3B active parameters aimed at agentic coding, trained with Cascade RL and multi-domain on-policy distillation across nearly 1M environments and tasks.</p><p>Weights are on Hugging Face under the OpenMDW 1.1 license with a roughly 1M-token context. Nvidia reports 85.3 on Terminal Bench 2.1 and 75.7 on SWE-bench Verified; scores are vendor-reported and the technical report is still to come.</p>]]></description>
-    </item>
-<item>
-      <title>DeepMind interpretability lead Neel Nanda resigns, warns of 'AI Chernobyl'</title>
-      <link>https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-neel-nanda-resigns-deepmind</guid>
-      <pubDate>Sat, 19 Dec 2026 04:02:57 GMT</pubDate>
-      <enclosure url="https://gizmodo.com/app/uploads/2026/10/Google-DeepMind-1200x675.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://gizmodo.com/app/uploads/2026/10/Google-DeepMind-1200x675.jpg" alt=""/></p>
-<p>Neel Nanda, who led Google DeepMind's interpretability team for three years, resigned Dec 18 PT and warned frontier labs risk causing “some AI Chernobyl” — a dramatic incident that turns public and regulatory opinion sharply against them, Gizmodo reported</a> citing The Guardian and AP.</p><p>Nanda said he is not a whistleblower exposing secret harm at Google, but that the industry is moving too fast for safety and interpretability to keep up. He is joining METR, the AI risk-evaluation nonprofit; Google declined to comment.</p>]]></description>
     </item>
 </channel>
 </rss>
