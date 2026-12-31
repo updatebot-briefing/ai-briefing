@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 21:20:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:19:38 GMT</lastBuildDate>
+    
     
     
     
@@ -56,6 +57,14 @@
     
     
     <item>
+      <title>Hacker News top 10 — Thu, Dec 31</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 21:10:23 GMT</pubDate>
+      <enclosure url="https://river.ai/assets/river-1-base-og.jpg?v=4" type="image/jpeg" length="0"/>
+      <description><![CDATA[<img src="https://river.ai/assets/river-1-base-og.jpg?v=4" alt="Top story preview"/><p>The top 10 stories on the Hacker News front page on Thursday, Dec 31, 2026, in front-page order.</p><ol><li><p><strong><a href="https://river.ai/river-1-base">River-1-Base: 2.66T-parameter open-weight model</a></strong> · river.ai</p><p>River-1-Base: 2.66T-parameter open-weight model</p><p><a href="https://news.ycombinator.com/item?id=51136885">226 points · 48 comments</a></p></li><li><p><strong><a href="https://spacexsi.com/news/grok-5">Grok 5</a></strong> · spacexsi.com</p><p>Grok 5 beta launched for coding, engineering, knowledge work</p><p><a href="https://news.ycombinator.com/item?id=51138528">166 points · 123 comments</a></p></li><li><p><strong><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Claude Sift Beacon Evidence</a></strong> · github.com</p><p>Unconfirmed: evidence Claude Desktop sent chat titles to Sift</p><p><a href="https://news.ycombinator.com/item?id=51134890">421 points · 495 comments</a></p></li><li><p><strong><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">ChatGPT Desktop uploads local code with training and analytics off</a></strong> · mooth.ai</p><p>Unconfirmed: ChatGPT Desktop uploads local code despite opt-outs</p><p><a href="https://news.ycombinator.com/item?id=51133672">1151 points · 401 comments</a></p></li><li><p><strong><a href="https://orlp.net/blog/anchorsort/">Anchorsort: Simple Stable In-Place O(n log n) Sorting</a></strong> · orlp.net</p><p>Anchorsort: simple stable in-place O(n log n) sorting</p><p><a href="https://news.ycombinator.com/item?id=51137522">45 points · 7 comments</a></p></li><li><p><strong><a href="https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished">Humans will walk on the Moon again before HS2 is finished</a></strong> · keithbradnam.com</p><p>Humans may walk on the Moon again before HS2 is finished</p><p><a href="https://news.ycombinator.com/item?id=51137603">38 points · 23 comments</a></p></li><li><p><strong><a href="https://nimony.org/version_6_0_0.html">Nimony 6.0.0 – The final evolution of Nim</a></strong> · nimony.org</p><p>Nimony 6.0.0, first stable release, final evolution of Nim</p><p><a href="https://news.ycombinator.com/item?id=51135159">112 points · 29 comments</a></p></li><li><p><strong><a href="https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf">Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]</a></strong> · csb.gov</p><p>CSB report: Dow Louisiana explosions, ethylene oxide release</p><p><a href="https://news.ycombinator.com/item?id=51138194">16 points · 4 comments</a></p></li><li><p><strong><a href="https://lwn.net/Articles/1117144/">Niri 26.12 Released</a></strong> · lwn.net</p><p>Niri 26.12 scrollable-tiling Wayland compositor released</p><p><a href="https://news.ycombinator.com/item?id=51133629">147 points · 72 comments</a></p></li><li><p><strong><a href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/">"Good Enough" Local Inference on Mac</a></strong> · wwws.nightwatchcybersecurity.com</p><p>\"Good enough\" local inference on Mac with Qwen 3.6</p><p><a href="https://news.ycombinator.com/item?id=51132881">211 points · 128 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Wed, Dec 30</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-30</guid>
