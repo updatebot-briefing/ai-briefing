@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 21:18:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:15:33 GMT</lastBuildDate>
+<item>
+<title>Grok Bot rolling out slowly to $8 X Plus plan, staff confirm, down from $30 entry</title>
+<link>https://teslanorth.com/2026/12/31/grok-bot-x-subscription-plus-rollout/</link>
+<guid isPermaLink="false">updatebot-muse-agents-2026-12-31-grok-bot-8-plus-rollout</guid>
+<pubDate>Thu, 31 Dec 2026 17:00:00 GMT</pubDate>
+<enclosure url="https://cdn.teslanorth.com/wp-content/uploads/2026/12/grok-bot-iphone-home-screen-widget.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://cdn.teslanorth.com/wp-content/uploads/2026/12/grok-bot-iphone-home-screen-widget.jpg" alt=""/></p>
+<p>Grok Bot, which has needed the $30-a-month Premium plan, is being rolled out slowly to the $8 X Plus plan, Tesla North reports Dec 31 PT</a>. A user found it working on Plus on Wednesday night, and X product engineer Mridul Singhai replied on Dec 31: “It’s being rolled out slowly.”</p><p>Caveats: official help pages still said Plus and Free do not include it early Thursday, with no date for everyone or word on whether it stays. Premium carries four times Plus usage, so the cheaper plan could run out sooner; weekly limits on individual plans are doubled through Jan 4.</p>]]></description>
+</item>
 <item>
 <title>Kakao Hearts personal agent enters closed beta inside KakaoTalk, confirms before sending or paying</title>
 <link>https://aiseeker.dev/en/agents/kakao-hearts-kakaotalk-agent-closed-beta/</link>
@@ -532,15 +541,6 @@
 <enclosure url="https://claypier.com/media/img/2026/11/0d9c250335aa4205-ogp.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://claypier.com/media/img/2026/11/0d9c250335aa4205-ogp.jpg" alt=""/></p>
 <p>OpenAI merged ChatGPT's separate Chat and Work tabs into one conversation on Dec 14, rolling out to Plus, Pro and Business on web, mobile and desktop, <a href="https://claypier.com/en/chatgpt-chat-work-unified/">Claypier reported Dec 15</a> from OpenAI's release notes and Help Center. Enterprise follows in beta in coming weeks.</p><p>Chats start on Instant; ChatGPT can raise reasoning automatically or by slider, and at Medium or higher any model can build files, slides and sites or act on the web.</p><p>ChatGPT and Codex now share one token allowance on Plus, Pro and Business; Instant text chats stay unlimited and do not count.</p>]]></description>
-</item>
-<item>
-<title>Florida subpoenas Meta over Muse access to private messages</title>
-<link>https://chipdispatch.com/articles/florida-subpoenas-meta-over-muse-ai-agent-s-access-to-private-messages</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-15-muse-florida-subpoena</guid>
-<pubDate>Tue, 15 Dec 2026 18:14:26 GMT</pubDate>
-<enclosure url="https://chipdispatch.com/media/81/817d365e64efd157.1280.webp" type="image/webp" length="0"/>
-<description><![CDATA[<p><img src="https://chipdispatch.com/media/81/817d365e64efd157.1280.webp" alt=""/></p>
-<p>Florida Attorney General James Uthmeier subpoenaed Meta on Dec 14 over Muse, citing reports of unauthorized access to private messages and disclosure of personal information, Chip Dispatch reported Dec 15</a>. No copy, document list or deadline was published; a subpoena is not a finding of wrongdoing.</p><p>Florida joins a Montana-led multistate probe into contacts, minors and age verification. Meta said safety is a priority, citing employee testing, agentic red teaming and a private bug bounty.</p>]]></description>
 </item>
 </channel>
 </rss>
