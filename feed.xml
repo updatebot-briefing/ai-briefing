@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 21:01:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:02:15 GMT</lastBuildDate>
             
     
     
@@ -256,7 +256,17 @@
     
     
     
+    
     <item>
+      <title>Nvidia ends 2026 down about 28% as chip rivals and export law loom</title>
+      <link>https://moneymorning.com/2026/12/31/magnificent-7-weekly-report-december-31-2026</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-31-nvidia-ends-2026-down-28-chip-rivals</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://oecfmbujejefwelnspyx.supabase.co/storage/v1/object/public/article-images/uploads/dd80bbac-e27d-4c5f-a8b9-df489494b4a1.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://oecfmbujejefwelnspyx.supabase.co/storage/v1/object/public/article-images/uploads/dd80bbac-e27d-4c5f-a8b9-df489494b4a1.jpg" alt=""/></p>
+<p>Nvidia closed Dec 30 PT near $137, down 27.6% for 2026 and about 10% in the past month, <a href="https://moneymorning.com/2026/12/31/magnificent-7-weekly-report-december-31-2026">Money Morning reported Dec 31 PT</a>. Amazon, Meta and Apple finished the year in the green; Nvidia, Tesla, Alphabet and Microsoft did not.</p><p>Pressure comes from Google TPU production expected to approach Nvidia volumes in 2027, Meta leasing a large share of 2027 TPU capacity, and a new US chip export law taking effect Jan. 1 PT. Demand remains real, but Nvidia pricing power is no longer assured.</p>]]></description>
+    </item>
+<item>
       <title>DeepSeek open-weight model tops CyberWarBench with 23-cent break-in</title>
       <link>https://aitechnews.digital/story/deepseek-s-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in-c1780a4d7bab/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2026-12-31-deepseek-cyberwarbench-23-cent-break-in</guid>
@@ -772,15 +782,6 @@
       <enclosure url="https://gpujournal.ai/assets/img/intellect-4-dec-19.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://gpujournal.ai/assets/img/intellect-4-dec-19.jpg" alt=""/></p>
 <p>Prime Intellect <a href="https://gpujournal.ai/story/prime-intellect-intellect-4-open-weights-dec-19">released INTELLECT-4 on Dec 18 PT</a>, a 284B-parameter mixture-of-experts model with 13B active parameters, 1M-token context and MIT-licensed weights, post-trained from DeepSeek-V4-Flash-Base as a recursive language model for long-running agents.</p><p>Its RL run took 1,130 steps over 9.5 days on 456 B200 GPUs with over 5M rollouts, and the training stack is open-sourced alongside. Benchmarks are maker-reported with harnesses not held constant; hosted pricing is reported at $0.10/$0.40 per million input/output tokens.</p>]]></description>
-    </item>
-<item>
-      <title>Anthropic's pretraining block sparks #declaude backlash; no reversal yet</title>
-      <link>https://launchkudos.com/news/anthropic-research-block-backlash-declaude-aftermath</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-20-anthropic-declaude-backlash</guid>
-      <pubDate>Sun, 20 Dec 2026 04:20:00 GMT</pubDate>
-      <enclosure url="https://launchkudos.com/media/375dbe72fbd2e6b97587.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://launchkudos.com/media/375dbe72fbd2e6b97587.webp" alt=""/></p>
-<p>Anthropic's plan to block LLM pretraining research in its next Opus model drew a <a href="https://launchkudos.com/news/anthropic-research-block-backlash-declaude-aftermath">#declaude backlash Dec 19-20 PT</a>, with Yann LeCun posting 'Time to declaude' and Hugging Face's Clem Delangue, Epic's Tim Sweeney and Nvidia's AI account criticizing the internal-models exemption as anti-competitive.</p><p>One count of 374 comments found 291 against and 8 for; a 'MIT + No Claude' licence passed 3,000 GitHub stars in under a day. No verified cancellation total exists, and Anthropic had not changed its announcement as of early Dec 20 PT.</p>]]></description>
     </item>
 </channel>
 </rss>
