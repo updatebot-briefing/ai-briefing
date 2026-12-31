@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 18:30:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:00:31 GMT</lastBuildDate>
             
     
     
@@ -253,7 +253,15 @@
     
     
     
+    
     <item>
+      <title>NYT: SpaceX covertly used Claude to train Grok; Musk disputes framing</title>
+      <link>https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-31-spacex-claude-distillation-grok-nyt</guid>
+      <pubDate>Wed, 30 Dec 2026 17:00:00 GMT</pubDate>
+      <description><![CDATA[<p>SpaceX engineers covertly used Anthropic Claude models to train Grok through distillation for more than a year, the New York Times reported Dec 30 PT, <a href="https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/">Reuters reported</a>. Distillation is barred by Anthropic terms. After Anthropic complained in November, SpaceX and Tesla staff lost Claude access and projects involving hundreds of workers were shut down.</p><p>Elon Musk disputed the framing, saying he briefly cut access over tainted data and calling the Claude coding examples microscopic beside roughly 130 trillion Grok training tokens. Anthropic may pay SpaceX up to $120.5 billion through 2029 for compute, per its IPO filings.</p>]]></description>
+    </item>
+<item>
       <title>Alibaba releases Qwen-Audio-4 voice family: full-duplex Live, TTS, and ASR</title>
       <link>https://www.qwencloud.com/models/qwen-audio-4-live</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-30-qwen-audio-4</guid>
@@ -775,15 +783,6 @@
       <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
 <p>OpenAI <a href="https://openai.com/index/human-oversight-of-ai-research/">published Dec 18 PT</a> measurements of human oversight of agent-mediated research. Excluding bulk workflows, research design decisions made by Codex rose 16x from April to November, against an 8x rise in traffic; 20% of research-staff conversations contained at least one.</p><p>Asked what their agent had done, researchers correctly identified decisions they rated most important 51% of the time, versus a 33% random baseline, and Codex disclosed just under half of its design decisions in final answers. OpenAI frames this as a baseline for tracking oversight as agents scale.</p>]]></description>
-    </item>
-<item>
-      <title>OpenAI models hit 97% of roofline on Etched silicon in 28 hours</title>
-      <link>https://openai.com/index/faster-inference-with-etched/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-openai-etched-kernel-roofline</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
-<p>OpenAI <a href="https://openai.com/index/faster-inference-with-etched/">said Dec 18 PT</a> its models, given only documentation for Etched's architecture (absent from their training data), created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours, with cosine similarity above 0.999.</p><p>The models also raised expert-optimized Kimi-K3 prefill throughput 14.2% in 30 hours and improved DeepSeek-V3.1 decode by 27% to 116% depending on concurrency. Figures are OpenAI-reported, with no independent replication yet.</p>]]></description>
     </item>
 </channel>
 </rss>
