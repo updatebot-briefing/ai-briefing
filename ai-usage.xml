@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:19:49 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 21:19:01 GMT</lastBuildDate>
+    
     
     
     
@@ -48,6 +49,14 @@
     
     
     <item>
+<title>Dots vs Muse limits Dec 31: Muse publishes 500M tokens/week at $20, Dots number unpublished</title>
+<link>https://www.aiagentsinfo.com/blog/chatgpt-dots-vs-meta-muse</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2026-12-31-dots-vs-muse-limits</guid>
+<pubDate>Thu, 31 Dec 2026 17:00:00 GMT</pubDate>
+<enclosure url="https://www.aiagentsinfo.com/opengraph-image?v=c8bfc797" type="image/jpeg" length="0"/>
+<description><![CDATA[<img src="https://www.aiagentsinfo.com/opengraph-image?v=c8bfc797" alt=""/><p>A comparison checked against OpenAI and Meta documentation on Dec 31 lines up what the $20 agent plans actually allow, AI Agents Info reports</a>. Muse is free to start; Power at $20 gives 500 million Muse tokens a week and 10 business calls a day, Maximum at $100 gives 3 billion tokens and 20 calls.</p><p>ChatGPT Dots need Plus at $20 (Pro $100-$500) and carry a daily work limit OpenAI does not publish, temporarily raised and liable to go down; delegated Work or Codex tasks count against plan limits. So which $20 plan gives more work cannot be worked out from published specs.</p>]]></description>
+    </item>
+<item>
 <title>Tokemon logs: Claude Pro 65x API value vs Google AI Pro 25x and ChatGPT Plus 24x at $20</title>
 <link>https://carteakey.dev/blog/agents/ai-subscription-api-forensics/</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-30-tokemon-20-plans</guid>
