@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 02:30:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:30:12 GMT</lastBuildDate>
             
     
     
@@ -252,7 +252,17 @@
     
     
     
+    
     <item>
+      <title>Alibaba releases Qwen-Audio-4 voice family: full-duplex Live, TTS, and ASR</title>
+      <link>https://www.qwencloud.com/models/qwen-audio-4-live</link>
+      <guid isPermaLink="false">updatebot-muse-breaking-2026-12-30-qwen-audio-4</guid>
+      <pubDate>Thu, 31 Dec 2026 03:00:00 GMT</pubDate>
+      <enclosure url="https://img.alicdn.com/imgextra/i3/O1CN01eBklSt1jT2S77Xekm_!!6000000004548-2-tps-224-224.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i3/O1CN01eBklSt1jT2S77Xekm_!!6000000004548-2-tps-224-224.png" alt=""/></p>
+<p>Alibaba has released <a href="https://www.qwencloud.com/models/qwen-audio-4-live">Qwen-Audio-4</a>, a family of three hosted speech models announced Dec 30 PT: Live for real-time voice conversation, TTS for speech generation, and ASR for transcription. Live is natively full-duplex, so it can listen while speaking, and pairs a foreground speech model with a background reasoning model that runs tasks while the conversation continues.</p><p>Qwen-Audio-4-TTS supports 138 languages with separate control of voice identity and speaking style, and leads Artificial Analysis’ English speech leaderboards. Qwen-Audio-4-ASR transcribes 153 languages with speaker labels and timestamps. All three are API-only on QwenCloud and Alibaba Cloud Model Studio, with Live listed at $0.039 per active minute; no open weights were announced.</p>]]></description>
+    </item>
+<item>
       <title>SpaceXAI opens Grok 5 beta to select users, Musk says it beats public frontier models on some engineering tests</title>
       <link>https://cryptobriefing.com/musk-grok-5-beta-select-users/</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-30-grok-5-beta-select-users</guid>
@@ -774,13 +784,6 @@
       <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" alt=""/></p>
 <p>OpenAI <a href="https://openai.com/index/faster-inference-with-etched/">said Dec 18 PT</a> its models, given only documentation for Etched's architecture (absent from their training data), created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours, with cosine similarity above 0.999.</p><p>The models also raised expert-optimized Kimi-K3 prefill throughput 14.2% in 30 hours and improved DeepSeek-V3.1 decode by 27% to 116% depending on concurrency. Figures are OpenAI-reported, with no independent replication yet.</p>]]></description>
-    </item>
-<item>
-      <title>Nvidia releases Nemotron-Labs Cascade-3, an open 30B coding-agent model</title>
-      <link>https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-19-nvidia-nemotron-cascade-3</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Nvidia <a href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/">released Nemotron-Labs Cascade-3</a> on Dec 18 PT, an open-weight 30B mixture-of-experts model with about 3B active parameters aimed at agentic coding, trained with Cascade RL and multi-domain on-policy distillation across nearly 1M environments and tasks.</p><p>Weights are on Hugging Face under the OpenMDW 1.1 license with a roughly 1M-token context. Nvidia reports 85.3 on Terminal Bench 2.1 and 75.7 on SWE-bench Verified; scores are vendor-reported and the technical report is still to come.</p>]]></description>
     </item>
 </channel>
 </rss>
