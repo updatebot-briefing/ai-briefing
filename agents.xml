@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 21:16:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:16:37 GMT</lastBuildDate>
+<item>
+<title>Bloomberg Dec 31: Meta puts Muse at the centre of its AI strategy, no numbers yet</title>
+<link>https://aiagentupdate.com/post/meta-muse-consumer-agent-front-centre-2027-01-01</link>
+<guid isPermaLink="false">updatebot-muse-agents-2027-01-01-muse-core-strategy</guid>
+<pubDate>Thu, 31 Dec 2026 20:00:00 GMT</pubDate>
+<enclosure url="https://aiagentupdate.com/assets/memes/meta-muse-consumer-agent-front-centre-2027-01-01.webp" type="image/webp" length="0"/>
+<description><![CDATA[<p><img src="https://aiagentupdate.com/assets/memes/meta-muse-consumer-agent-front-centre-2027-01-01.webp" alt=""/></p>
+<p>Bloomberg reported Dec 31 that Meta is positioning Muse, its consumer personal agent, as the core of its AI strategy and a new main way people connect with online services, <a href="https://aiagentupdate.com/post/meta-muse-consumer-agent-front-centre-2027-01-01">summarised Jan 1</a>. New Year-resolution uses were pushed the same day.</p><p>This is positioning, not a launch: Muse shipped earlier in 2026 with December country rollouts. The reporting gives no user numbers, revenue, pricing change or new feature date, and how an agent surface earns money versus Meta's ad model is unanswered.</p>]]></description>
+</item>
 <item>
 <title>Grok Bot desktop 1.17.1 is out (Dec 31 installer), changelog still stops at 1.14.0</title>
 <link>https://grokshelf.com/guides/grok-bot-download</link>
@@ -530,15 +539,6 @@
 <enclosure url="https://f004.backblazeb2.com/file/blogwriter-media/sites/enn/2984f497f05a0555e266492f7d1c22021d029e0c03cc50453e9fc0fe6296d0f0.webp" type="image/webp" length="0"/>
 <description><![CDATA[<p><img src="https://f004.backblazeb2.com/file/blogwriter-media/sites/enn/2984f497f05a0555e266492f7d1c22021d029e0c03cc50453e9fc0fe6296d0f0.webp" alt=""/></p>
 <p>SpaceXAI announced on Dec 16 that <a href="https://elonnn.com/news/grok-bot-buys-tickets-phone-calls-canada-uk/">Grok Bot can buy tickets in one click</a> for movies, concerts, sports and shows, with nearby listings in chat. Supported sellers and countries were not named.</p><p>A same-day team video says Grok Bot phone calls now reach Canada and the UK as well as the US, with approval before dialing and a live transcript. Ticket checkout in Canada or the UK is not confirmed by the call expansion.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot 1.12.1: PR cards, 3D cross-sections, usage-limit cards</title>
-<link>https://grok.com/product/bot/changelog</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-17-grok-bot-1-12-1</guid>
-<pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-<enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=7bdcc8a7abd27d21e71c8a6e0f8b1f75589cef0d" type="image/png" length="0"/>
-<description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=7bdcc8a7abd27d21e71c8a6e0f8b1f75589cef0d" alt=""/></p>
-<p>SpaceXAI shipped <a href="https://grok.com/product/bot/changelog">Grok Bot 1.12.1</a> on Dec 16, including 1.12.0. Pull-request links now show cards with title, status, repository, author, branches and line changes, and the fullscreen 3D viewer can cut cross-sections along X, Y or Z with comment pins.</p><p>Team members on admin-managed billing see usage cards as they approach each limit, with request-upgrade options. Also new: Slack team-Bot controls, a configurable fullscreen-computer exit shortcut, and an admin Phone calls switch for teams.</p>]]></description>
 </item>
 </channel>
 </rss>
