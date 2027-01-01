@@ -7,7 +7,8 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/hacker-news.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 21:19:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:18:24 GMT</lastBuildDate>
+    
     
     
     
@@ -57,6 +58,13 @@
     
     
     <item>
+      <title>Hacker News top 10 — Fri, Jan 1</title>
+      <link>https://news.ycombinator.com/news</link>
+      <guid isPermaLink="false">updatebot-hn-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 21:10:40 GMT</pubDate>
+      <description><![CDATA[<p>The top 10 stories on the Hacker News front page on Friday, Jan 1, 2027, in front-page order.</p><ol><li><p><strong><a href="https://microsoft.github.io/TRELLIS.3/">TRELLIS.3</a></strong> · microsoft.github.io</p><p>TRELLIS.3</p><p><a href="https://news.ycombinator.com/item?id=51148915">443 points · 144 comments</a></p></li><li><p><strong><a href="https://ooopsie.dev/#program=sum-array">OoOpsie: A new project from Matt Godbolt</a></strong> · ooopsie.dev</p><p>OoOpsie: a new project from Matt Godbolt</p><p><a href="https://news.ycombinator.com/item?id=51150192">262 points · 69 comments</a></p></li><li><p><strong><a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/">localhost has automatic subdomains</a></strong> · charemza.name</p><p>localhost has automatic subdomains</p><p><a href="https://news.ycombinator.com/item?id=51146184">750 points · 168 comments</a></p></li><li><p><strong><a href="https://news.ycombinator.com/item?id=51150413">Tell HN: Travis CI shutting down by July 2027</a></strong></p><p>Unconfirmed: Travis CI shutting down by July 2027</p><p><a href="https://news.ycombinator.com/item?id=51150413">190 points · 43 comments</a></p></li><li><p><strong><a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">What if the bottleneck is software demand, not supply?</a></strong> · codemanship.wordpress.com</p><p>What if software demand, not supply, is the bottleneck?</p><p><a href="https://news.ycombinator.com/item?id=51147917">290 points · 314 comments</a></p></li><li><p><strong><a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking">Newer Claude seems more willing to implement user tracking</a></strong> · lesswrong.com</p><p>Unconfirmed: newer Claude more willing to implement user tracking</p><p><a href="https://news.ycombinator.com/item?id=51148557">186 points · 58 comments</a></p></li><li><p><strong><a href="https://fil-c.org/legacy_capability_models">Fil-C's Legacy Capability Models</a></strong> · fil-c.org</p><p>Fil-C's legacy capability models</p><p><a href="https://news.ycombinator.com/item?id=51151467">27 points · 1 comments</a></p></li><li><p><strong><a href="https://shellzine.net/chongqing-on-cyberpunk-35mm/">Chongqing on Cyberpunk 35mm</a></strong> · shellzine.net</p><p>Chongqing on Cyberpunk 35mm film</p><p><a href="https://news.ycombinator.com/item?id=51148479">160 points · 37 comments</a></p></li><li><p><strong><a href="https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/">Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking</a></strong> · blog.archive.org</p><p>50 EPUBs of public-domain works, incl. 1931 Joy of Cooking</p><p><a href="https://news.ycombinator.com/item?id=51151577">20 points · 5 comments</a></p></li><li><p><strong><a href="https://github.com/idlehandsdev/the-bell">The Bell: A Muon Detecting Christmas Ornament</a></strong> · github.com</p><p>The Bell: a muon-detecting Christmas ornament</p><p><a href="https://news.ycombinator.com/item?id=51111830">97 points · 9 comments</a></p></li></ol>]]></description>
+    </item>
+<item>
       <title>Hacker News top 10 — Thu, Dec 31</title>
       <link>https://news.ycombinator.com/news</link>
       <guid isPermaLink="false">updatebot-hn-2026-12-31</guid>
