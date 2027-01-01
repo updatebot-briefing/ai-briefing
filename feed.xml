@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 00:30:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:01:33 GMT</lastBuildDate>
             
     
     
@@ -259,7 +259,17 @@
     
     
     
+    
     <item>
+      <title>New York and Illinois frontier AI safety laws take effect Jan. 1</title>
+      <link>https://www.governor.ny.gov/news/governor-hochul-announces-new-policies-taking-effect-2027-protect-new-yorkers-against-online</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2027-01-01-ny-illinois-frontier-ai-laws-take-effect</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 GMT</pubDate>
+      <enclosure url="https://www.governor.ny.gov/sites/default/files/styles/cover_image_660x400_/public/thumbnails/image/computer_female_technology_hero.jpg?h=ace4a990&amp;itok=t9VvVG54" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.governor.ny.gov/sites/default/files/styles/cover_image_660x400_/public/thumbnails/image/computer_female_technology_hero.jpg?h=ace4a990&amp;itok=t9VvVG54" alt=""/></p>
+<p>New York's RAISE Act and Illinois' Artificial Intelligence Safety Measures Act <a href="https://www.governor.ny.gov/news/governor-hochul-announces-new-policies-taking-effect-2027-protect-new-yorkers-against-online">took effect Jan. 1 PT</a>, binding developers of frontier models trained with more than 10^26 operations. Large developers (over $500M revenue) must register or file disclosures, publish safety frameworks and transparency reports, and report critical safety incidents within 72 hours.</p><p><a href="https://iemaohs.illinois.gov/hs/ai-safety-measures-act.html">Illinois</a> adds annual independent audits from Jan. 1, 2028. Penalties reach $1M for a first violation and $3M for repeats, joining California SB 53 as the third state regime.</p>]]></description>
+    </item>
+<item>
       <title>River AI releases River-1-Base: 2.66T open-weight model, 52.8B active, 1M context</title>
       <link>https://river.ai/river-1-base</link>
       <guid isPermaLink="false">updatebot-muse-breaking-2026-12-31-river-1-base</guid>
@@ -775,15 +785,6 @@
       <enclosure url="https://gizmodo.com/app/uploads/2026/12/Huang-1-1200x675.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://gizmodo.com/app/uploads/2026/12/Huang-1-1200x675.jpg" alt=""/></p>
 <p>The House <a href="https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095">passed the Export Controls Modernization Act 331-0 on Dec 21 PT</a>, a day after unanimous Senate passage, sending the AI chip package to President Trump, who has not said whether he will sign it.</p><p>It bans export of the most advanced AI chips to China and other countries of concern, requires 15 days' notice to Congress before certain lesser chips are exported, adds chip location-tracking requirements, and restricts precursor chipmaking technology (the MATCH Act, which ASML opposes). It is not law until signed.</p>]]></description>
-    </item>
-<item>
-      <title>Microsoft pulls post-quantum deadline to end-2027, citing AI cryptanalysis</title>
-      <link>https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-20-microsoft-pqc-2027-ai</guid>
-      <pubDate>Fri, 18 Dec 2026 17:18:04 GMT</pubDate>
-      <enclosure url="https://news.microsoft.com/microsoft-responds/wp-content/uploads/2026/12/Microsoft-logo_rgb_c-gray.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://news.microsoft.com/microsoft-responds/wp-content/uploads/2026/12/Microsoft-logo_rgb_c-gray.jpg" alt=""/></p>
-<p>Microsoft <a href="https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/">moved its hybrid post-quantum cryptography target</a> for critical products and services from 2029 to the end of 2027, announced Dec 18 PT. It cites frontier AI labs' findings that AI is speeding research into attacks on the mathematics behind today's cryptography.</p><p>Microsoft urged organizations to inventory where they use cryptography and modernize now. No algorithm has been publicly named as broken; a detailed roadmap is due in late January 2027.</p>]]></description>
     </item>
 </channel>
 </rss>
