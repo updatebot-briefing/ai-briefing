@@ -5,7 +5,8 @@
 <link>https://updatebot-briefing.github.io/ai-briefing/ai-usage.xml</link>
 <description>New articles and studies that measure and compare how much real usage AI subscriptions give: plan limits, API-equivalent value, and usage multipliers.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 31 Dec 2026 21:19:01 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:17:46 GMT</lastBuildDate>
+    
     
     
     
@@ -49,6 +50,14 @@
     
     
     <item>
+<title>Open-model coding plans Jan 1: $10 buys $15-$200 of usage, model choice decides</title>
+<link>https://news.sulat.com/2027/01/01/open-model-coding-plans/</link>
+<guid isPermaLink="false">updatebot-muse-aiusage-2027-01-01-open-model-plans</guid>
+<pubDate>Fri, 01 Jan 2027 20:00:00 GMT</pubDate>
+<enclosure url="https://news.sulat.com/wp-content/uploads/2027/01/opencode-go-subscription-value-gumball-machine.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<img src="https://news.sulat.com/wp-content/uploads/2027/01/opencode-go-subscription-value-gumball-machine.jpg" alt=""/><p>Ten dollars a month buys between $15 and $200 of open-model usage on OpenCode Go, and the model you pick decides which, <a href="https://news.sulat.com/2027/01/01/open-model-coding-plans/">Sulat found Jan 1</a> checking a SemiAnalysis staffer's API-value-per-dollar chart against sellers' pages. GLM-5.3 gets a $200 limit (20x at list, 8x at OpenCode's own discounted price), DeepSeek V4.1 Flash $100 (10x), GLM-5.4 just $15 (1.5x).</p><p>All models draw on one shared allowance at different rates; one test job took 0.01% to 5.6% of a month depending on model. Ollama Pro ($20) gives every model the same $60; Z.ai's $18 GLM Coding Lite is strongest for GLM-5.4 off-peak. Mistral's ~28x chart figure is not supported by its docs.</p>]]></description>
+    </item>
+<item>
 <title>Dots vs Muse limits Dec 31: Muse publishes 500M tokens/week at $20, Dots number unpublished</title>
 <link>https://www.aiagentsinfo.com/blog/chatgpt-dots-vs-meta-muse</link>
 <guid isPermaLink="false">updatebot-muse-aiusage-2026-12-31-dots-vs-muse-limits</guid>
