@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 21:02:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:03:13 GMT</lastBuildDate>
             
     
     
@@ -262,7 +262,17 @@
     
     
     
+    
     <item>
+      <title>Xcel signs 20-year, 4,400 MW power deal for unnamed hyperscaler</title>
+      <link>https://cpanel.mwcradio.com/news/articles/2026/dec/31/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-to-invest-8-billion/1565047/?refer-section=technology</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2027-01-01-xcel-8b-hyperscaler-4400mw-deal</guid>
+      <pubDate>Thu, 31 Dec 2026 11:37:00 GMT</pubDate>
+      <enclosure url="https://image-service.radiocms.mwcradio.com/resize/1200/https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/31/2026-12-31T113739Z_2_LYNXMPEMBU0IC_RTROPTP_3_USA-TRUMP-TARIFFS-INDONESIA.JPG?upscale=False" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://image-service.radiocms.mwcradio.com/resize/1200/https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/31/2026-12-31T113739Z_2_LYNXMPEMBU0IC_RTROPTP_3_USA-TRUMP-TARIFFS-INDONESIA.JPG?upscale=False" alt=""/></p>
+<p>Xcel Energy <a href="https://cpanel.mwcradio.com/news/articles/2026/dec/31/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-to-invest-8-billion/1565047/?refer-section=technology">disclosed Dec. 31 PT</a> a 20-year electric service agreement with an unnamed hyperscaler for an AI data center, with about $8 billion in incremental capital investment. Reuters reported the filing.</p><p>The deal is supported by about 4,400 MW of new generation: 3,000 MW company-owned and 1,400 MW from power purchase agreements. The customer bears incremental costs; regulatory approval filings are expected in 2027, and the customer and site were not named.</p>]]></description>
+    </item>
+<item>
       <title>Anthropic: Claude chat titles sent to fraud vendor Sift since 2024</title>
       <link>https://onchaindesk.media/a/2027-01-01-anthropic-says-claude-sent-chat-titles-to-fraud-vendor-sift-from-june-2024-to</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2027-01-01-anthropic-claude-titles-sift-disclosure</guid>
@@ -778,15 +788,6 @@
       <enclosure url="https://api.stockanalysis.com/api/assets/photo/social/b1c0cf4e-4ebf-4947-a25b-f1d1b7273a02.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://api.stockanalysis.com/api/assets/photo/social/b1c0cf4e-4ebf-4947-a25b-f1d1b7273a02.jpg" alt=""/></p>
 <p>SAP and Pigment <a href="https://stockanalysis.com/news/sap-pigment-exclusive-talks-acquisition/">announced Dec 22 PT</a> exclusive discussions for SAP to acquire the Paris-based AI business-planning platform. Terms were not disclosed; CNBC reported a $3 billion price from a person briefed on the matter — unconfirmed by either company.</p><p>At that price it would be SAP's largest deal since the $8B Qualtrics acquisition, about 30% above Pigment's $2.3B October valuation. Closing is expected in H1 2027, subject to Pigment works-council consultation and regulatory approvals; this is exclusive talks, not a signed agreement.</p>]]></description>
-    </item>
-<item>
-      <title>DeepMind security oversight agent cuts prompt injections nearly 3x</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-22-deepmind-security-oversight-agent</guid>
-      <pubDate>Tue, 22 Dec 2026 14:30:00 GMT</pubDate>
-      <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/real_time_security_oversight_asset.max-1440x810.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/real_time_security_oversight_asset.max-1440x810.png" alt=""/></p>
-<p>Google DeepMind <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/">shared an early assessment Dec 21-22 PT</a> of a built-in security oversight agent that inspects what an autonomous agent is about to do before it acts, pairing rule-based code and Google tools like Open Source Insights with selective AI reasoning.</p><p>DeepMind reports it cut successful prompt injections nearly 3x alongside existing safeguards in Gray Swan AI testing on Gemini 3.8 Flash, let attacks through 4x less often than a purely AI monitor in adversarial tests, and passed nearly 99% of live internal actions uninterrupted. It already covers tens of millions of internal developer actions and is rolling out in Antigravity Auto mode and Gemini app code execution. Figures are DeepMind-reported.</p>]]></description>
     </item>
 </channel>
 </rss>
