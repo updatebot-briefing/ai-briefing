@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 21:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:02:39 GMT</lastBuildDate>
             
     
     
@@ -261,7 +261,17 @@
     
     
     
+    
     <item>
+      <title>Anthropic: Claude chat titles sent to fraud vendor Sift since 2024</title>
+      <link>https://onchaindesk.media/a/2027-01-01-anthropic-says-claude-sent-chat-titles-to-fraud-vendor-sift-from-june-2024-to</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2027-01-01-anthropic-claude-titles-sift-disclosure</guid>
+      <pubDate>Fri, 01 Jan 2027 02:04:00 GMT</pubDate>
+      <enclosure url="https://onchaindesk.media/og/2027-01-01-anthropic-says-claude-sent-chat-titles-to-fraud-vendor-sift-from-june-2024-to.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://onchaindesk.media/og/2027-01-01-anthropic-says-claude-sent-chat-titles-to-fraud-vendor-sift-from-june-2024-to.png" alt=""/></p>
+<p>Anthropic <a href="https://onchaindesk.media/a/2027-01-01-anthropic-says-claude-sent-chat-titles-to-fraud-vendor-sift-from-june-2024-to">disclosed Dec. 31 PT</a> that Claude on web and Desktop unintentionally sent chat, project, and artifact titles to fraud vendor Sift from June 2024 to December 2026, on all plans, plus mobile location in limited cases. Full conversations and API traffic were not shared, Anthropic says.</p><p>Sift is deleting the data and assured Anthropic it did not train models on titles. Anthropic apologized, says it is auditing all vendors, and asks users to refresh tabs, restart Desktop, and update mobile apps.</p>]]></description>
+    </item>
+<item>
       <title>China publishes 81-article draft AI law for public comment</title>
       <link>https://testedintelligence.com/china-draft-ai-law-public-comment/</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2027-01-01-china-draft-ai-law-public-comment</guid>
@@ -777,15 +787,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/real_time_security_oversight_asset.max-1440x810.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/real_time_security_oversight_asset.max-1440x810.png" alt=""/></p>
 <p>Google DeepMind <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/">shared an early assessment Dec 21-22 PT</a> of a built-in security oversight agent that inspects what an autonomous agent is about to do before it acts, pairing rule-based code and Google tools like Open Source Insights with selective AI reasoning.</p><p>DeepMind reports it cut successful prompt injections nearly 3x alongside existing safeguards in Gray Swan AI testing on Gemini 3.8 Flash, let attacks through 4x less often than a purely AI monitor in adversarial tests, and passed nearly 99% of live internal actions uninterrupted. It already covers tens of millions of internal developer actions and is rolling out in Antigravity Auto mode and Gemini app code execution. Figures are DeepMind-reported.</p>]]></description>
-    </item>
-<item>
-      <title>Moonshot launches Kimi K3.2 Flash, 1M context, planned $0.30/$1.20 API</title>
-      <link>https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-22-kimi-k3-2-flash</guid>
-      <pubDate>Tue, 22 Dec 2026 13:36:00 GMT</pubDate>
-      <enclosure url="https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Kimi-AI-with-K3-2-Flash-Cost-Efficient-AI-for-Everyday-Use-12-22-2026_09_29_AM.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Kimi-AI-with-K3-2-Flash-Cost-Efficient-AI-for-Everyday-Use-12-22-2026_09_29_AM.jpg" alt=""/></p>
-<p>Moonshot AI <a href="https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/">released Kimi K3.2 Flash on Dec 22 PT</a>, its first smaller Flash model for speed and low cost, with 1M-token context and native image and video input. It is rolling out in Kimi.ai, the Kimi apps, Kimi Work and Kimi Code; API access and open weights follow in coming weeks.</p><p>Planned API pricing is $0.30/$1.20 per million input/output tokens ($0.006 cached), optimized for Huawei Ascend 950DT and Alibaba T-Head Zhenwu M890 chips. Artificial Analysis scores it 43 on its Intelligence Index, matching K3.1 Pro; Moonshot says K3.1 Pro remains stronger on hard tasks. Benchmarks are largely vendor-reported.</p>]]></description>
     </item>
 </channel>
 </rss>
