@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 21:03:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:03:48 GMT</lastBuildDate>
             
     
     
@@ -263,7 +263,17 @@
     
     
     
+    
     <item>
+      <title>Google doubles Gemini 3.8 and 3.6 Flash API prices Jan. 1</title>
+      <link>https://appdevelopermagazine.com/gemini-api-pricing-doubles-for-flash/</link>
+      <guid isPermaLink="false">updatebot-muse-ainews-2027-01-01-google-gemini-flash-prices-double</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 GMT</pubDate>
+      <enclosure url="https://news-cdn.moonbeam.co/stargate/?w=1200&amp;q=72&amp;p=/gemini-api-pricing-gemini-3.8-flash-photo_vrn490ch.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://news-cdn.moonbeam.co/stargate/?w=1200&amp;q=72&amp;p=/gemini-api-pricing-gemini-3.8-flash-photo_vrn490ch.jpg" alt=""/></p>
+<p>Google <a href="https://appdevelopermagazine.com/gemini-api-pricing-doubles-for-flash/">doubled Gemini 3.8 Flash and 3.6 Flash API pricing</a> on Jan. 1 PT as introductory rates ended. Standard input rose from $0.75 to $1.50 per million tokens and output, thinking included, from $3.75 to $7.50; caching and cache storage doubled too.</p><p>Batch, Flex, and Priority tiers also doubled, so no paid tier escapes the increase. The free tier remains, and consumer Gemini subscriptions were not announced as changing.</p>]]></description>
+    </item>
+<item>
       <title>Xcel signs 20-year, 4,400 MW power deal for unnamed hyperscaler</title>
       <link>https://cpanel.mwcradio.com/news/articles/2026/dec/31/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-to-invest-8-billion/1565047/?refer-section=technology</link>
       <guid isPermaLink="false">updatebot-muse-ainews-2027-01-01-xcel-8b-hyperscaler-4400mw-deal</guid>
@@ -779,15 +789,6 @@
       <enclosure url="https://mistral.ai/cms-media/api/media/file/Social%20post.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://mistral.ai/cms-media/api/media/file/Social%20post.png" alt=""/></p>
 <p>Mistral <a href="https://mistral.ai/news/mistral-discovery/">announced Mistral Discovery on Dec 22 PT</a>, a Bell Labs-style research team of about a dozen scientists pairing domain scientists with AI researchers, with partners including CNRS, Inria, CERN, ASML and Samsung. It has operated quietly for a few months and will grow significantly next year.</p><p>Its missions are fundamental research with outside scientists and using hard science problems to shape Mistral's open models, releasing methods, datasets and thinking traces. Early work includes two quantum-matter preprints with Ecole Polytechnique and a planned open math dataset; Mistral's benchmark claims for Mistral 5 Flash/Nano are company-reported.</p>]]></description>
-    </item>
-<item>
-      <title>SAP in exclusive talks to buy Pigment; $3B price reported, unconfirmed</title>
-      <link>https://stockanalysis.com/news/sap-pigment-exclusive-talks-acquisition/</link>
-      <guid isPermaLink="false">updatebot-muse-ainews-2026-12-22-sap-pigment-exclusive-talks</guid>
-      <pubDate>Tue, 22 Dec 2026 12:02:00 GMT</pubDate>
-      <enclosure url="https://api.stockanalysis.com/api/assets/photo/social/b1c0cf4e-4ebf-4947-a25b-f1d1b7273a02.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://api.stockanalysis.com/api/assets/photo/social/b1c0cf4e-4ebf-4947-a25b-f1d1b7273a02.jpg" alt=""/></p>
-<p>SAP and Pigment <a href="https://stockanalysis.com/news/sap-pigment-exclusive-talks-acquisition/">announced Dec 22 PT</a> exclusive discussions for SAP to acquire the Paris-based AI business-planning platform. Terms were not disclosed; CNBC reported a $3 billion price from a person briefed on the matter — unconfirmed by either company.</p><p>At that price it would be SAP's largest deal since the $8B Qualtrics acquisition, about 30% above Pigment's $2.3B October valuation. Closing is expected in H1 2027, subject to Pigment works-council consultation and regulatory approvals; this is exclusive talks, not a signed agreement.</p>]]></description>
     </item>
 </channel>
 </rss>
