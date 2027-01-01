@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 21:15:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:16:03 GMT</lastBuildDate>
+<item>
+<title>Grok Bot desktop 1.17.1 is out (Dec 31 installer), changelog still stops at 1.14.0</title>
+<link>https://grokshelf.com/guides/grok-bot-download</link>
+<guid isPermaLink="false">updatebot-muse-agents-2027-01-01-grok-bot-1-17-1</guid>
+<pubDate>Thu, 31 Dec 2026 20:00:00 GMT</pubDate>
+<enclosure url="https://grokshelf.com/guides/grok-bot-download/opengraph-image" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://grokshelf.com/guides/grok-bot-download/opengraph-image" alt=""/></p>
+<p>The newest Grok Bot desktop version is 1.17.1, checked Jan 1 PT against SpaceXAI's official download page, <a href="https://grokshelf.com/guides/grok-bot-download">GrokShelf reports</a> (unconfirmed by SpaceXAI notes). Its installer files are dated Dec 31; phones stay on 1.34.0 from Dec 24.</p><p>SpaceXAI's changelog still ends at Dec 20 (1.14.0), so four desktop versions have no public notes. What is known: 1.17.0 (Dec 30) lets Grok Bot use your Mac screen, mouse and keyboard with permission, rolling out gradually. Update via Settings, Updates, Check for Updates.</p>]]></description>
+</item>
 <item>
 <title>Hermes Agent v1.1.3 stable Jan 1: 13 ready-made agents, local speech-to-text, typed routines</title>
 <link>https://github.com/nousresearch/hermes-agent/releases</link>
@@ -530,15 +539,6 @@
 <enclosure url="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=7bdcc8a7abd27d21e71c8a6e0f8b1f75589cef0d" type="image/png" length="0"/>
 <description><![CDATA[<p><img src="https://grok.com/product/changelog/opengraph-image.png?opengraph-image.29yk-mltincjo.png?dpl=7bdcc8a7abd27d21e71c8a6e0f8b1f75589cef0d" alt=""/></p>
 <p>SpaceXAI shipped <a href="https://grok.com/product/bot/changelog">Grok Bot 1.12.1</a> on Dec 16, including 1.12.0. Pull-request links now show cards with title, status, repository, author, branches and line changes, and the fullscreen 3D viewer can cut cross-sections along X, Y or Z with comment pins.</p><p>Team members on admin-managed billing see usage cards as they approach each limit, with request-upgrade options. Also new: Slack team-Bot controls, a configurable fullscreen-computer exit shortcut, and an admin Phone calls switch for teams.</p>]]></description>
-</item>
-<item>
-<title>Naver launches Bird personal AI agent in Korea</title>
-<link>https://www.koreajoongangdaily.com/business/navers-bird-enters-koreas-ai-agent-race/13025536</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-16-naver-bird-launch</guid>
-<pubDate>Wed, 16 Dec 2026 01:50:52 GMT</pubDate>
-<enclosure url="https://image.koreajoongangdaily.com/13025602.jpg?imageId=13025602&amp;amp;x=0&amp;amp;y=0&amp;amp;cropw=100&amp;amp;croph=100&amp;amp;panox=0&amp;amp;panoy=0&amp;amp;panow=100&amp;amp;panoh=100&amp;amp;width=1200&amp;amp;height=683" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://image.koreajoongangdaily.com/13025602.jpg?imageId=13025602&amp;amp;x=0&amp;amp;y=0&amp;amp;cropw=100&amp;amp;croph=100&amp;amp;panox=0&amp;amp;panoy=0&amp;amp;panow=100&amp;amp;panoh=100&amp;amp;width=1200&amp;amp;height=683" alt=""/></p>
-<p>Naver has launched <a href="https://www.koreajoongangdaily.com/business/navers-bird-enters-koreas-ai-agent-race/13025536">Bird, its personal AI agent</a>, as a standalone iOS and Android app in South Korea. It connects Naver Shopping, reservations, Map, Calendar and Mail through Naver's own APIs, so tasks chain inside one chat.</p><p>Access is for verified members aged 19+ and expands gradually through friend invitations; payments, booking confirmations, logins and identity checks need final approval. Naver claims up to about 8x faster execution than other agents on some tasks, by its own measurements; no price was announced.</p>]]></description>
 </item>
 </channel>
 </rss>
