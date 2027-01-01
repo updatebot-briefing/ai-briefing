@@ -7,7 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/ai-briefing/agents.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 21:16:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:17:11 GMT</lastBuildDate>
+<item>
+<title>Omi TeamUp launches Jan 1: AI teammates with their own cloud computer, free tier included</title>
+<link>https://builditomi.com/news/omi-teamup-launches-ai-teammates-with-their-own-computer</link>
+<guid isPermaLink="false">updatebot-muse-agents-2027-01-01-omi-teamup</guid>
+<pubDate>Fri, 01 Jan 2027 20:00:00 GMT</pubDate>
+<enclosure url="https://builditomi.com/news/omi-teamup-launches-ai-teammates-with-their-own-computer/og" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://builditomi.com/news/omi-teamup-launches-ai-teammates-with-their-own-computer/og" alt=""/></p>
+<p>BuildItOmi launched <a href="https://builditomi.com/news/omi-teamup-launches-ai-teammates-with-their-own-computer">Omi TeamUp</a> on Jan 1: AI teammates that each own a recurring job, with a role, routine and memory, handing results to the next teammate. Every teammate works on its own cloud computer, Free plan included; you watch the live screen and can take over.</p><p>Sending, paying, publishing and deleting wait for your approval. It runs on the maker's Arka 1.3 Max model (maker claims, unconfirmed independently). Free: one teammate, five background runs a week, no card.</p>]]></description>
+</item>
 <item>
 <title>Bloomberg Dec 31: Meta puts Muse at the centre of its AI strategy, no numbers yet</title>
 <link>https://aiagentupdate.com/post/meta-muse-consumer-agent-front-centre-2027-01-01</link>
@@ -530,15 +539,6 @@
 <enclosure url="https://opengraph.githubassets.com/582b23c68ead076c66dd6bff9432b30ce729ca6bad8290a695cefe0ed8e41beb/NousResearch/hermes-agent/releases/tag/v1.0.6" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://opengraph.githubassets.com/582b23c68ead076c66dd6bff9432b30ce729ca6bad8290a695cefe0ed8e41beb/NousResearch/hermes-agent/releases/tag/v1.0.6" alt=""/></p>
 <p>Nous Research put <a href="https://raziel.news/en/2026/12/hermes-leaves-the-screen-mobile-app-and-the-patch-that-fixes-notifications/">Hermes Mobile on the App Store and Google Play</a> on Dec 16 for iPhone, iPad and Android. It attaches to the gateway you already run, self-hosted or on Hermes Cloud, rather than creating a separate environment.</p><p>That evening <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6">Hermes Agent v1.0.6</a> fixed mobile push notifications staying disconnected after pairing on Hermes Cloud; retry mobile setup after updating. It also adds desktop crash-recovery notices and inline-image shrinking, across 246 commits since v1.0.5.</p>]]></description>
-</item>
-<item>
-<title>Grok Bot buys tickets in one click; phone calls reach Canada and UK</title>
-<link>https://elonnn.com/news/grok-bot-buys-tickets-phone-calls-canada-uk/</link>
-<guid isPermaLink="false">updatebot-muse-agents-2026-12-17-grok-bot-tickets-calls</guid>
-<pubDate>Thu, 17 Dec 2026 13:14:03 GMT</pubDate>
-<enclosure url="https://f004.backblazeb2.com/file/blogwriter-media/sites/enn/2984f497f05a0555e266492f7d1c22021d029e0c03cc50453e9fc0fe6296d0f0.webp" type="image/webp" length="0"/>
-<description><![CDATA[<p><img src="https://f004.backblazeb2.com/file/blogwriter-media/sites/enn/2984f497f05a0555e266492f7d1c22021d029e0c03cc50453e9fc0fe6296d0f0.webp" alt=""/></p>
-<p>SpaceXAI announced on Dec 16 that <a href="https://elonnn.com/news/grok-bot-buys-tickets-phone-calls-canada-uk/">Grok Bot can buy tickets in one click</a> for movies, concerts, sports and shows, with nearby listings in chat. Supported sellers and countries were not named.</p><p>A same-day team video says Grok Bot phone calls now reach Canada and the UK as well as the US, with approval before dialing and a live transcript. Ticket checkout in Canada or the UK is not confirmed by the call expansion.</p>]]></description>
 </item>
 </channel>
 </rss>
